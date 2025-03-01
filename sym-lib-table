@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "IRF3710")(type "EasyEDA (JLCEDA) Pro")(uri "${KIPRJMOD}/IRF3710/IRF3710.elibz")(options "")(descr ""))
+)
