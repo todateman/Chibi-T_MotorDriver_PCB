@@ -6,37 +6,55 @@
 	(paper "A4")
 	(title_block
 		(title "Chibi-T MotorDriver")
-		(date "2025-02-23")
+		(date "2025-03-07")
 		(rev "1.00")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
+		(symbol "1017503_TDPT 2,5/2-SP-5,08:1017503"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 21.59 7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "1017503"
+				(at 21.59 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "1017503"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.phoenixcontact.com/de/produkte/1017503/pdf"
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "PCB terminal block, nominal current: 32 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm?, Number of potentials: 2, Number of rows: 1, Number of positions per row: 2, product range: TDPT 2,5/..-SP, pitch: 5.08 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 ?, color: green, Pin layout: Linear double pinning, Solder pin [P]: 3.5 mm, type of packaging: packed in cardboard"
 				(at 0 0 0)
 				(effects
 					(font
@@ -45,46 +63,60 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
+			(property "Height" "19.2"
+				(at 21.59 -394.92 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
+			(property "Mouser Part Number" "651-1017503"
+				(at 21.59 -494.92 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017503?qs=F5EMLAvA7ICurcWsoxF7Hw%3D%3D"
+				(at 21.59 -594.92 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
+			(property "Manufacturer_Name" "Phoenix Contact"
+				(at 21.59 -694.92 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(property "Manufacturer_Part_Number" "1017503"
+				(at 21.59 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "1017503_1_1"
 				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(start 5.08 2.54)
+					(end 20.32 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -93,32 +125,10 @@
 						(type background)
 					)
 				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
+					(at 0 0 0)
+					(length 5.08)
+					(name "1.1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -134,9 +144,233 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name "2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "1017531_TDPT16/2-SP-10,16-ZB:1017531"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 16.51 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "1017531"
+				(at 16.51 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "1017531"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS40/DSANUWW004806.pdf"
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Phoenix Contact TDPT, 2 Way 10.16mm Pitch PCB Terminal Block"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "31.4"
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "651-1017531"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017531?qs=F5EMLAvA7ICogh5W9k2%2Fmw%3D%3D"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Phoenix Contact"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "1017531"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "1017531_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 15.24 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -2.54 180)
+					(length 5.08)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -479,6 +713,397 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "IRF3710:IRF3710PBF"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "IRF3710:TO-220-3_L10.0-W4.5-P2.54-T"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200421/C513200_C8B412597D26A95B0ED1C7DAA56A10D3.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:1 N-Channel Drain Source Voltage (Vdss): Continuous Drain Current (Id): Drain Source On Resistance (RDS(on)@Vgs,Id):23mΩ@10V,28A Power Dissipation (Pd): Gate Threshold Voltage (Vgs(th)@Id):4V@250uA Total Gate Charge (Qg@Vgs):130nC@10V Input Capacitan"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "IRF3710PBF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Infineon(英飞凌)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C2562"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "1个N沟道 耐压:100V 电流:57A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IRF3710PBF_1_0"
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.4572 2.794) (xy -0.4572 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.4572 0.7366) (xy -0.4572 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.4572 -1.27) (xy -0.4572 -2.5146)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -2.032) (xy 2.54 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 2.286 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.8636 1.016) (xy 0.8636 -0.7366) (xy 0.8636 -0.7366) (xy -0.254 0.1524) (xy -0.254 0.1524)
+						(xy 0.8636 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 2.54) (xy 5.08 -2.54) (xy 5.08 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.032) (xy -0.254 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.032) (xy 0 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 0.254) (xy 6.35 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 0.254) (xy 4.318 0.254) (xy 4.318 0.254) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 -0.508) (xy 4.318 -0.508) (xy 4.318 -0.508) (xy 5.08 0.254) (xy 5.08 0.254) (xy 5.842 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_BJT:2SC1815"
 			(pin_names
 				(offset 0)
@@ -684,304 +1309,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:IRF4905"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "IRF4905"
-				(at 5.08 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-				(at 5.08 -1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-				(at 5.08 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Single P-Channel HEXFET Power MOSFET"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO?220*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "IRF4905_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "IRF4905_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+12V"
 			(power)
 			(pin_numbers
@@ -1086,131 +1413,6 @@
 				)
 			)
 			(symbol "+12V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+5V"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1436,146 +1638,222 @@
 		)
 	)
 	(junction
-		(at 86.36 121.92)
+		(at 52.07 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "04e46903-b8a7-4120-a3a6-5cef249c0e4e")
+		(uuid "0a7f473b-3558-45db-82a3-bf16b53f8c14")
 	)
 	(junction
-		(at 69.85 93.98)
+		(at 87.63 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "15436f79-ea00-4f58-a21a-098bd107c0cb")
+		(uuid "0d04e7ac-5306-40bf-b350-607bf0fb9249")
 	)
 	(junction
-		(at 180.34 121.92)
+		(at 179.07 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e5b62ed-469f-4efc-a863-559cc96136c9")
+		(uuid "2036fbd8-5f42-49dc-9602-cdea035b50a5")
 	)
 	(junction
-		(at 212.09 67.31)
+		(at 52.07 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2c17f69d-2287-43d2-afb4-bdbdfb9fad9a")
+		(uuid "219ebdc7-ae21-4cd2-b436-6e8b6b16d269")
 	)
 	(junction
-		(at 212.09 82.55)
+		(at 218.44 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "319a5345-1c87-4e25-ad2c-b2758c2cd8e4")
+		(uuid "26a3b3b2-c8db-4804-b535-54846289ae71")
 	)
 	(junction
-		(at 180.34 119.38)
+		(at 264.16 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "755bcfff-b24c-4666-b6a5-95e7e1ee51f9")
+		(uuid "2b170908-63ac-450f-879d-e6487301e00d")
 	)
 	(junction
-		(at 212.09 102.87)
+		(at 113.03 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "987050bf-cb34-40a7-8c33-303b6088b585")
+		(uuid "31a3fc1f-2337-4c96-b2ac-2d6d3afd3168")
 	)
 	(junction
-		(at 86.36 119.38)
+		(at 104.14 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a310a8ac-0fbd-461f-8db4-dcf76344a90d")
+		(uuid "32dbac3d-4f48-4657-bef6-7d6b7ecdb4f3")
 	)
 	(junction
-		(at 195.58 67.31)
+		(at 208.28 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "be9de56f-25be-4891-b3cf-93e85d049200")
+		(uuid "3be0b0fc-38f1-443f-9920-12bb484e03bb")
 	)
 	(junction
-		(at 212.09 121.92)
+		(at 138.43 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d34f3b29-2b8b-481c-9ab2-3d79af08dab0")
+		(uuid "3e9376b6-ef4b-4d4a-8ed6-288dd2110173")
 	)
 	(junction
-		(at 212.09 105.41)
+		(at 104.14 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d35b71c7-c9db-420e-9af8-47d3a6764cba")
+		(uuid "4a4f4a89-878e-419e-a45c-cabd6ca5201b")
 	)
 	(junction
-		(at 195.58 87.63)
+		(at 229.87 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d5908104-6953-4589-ad52-722ea303c838")
+		(uuid "73009b98-fb56-4768-80be-9c2581b33385")
 	)
 	(junction
-		(at 86.36 72.39)
+		(at 87.63 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d5e6789a-7c6e-40d6-b831-7a9cd446b722")
+		(uuid "7a07dc35-84e3-467a-a3fc-ceb05053c101")
 	)
 	(junction
-		(at 86.36 102.87)
+		(at 87.63 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d6d13e8d-571d-4bc6-8d85-9cc1d4dbb781")
+		(uuid "7acd9d91-8f82-4e36-a0bc-0866daf3898d")
 	)
 	(junction
-		(at 166.37 87.63)
+		(at 91.44 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d7425a67-5faa-4182-8bb6-b9924737bbdc")
+		(uuid "87014e23-e5bf-46d5-8a86-c54c71dd9fba")
 	)
 	(junction
-		(at 166.37 93.98)
+		(at 229.87 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e3a224e4-820c-4017-8d4f-d85f35354a63")
+		(uuid "9f71f500-24a4-4bcd-8d17-a43372c03f58")
 	)
 	(junction
-		(at 212.09 119.38)
+		(at 186.69 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f22d0058-2414-41e7-87d0-e07a1bf3efa4")
+		(uuid "a184ac48-5ef9-4e5e-9ef6-2fbaab2905a4")
 	)
 	(junction
-		(at 212.09 100.33)
+		(at 90.17 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fd4cc3b5-50c2-410a-adee-4193436f6c55")
+		(uuid "aa4bd4ca-ad99-40bf-a112-af6179a9e411")
+	)
+	(junction
+		(at 198.12 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b02b7b61-b132-4a64-9e64-e5fd9bb536b7")
+	)
+	(junction
+		(at 190.5 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0f358b5-e994-41fa-9f11-731bc1e4e043")
+	)
+	(junction
+		(at 218.44 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1f2b73a-c5e7-4e86-8225-02c1f674f1e0")
+	)
+	(junction
+		(at 104.14 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b38a46f7-8834-4918-a523-08828bc382be")
+	)
+	(junction
+		(at 57.15 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf0d7af3-f030-49d7-8672-dc1bff0ef067")
+	)
+	(junction
+		(at 80.01 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1588362-7935-4a97-82c2-5a7a887b5188")
+	)
+	(junction
+		(at 52.07 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d032084d-7813-4e18-a070-f2078df48d17")
+	)
+	(junction
+		(at 82.55 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9eed536-0426-453b-bcfc-db82f335730d")
+	)
+	(junction
+		(at 243.84 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc23f3e0-8eb3-40f6-86c0-ad2e93e26f47")
+	)
+	(junction
+		(at 218.44 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e44f515c-f323-49ed-a886-495cc7e024a8")
+	)
+	(junction
+		(at 218.44 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1f762f6-13e3-482a-9dc5-9e74cc4769f3")
 	)
 	(wire
 		(pts
-			(xy 240.03 113.03) (xy 240.03 121.92)
+			(xy 208.28 105.41) (xy 208.28 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "048cb65f-7d5d-4f8d-ba6c-c238f8ce0cb8")
+		(uuid "05e084ab-6c07-4247-b28e-790c6936cfa9")
 	)
 	(wire
 		(pts
-			(xy 212.09 119.38) (xy 212.09 121.92)
+			(xy 179.07 123.19) (xy 179.07 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07dd86af-25f8-4396-9695-594338ab28f5")
+		(uuid "09c14358-8436-4677-aded-2e2a37ee6d81")
 	)
 	(wire
 		(pts
-			(xy 166.37 87.63) (xy 166.37 93.98)
+			(xy 186.69 87.63) (xy 189.23 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e87cd0e-0c95-4074-bfc5-a3b6e740631e")
+		(uuid "0d862556-58cb-480a-88b2-9546dcc0185d")
 	)
 	(wire
 		(pts
-			(xy 212.09 62.23) (xy 212.09 67.31)
+			(xy 80.01 177.8) (xy 87.63 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10361ae0-f2c3-4394-803d-d48eed0a1917")
+	)
+	(wire
+		(pts
+			(xy 229.87 66.04) (xy 229.87 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1585,57 +1863,67 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 119.38) (xy 86.36 119.38)
+			(xy 88.9 87.63) (xy 91.44 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b781fb6-45ce-4399-b3c8-f9fc397b1d92")
+		(uuid "1ec3c646-6a35-4087-9eb7-ce27882064b0")
 	)
 	(wire
 		(pts
-			(xy 180.34 119.38) (xy 180.34 121.92)
+			(xy 184.15 87.63) (xy 186.69 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b7dc956-b72e-4068-a07f-dada8f1a4dd5")
+		(uuid "21e40b9f-da2f-4386-b57c-db61893efb16")
 	)
 	(wire
 		(pts
-			(xy 180.34 121.92) (xy 212.09 121.92)
+			(xy 179.07 111.76) (xy 182.88 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b842484-cf68-49c0-838b-0740f4dd7da1")
+		(uuid "2757a705-8154-40b4-b648-db79377dc8e6")
 	)
 	(wire
 		(pts
-			(xy 166.37 67.31) (xy 195.58 67.31)
+			(xy 218.44 90.17) (xy 264.16 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "23264d71-912d-4021-afc3-24618288b912")
+		(uuid "28b1d251-2596-4c1a-b836-9704f6b87b32")
 	)
 	(wire
 		(pts
-			(xy 86.36 67.31) (xy 86.36 72.39)
+			(xy 57.15 140.97) (xy 57.15 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2489eb12-a7ff-4de5-a737-dbfae9c2ac7d")
+		(uuid "2ba63ee6-e757-476a-b1cf-3fae0d69d426")
 	)
 	(wire
 		(pts
-			(xy 59.69 93.98) (xy 59.69 102.87)
+			(xy 264.16 81.28) (xy 264.16 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cb5efa7-bf8f-45f1-b5d8-c8a715419d20")
+	)
+	(wire
+		(pts
+			(xy 90.17 102.87) (xy 90.17 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1645,7 +1933,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 113.03) (xy 59.69 121.92)
+			(xy 90.17 116.84) (xy 90.17 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1655,67 +1943,27 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 119.38) (xy 214.63 116.84)
+			(xy 80.01 111.76) (xy 80.01 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "309db9dd-510d-4c95-b8c4-bbc143636c5e")
+		(uuid "2f79871e-3dbc-4289-b1b2-2af477386efd")
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 166.37 93.98)
+			(xy 91.44 87.63) (xy 91.44 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3b590428-7828-49e8-bedc-6e3d8dac8305")
+		(uuid "32febbc2-e659-4d49-bae0-25756d7585a5")
 	)
 	(wire
 		(pts
-			(xy 86.36 72.39) (xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d20deb1-01b1-407f-b1ae-3ab6d8d95c9a")
-	)
-	(wire
-		(pts
-			(xy 195.58 93.98) (xy 195.58 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e1e521c-5830-4399-8c6c-7c367e10d1df")
-	)
-	(wire
-		(pts
-			(xy 180.34 82.55) (xy 212.09 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ff65b74-d780-4bfe-b155-136221d933a4")
-	)
-	(wire
-		(pts
-			(xy 177.8 119.38) (xy 180.34 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40170158-0491-4768-9dd9-6d0c0af5f7b0")
-	)
-	(wire
-		(pts
-			(xy 48.26 107.95) (xy 52.07 107.95)
+			(xy 66.04 111.76) (xy 68.58 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1725,13 +1973,13 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 119.38) (xy 86.36 121.92)
+			(xy 198.12 106.68) (xy 224.79 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42c665c8-e87f-4984-81ba-eee5b8f35439")
+		(uuid "44210adc-6840-464d-a16f-4a4cce5ec3c3")
 	)
 	(wire
 		(pts
@@ -1745,127 +1993,257 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 105.41) (xy 180.34 106.68)
+			(xy 104.14 90.17) (xy 138.43 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4a69b790-9305-460d-a59d-782189d0bd23")
+		(uuid "46bb1a99-bff8-4a1b-a02b-01697094258b")
 	)
 	(wire
 		(pts
-			(xy 86.36 102.87) (xy 86.36 106.68)
+			(xy 198.12 102.87) (xy 198.12 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4dd5260d-4b11-4083-a270-b4900ad28061")
+		(uuid "49b2a501-e047-443c-a616-9d19a0c28e5c")
 	)
 	(wire
 		(pts
-			(xy 240.03 102.87) (xy 240.03 110.49)
+			(xy 52.07 163.83) (xy 59.69 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5109da74-442b-4331-9e15-934486ef0a2c")
+		(uuid "4a8e717c-55f9-42aa-8687-5ed23c5973c1")
 	)
 	(wire
 		(pts
-			(xy 182.88 119.38) (xy 182.88 116.84)
+			(xy 80.01 111.76) (xy 82.55 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "551921d9-1c40-4d68-ad4e-bfe5af23bb68")
+		(uuid "4e816269-1260-42d2-a3e3-2e0b1bd01155")
 	)
 	(wire
 		(pts
-			(xy 195.58 80.01) (xy 195.58 87.63)
+			(xy 52.07 177.8) (xy 59.69 177.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5574f32e-f70d-4f4c-b72a-d0285be4fb6f")
+		(uuid "5075e871-f1a7-4a09-a592-a324a887fb19")
 	)
 	(wire
 		(pts
-			(xy 69.85 77.47) (xy 69.85 72.39)
+			(xy 52.07 177.8) (xy 52.07 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "59e1a201-13ef-4e95-b4d6-49349070d20a")
+		(uuid "521d611f-e8bd-4bd4-b27a-06ecaf2020e7")
 	)
 	(wire
 		(pts
-			(xy 180.34 119.38) (xy 182.88 119.38)
+			(xy 198.12 102.87) (xy 200.66 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c82642a-a310-4c54-b70d-3d96acdb8f84")
+		(uuid "52600167-6ed8-4b24-bafd-fddba30d5d55")
 	)
 	(wire
 		(pts
-			(xy 212.09 67.31) (xy 212.09 82.55)
+			(xy 264.16 83.82) (xy 264.16 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "68a924bb-1dc2-45c5-aba0-c20ac2ecd57d")
+		(uuid "5fa13add-05a5-4dd4-91ea-2312ec7ebe29")
 	)
 	(wire
 		(pts
-			(xy 41.91 21.59) (xy 41.91 30.48)
+			(xy 186.69 90.17) (xy 218.44 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6cdadbe6-ac71-4a1f-b69a-027842897d0a")
+		(uuid "5fd8f307-09d1-46cf-8166-b4d2afbb640e")
 	)
 	(wire
 		(pts
-			(xy 166.37 87.63) (xy 195.58 87.63)
+			(xy 186.69 74.93) (xy 218.44 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "701f18a8-70cb-4440-aeb7-09c58a165734")
+		(uuid "610a6b4a-ef57-41ab-8709-561271e13b74")
 	)
 	(wire
 		(pts
-			(xy 212.09 119.38) (xy 214.63 119.38)
+			(xy 87.63 177.8) (xy 87.63 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "715f1182-fc7f-4afe-948c-61583cdcf7d6")
+		(uuid "628018d3-4155-4dfe-82c3-be9a76242f95")
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 240.03 102.87)
+			(xy 175.26 111.76) (xy 179.07 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7bd7af13-ffdd-4dd5-a6be-d8c50f266a17")
+		(uuid "63341be3-9f8e-4706-a53b-1c4f94d2e865")
 	)
 	(wire
 		(pts
-			(xy 59.69 93.98) (xy 69.85 93.98)
+			(xy 218.44 74.93) (xy 229.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f6b097-fe84-4db6-85ab-b4ee187bdc83")
+	)
+	(wire
+		(pts
+			(xy 76.2 111.76) (xy 80.01 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "672a7da4-cb34-426f-a3c9-545c5352be58")
+	)
+	(wire
+		(pts
+			(xy 229.87 74.93) (xy 243.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6909cec5-6dd6-4627-aa24-ed0635f5dbc8")
+	)
+	(wire
+		(pts
+			(xy 220.98 87.63) (xy 220.98 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1c7a49-1e55-46d3-a4a8-1ee7aca18605")
+	)
+	(wire
+		(pts
+			(xy 190.5 102.87) (xy 198.12 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6edb80d4-8e4a-400e-bde0-4c44e61d74f7")
+	)
+	(wire
+		(pts
+			(xy 232.41 105.41) (xy 232.41 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f3cf902-faa0-45f2-8def-4ff67abbd460")
+	)
+	(wire
+		(pts
+			(xy 91.44 87.63) (xy 93.98 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "702e2691-e934-4ba9-b50a-3256cabf885e")
+	)
+	(wire
+		(pts
+			(xy 57.15 143.51) (xy 52.07 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7131021a-ba68-4e7a-aba9-ab18951d5ecf")
+	)
+	(wire
+		(pts
+			(xy 224.79 106.68) (xy 224.79 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c0d7b1-65ff-43ca-88e2-360acf97a68a")
+	)
+	(wire
+		(pts
+			(xy 184.15 85.09) (xy 184.15 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7655c181-8776-4222-9443-fb6fad2ba23b")
+	)
+	(wire
+		(pts
+			(xy 87.63 163.83) (xy 80.01 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac393a0-5dcd-4c91-a744-41933eca03ca")
+	)
+	(wire
+		(pts
+			(xy 243.84 81.28) (xy 243.84 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e7613a3-4ec7-41ea-9a83-fac74da2654b")
+	)
+	(wire
+		(pts
+			(xy 91.44 74.93) (xy 104.14 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ffefc43-d264-4379-9ac6-53134d480c72")
+	)
+	(wire
+		(pts
+			(xy 90.17 102.87) (xy 96.52 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1875,47 +2253,127 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 105.41) (xy 212.09 106.68)
+			(xy 87.63 166.37) (xy 87.63 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "89cd1de9-77ca-4d7f-a83f-93a0bc435a67")
+		(uuid "81f28ed1-6351-49fb-af1d-881e3ab7dbc9")
 	)
 	(wire
 		(pts
-			(xy 212.09 105.41) (xy 180.34 105.41)
+			(xy 52.07 158.75) (xy 52.07 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8be4be43-b315-4bdb-ae85-06de29616da3")
+		(uuid "837529ab-6190-48b1-82a5-8b80f2e90bdc")
 	)
 	(wire
 		(pts
-			(xy 195.58 67.31) (xy 195.58 72.39)
+			(xy 179.07 125.73) (xy 190.5 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8da2f9bc-5e55-4c40-9c8f-cb33902b97ef")
+		(uuid "89a66df2-68ba-424f-aaba-74e01c889e71")
 	)
 	(wire
 		(pts
-			(xy 86.36 119.38) (xy 88.9 119.38)
+			(xy 208.28 93.98) (xy 218.44 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "94b661c2-10bd-4c79-b488-f1ae12a66901")
+		(uuid "89b0d191-8bc8-4b0f-bd9f-643265720b6d")
 	)
 	(wire
 		(pts
-			(xy 86.36 99.06) (xy 86.36 102.87)
+			(xy 208.28 95.25) (xy 208.28 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8abd4a33-9fc3-49d6-a7f9-9f8582f50b8d")
+	)
+	(wire
+		(pts
+			(xy 186.69 87.63) (xy 186.69 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b4b068f-6489-4ccb-95b8-8f5f80d3a236")
+	)
+	(wire
+		(pts
+			(xy 113.03 80.01) (xy 113.03 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cb8bb41-09a9-4dbd-9c14-56f2e346b17b")
+	)
+	(wire
+		(pts
+			(xy 218.44 87.63) (xy 220.98 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc45a7e-baa1-4082-956d-a7fdf19ec1ba")
+	)
+	(wire
+		(pts
+			(xy 52.07 180.34) (xy 59.69 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9523b48a-5061-48c1-aefc-a6cce46c6ae2")
+	)
+	(wire
+		(pts
+			(xy 215.9 85.09) (xy 215.9 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9540182b-3efe-46f3-85d0-dbb973d6a49d")
+	)
+	(wire
+		(pts
+			(xy 52.07 166.37) (xy 52.07 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "968b857c-4e0f-4228-bc17-1d71d29a46a6")
+	)
+	(wire
+		(pts
+			(xy 80.01 180.34) (xy 87.63 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96971491-cfc2-433c-b78b-f6bb5ffbd283")
+	)
+	(wire
+		(pts
+			(xy 104.14 105.41) (xy 104.14 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1925,17 +2383,17 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 100.33) (xy 212.09 102.87)
+			(xy 138.43 82.55) (xy 138.43 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "96c40952-d736-484a-bbdf-bca0d8b7c066")
+		(uuid "9c74298c-842b-4fac-a9eb-1adb9d2d5f0e")
 	)
 	(wire
 		(pts
-			(xy 59.69 121.92) (xy 86.36 121.92)
+			(xy 90.17 125.73) (xy 104.14 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1945,47 +2403,17 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 93.98) (xy 78.74 93.98)
+			(xy 232.41 93.98) (xy 232.41 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a01ccf43-acf0-4cd7-94cf-77da2c90f0d6")
+		(uuid "9eeb19bc-c098-4d22-8c87-48a072c81583")
 	)
 	(wire
 		(pts
-			(xy 209.55 116.84) (xy 209.55 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3e12332-5b11-42ae-8f18-13606c424460")
-	)
-	(wire
-		(pts
-			(xy 86.36 102.87) (xy 114.3 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a76d0f54-8f43-41ef-b3c1-18352e306346")
-	)
-	(wire
-		(pts
-			(xy 212.09 99.06) (xy 212.09 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7efcc6a-c5b1-4ab6-abbe-96be9b521d04")
-	)
-	(wire
-		(pts
-			(xy 157.48 121.92) (xy 180.34 121.92)
+			(xy 190.5 125.73) (xy 208.28 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1995,13 +2423,83 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 102.87) (xy 114.3 110.49)
+			(xy 190.5 102.87) (xy 190.5 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "baf1cd7c-0ac1-4bbc-8e86-15ccb6e54657")
+		(uuid "af1ec38f-a818-40d0-87e5-da52eb6b1533")
+	)
+	(wire
+		(pts
+			(xy 52.07 166.37) (xy 59.69 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af2fd202-66a2-4a9c-9460-7e974def2559")
+	)
+	(wire
+		(pts
+			(xy 218.44 93.98) (xy 218.44 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af8ec5a7-be3f-4994-8ba6-23ff7bdadc7d")
+	)
+	(wire
+		(pts
+			(xy 82.55 140.97) (xy 82.55 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0bd34a7-61b8-4a62-85c6-335d4fdf905d")
+	)
+	(wire
+		(pts
+			(xy 243.84 74.93) (xy 243.84 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2d53f6c-b368-4c06-84d5-42b82109aa0c")
+	)
+	(wire
+		(pts
+			(xy 80.01 123.19) (xy 80.01 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f4abe6-f257-4307-8d69-0b352155a598")
+	)
+	(wire
+		(pts
+			(xy 82.55 143.51) (xy 87.63 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3684427-2863-48bc-9fc5-d3113af39f11")
+	)
+	(wire
+		(pts
+			(xy 87.63 180.34) (xy 87.63 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b36c8575-b4a9-4036-a1eb-1d50943fff5a")
 	)
 	(wire
 		(pts
@@ -2015,7 +2513,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 107.95) (xy 149.86 107.95)
+			(xy 163.83 111.76) (xy 167.64 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2025,37 +2523,27 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 212.09 105.41)
+			(xy 138.43 80.01) (xy 138.43 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bfbde510-73b4-43b4-916a-3f6e8bd374c6")
+		(uuid "c566ff5c-c613-4caa-8e47-b83e757ce431")
 	)
 	(wire
 		(pts
-			(xy 195.58 67.31) (xy 212.09 67.31)
+			(xy 80.01 166.37) (xy 87.63 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c0388ef8-55d4-44d5-b3a1-18be8bef7b07")
+		(uuid "c6591d42-ffff-448b-984c-e8b153c7e485")
 	)
 	(wire
 		(pts
-			(xy 88.9 119.38) (xy 88.9 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0528ad0-c9ef-4d94-9290-cf2eddc8b49b")
-	)
-	(wire
-		(pts
-			(xy 86.36 121.92) (xy 86.36 125.73)
+			(xy 104.14 125.73) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2065,127 +2553,97 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 85.09) (xy 69.85 93.98)
+			(xy 88.9 85.09) (xy 88.9 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8619db8-6784-47fc-a9ef-de7698b087a8")
+		(uuid "ca2f2262-1d84-4da3-8744-a3accd63c21c")
 	)
 	(wire
 		(pts
-			(xy 166.37 80.01) (xy 166.37 87.63)
+			(xy 80.01 125.73) (xy 90.17 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c9ce9d84-4d76-4fb7-bb42-782ba5370b23")
+		(uuid "cc72fb85-7822-4efb-a11b-6f4d681ffc8c")
 	)
 	(wire
 		(pts
-			(xy 177.8 116.84) (xy 177.8 119.38)
+			(xy 104.14 64.77) (xy 104.14 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce913624-23f1-4234-b4b4-be79612e249e")
+		(uuid "cd58cda1-dc9f-47e6-a872-15ddafd9cf76")
 	)
 	(wire
 		(pts
-			(xy 209.55 119.38) (xy 212.09 119.38)
+			(xy 232.41 93.98) (xy 218.44 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5defd17-906e-4616-af4b-dbf4549e6cc0")
+		(uuid "d0edae66-96b8-4d43-94cd-f385c99ac560")
 	)
 	(wire
 		(pts
-			(xy 166.37 72.39) (xy 166.37 67.31)
+			(xy 104.14 74.93) (xy 113.03 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d69c98b9-ffd2-4406-b33d-d90d6a2bb5ca")
+		(uuid "d2227909-9308-4d9d-b859-ac94af488c52")
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 157.48 102.87)
+			(xy 232.41 125.73) (xy 229.87 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d75b1026-7c30-4acf-bf0d-c9deafe2f8b7")
+		(uuid "d2a840cf-beed-43a1-8921-29698aa98931")
 	)
 	(wire
 		(pts
-			(xy 83.82 116.84) (xy 83.82 119.38)
+			(xy 179.07 111.76) (xy 179.07 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7f0a83c-9a74-45b7-bcd9-441925d92f0e")
+		(uuid "d2ad55b7-aca2-4f29-8d0c-7f279a5b3a5f")
 	)
 	(wire
 		(pts
-			(xy 180.34 100.33) (xy 212.09 100.33)
+			(xy 87.63 182.88) (xy 87.63 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dc15d4ec-7452-4ebf-9279-1a034ed5e316")
+		(uuid "d33da7e8-96e7-45c8-b8a2-519fdab5ea76")
 	)
 	(wire
 		(pts
-			(xy 195.58 93.98) (xy 204.47 93.98)
+			(xy 52.07 163.83) (xy 52.07 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de14384f-259c-45d4-85d5-a9bfb77c872b")
+		(uuid "da9a84d3-1499-4937-8ab3-8552492f588f")
 	)
 	(wire
 		(pts
-			(xy 240.03 121.92) (xy 212.09 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e04b4ae9-6618-4b5c-abee-6fcf6584c067")
-	)
-	(wire
-		(pts
-			(xy 166.37 93.98) (xy 172.72 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1a87dc7-0ae1-446c-a8c8-c55c21679df9")
-	)
-	(wire
-		(pts
-			(xy 114.3 121.92) (xy 86.36 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4f1be39-c4c2-429a-866b-4d5f7ccc6ca1")
-	)
-	(wire
-		(pts
-			(xy 157.48 113.03) (xy 157.48 121.92)
+			(xy 190.5 116.84) (xy 190.5 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2195,57 +2653,87 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 113.03) (xy 114.3 121.92)
+			(xy 218.44 87.63) (xy 218.44 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eaa49fd7-86f9-4f31-8731-88c95f00bcba")
+		(uuid "edbb44b4-2490-4396-b00c-46659bacab70")
 	)
 	(wire
 		(pts
-			(xy 212.09 82.55) (xy 212.09 88.9)
+			(xy 215.9 87.63) (xy 218.44 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec7bc2c8-6b7c-49e4-9562-ac20ddbb4d3e")
+		(uuid "f0aebc09-1fdf-4d8b-ad66-834f3bf31692")
 	)
 	(wire
 		(pts
-			(xy 69.85 72.39) (xy 86.36 72.39)
+			(xy 208.28 125.73) (xy 229.87 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f56ea7ca-7c0d-4b62-ae8c-72f9216e96ce")
+		(uuid "f27eeef9-ebe6-4edd-b52e-6bb7c82ff074")
 	)
 	(wire
 		(pts
-			(xy 180.34 99.06) (xy 180.34 100.33)
+			(xy 113.03 82.55) (xy 113.03 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb3d78ea-9e20-4a44-b46b-a74e219c9e63")
+		(uuid "f2849ca4-a3fa-432d-8678-fcce4e32f632")
 	)
 	(wire
 		(pts
-			(xy 180.34 88.9) (xy 180.34 82.55)
+			(xy 189.23 85.09) (xy 189.23 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb4ff0bd-2080-49a5-9abb-4bfb6f249c20")
+		(uuid "f2a2df17-44cc-4e48-bd26-f1c0689e1358")
 	)
 	(wire
 		(pts
-			(xy 212.09 121.92) (xy 212.09 125.73)
+			(xy 93.98 87.63) (xy 93.98 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3f80c58-7ac8-4a72-91d9-76c04cd670d3")
+	)
+	(wire
+		(pts
+			(xy 91.44 90.17) (xy 104.14 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65a87ca-c4df-4836-87df-d65378c71310")
+	)
+	(wire
+		(pts
+			(xy 104.14 90.17) (xy 104.14 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fafbfe27-6fbb-41c4-b262-bca78a137724")
+	)
+	(wire
+		(pts
+			(xy 229.87 125.73) (xy 229.87 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2253,29 +2741,71 @@
 		)
 		(uuid "ff9acac3-a75b-4f20-b71e-06430653b44e")
 	)
-	(label "INJ_OUT"
-		(at 106.68 102.87 0)
+	(label "INJ+"
+		(at 113.03 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5cf8d20d-e028-41cf-95a8-882ddcd58d3e")
+		(uuid "0d3736f3-b7ff-4ea2-8ab4-ec8a778644cb")
 	)
-	(label "STR_OUT"
-		(at 232.41 102.87 0)
+	(label "INJ-"
+		(at 114.3 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c07832e9-3846-4c45-91d3-7c35cd4e5af6")
+		(uuid "2b3767df-db9c-444f-922a-7c03cb2cf071")
+	)
+	(label "STR+"
+		(at 240.03 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b1fa92f-7fc6-40dc-9611-dcd389909ab8")
+	)
+	(label "STR-"
+		(at 264.16 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92979e90-45ba-4877-8786-00dde430a61b")
+	)
+	(global_label "INJ_TRG"
+		(shape output)
+		(at 87.63 143.51 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "070e91d7-91ba-4618-80d3-9a48a6fa097e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.9933 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
 	)
 	(global_label "STR_TRG"
 		(shape input)
-		(at 146.05 107.95 180)
+		(at 163.83 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2285,7 +2815,29 @@
 		)
 		(uuid "9f5e8e4b-4d5e-4ba3-b01b-dadd55f59520")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.1425 107.95 0)
+			(at 152.9225 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STR_TRG"
+		(shape output)
+		(at 52.07 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6947f11-0547-4836-b3f5-aab929c89533")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 41.1625 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2297,7 +2849,7 @@
 	)
 	(global_label "INJ_TRG"
 		(shape input)
-		(at 48.26 107.95 180)
+		(at 66.04 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2307,7 +2859,7 @@
 		)
 		(uuid "d9ebf3fe-d37b-49b4-b654-f6d529242992")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 37.8967 107.95 0)
+			(at 55.6767 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2318,8 +2870,144 @@
 		)
 	)
 	(symbol
+		(lib_id "1017503_TDPT 2,5/2-SP-5,08:1017503")
+		(at 113.03 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0da4b225-22dc-4ca1-a2f1-d68eb5340967")
+		(property "Reference" "J1"
+			(at 131.318 75.946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INJ"
+			(at 124.714 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "1017503_TDPT 2,5_2-SP-5,08:1017503"
+			(at 134.62 174.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.phoenixcontact.com/de/produkte/1017503/pdf"
+			(at 134.62 274.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "PCB terminal block, nominal current: 32 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm?, Number of potentials: 2, Number of rows: 1, Number of positions per row: 2, product range: TDPT 2,5/..-SP, pitch: 5.08 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 ?, color: green, Pin layout: Linear double pinning, Solder pin [P]: 3.5 mm, type of packaging: packed in cardboard"
+			(at 113.03 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "lcsc" "C5349071"
+			(at 113.03 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "19.2"
+			(at 134.62 474.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1017503"
+			(at 134.62 574.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017503?qs=F5EMLAvA7ICurcWsoxF7Hw%3D%3D"
+			(at 134.62 674.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 134.62 774.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1017503"
+			(at 134.62 874.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e93fb016-7f2a-4c44-b893-0ef48fe93471")
+		)
+		(pin "1"
+			(uuid "597a39fb-95a7-4bbb-bde8-b85a10d8fa78")
+		)
+		(pin "3"
+			(uuid "7d7ac52a-68ae-4414-bdad-5f4f88796e67")
+		)
+		(pin "4"
+			(uuid "9d21ec5c-3987-4bd1-b7ff-3ce562abd074")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
-		(at 212.09 62.23 0)
+		(at 229.87 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2328,7 +3016,7 @@
 		(fields_autoplaced yes)
 		(uuid "1431cda7-8137-457b-bc23-c88bff478772")
 		(property "Reference" "#PWR06"
-			(at 212.09 66.04 0)
+			(at 229.87 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2337,7 +3025,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 212.09 57.15 0)
+			(at 229.87 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2345,7 +3033,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 62.23 0)
+			(at 229.87 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2354,7 +3042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 62.23 0)
+			(at 229.87 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2363,7 +3051,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 212.09 62.23 0)
+			(at 229.87 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2516,17 +3204,55 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 41.91 30.48 180)
+		(lib_id "1017531_TDPT16/2-SP-10,16-ZB:1017531")
+		(at 80.01 163.83 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3938db87-11df-4b87-89ce-d9cc5768df01")
-		(property "Reference" "#FLG03"
-			(at 41.91 32.385 0)
+		(uuid "2212ad55-b452-41c7-a7ae-eebaf583fcbf")
+		(property "Reference" "J4"
+			(at 74.676 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "POWER_IN"
+			(at 74.676 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "1017531_TDPT16/2-SP-10,16-ZB:1017531"
+			(at 63.5 258.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS40/DSANUWW004806.pdf"
+			(at 63.5 358.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Phoenix Contact TDPT, 2 Way 10.16mm Pitch PCB Terminal Block"
+			(at 80.01 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2534,8 +3260,107 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 41.91 35.56 0)
+		(property "lcsc" "C5354108"
+			(at 80.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "31.4"
+			(at 63.5 558.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1017531"
+			(at 63.5 658.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017531?qs=F5EMLAvA7ICogh5W9k2%2Fmw%3D%3D"
+			(at 63.5 758.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 63.5 858.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1017531"
+			(at 63.5 958.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7f33700e-5d5b-4da2-864b-190dd88700ef")
+		)
+		(pin "1"
+			(uuid "6b50caf7-cefe-4a4e-a11b-bc70665e1d61")
+		)
+		(pin "3"
+			(uuid "38ce95ae-e54d-4286-a1ca-523559e055ff")
+		)
+		(pin "4"
+			(uuid "b033da7e-54fd-40aa-bc5c-9dc80fe9919e")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 87.63 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e5518bd-a787-420a-af81-2a600bc6c2b6")
+		(property "Reference" "#PWR09"
+			(at 87.63 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.63 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2543,7 +3368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 30.48 0)
+			(at 87.63 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2551,8 +3376,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 41.91 30.48 0)
+		(property "Datasheet" ""
+			(at 87.63 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2560,8 +3385,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 41.91 30.48 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 87.63 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2570,96 +3395,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c18b2a2-70d7-43f9-b26a-b4f81e17d9bc")
+			(uuid "5fb6e3d2-411d-4793-bb59-e923612c951b")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRF4905")
-		(at 177.8 93.98 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3c2af65a-96ac-485c-aa89-ead556cf815b")
-		(property "Reference" "Q3"
-			(at 184.15 92.7099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRF4905"
-			(at 184.15 95.2499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 182.88 95.885 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-			(at 182.88 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
-			(at 177.8 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2564"
-			(at 177.8 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "46cc066a-fada-4c03-acfb-eff28715981e")
-		)
-		(pin "1"
-			(uuid "1f5342f9-e583-4f2a-9e15-32c2301aa707")
-		)
-		(pin "2"
-			(uuid "15b0ec0c-32a3-4cb0-ad97-862040b64c64")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "Q3")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -2667,34 +3408,32 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 166.37 76.2 0)
+		(at 72.39 111.76 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3f676ec5-a6f4-4a7e-a190-272ea90ea9bc")
-		(property "Reference" "R2"
-			(at 168.91 74.9299 0)
+		(uuid "36d19a14-4571-423d-9d0f-2c567c6e6e3c")
+		(property "Reference" "R1"
+			(at 72.39 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
-			(at 168.91 77.4699 0)
+		(property "Value" "100Ω"
+			(at 72.39 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 164.592 76.2 90)
+			(at 72.39 109.982 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2703,7 +3442,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 166.37 76.2 0)
+			(at 72.39 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2712,7 +3451,163 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 166.37 76.2 0)
+			(at 72.39 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2894648"
+			(at 72.39 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3c9ae786-b946-46c2-8ace-206edd8f103d")
+		)
+		(pin "1"
+			(uuid "2aabf88f-ad35-4999-ae01-f25ebfa4805a")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 111.76 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3bfc367c-e80a-4b43-ba3e-7bfcd4ee0414")
+		(property "Reference" "R3"
+			(at 171.45 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100Ω"
+			(at 171.45 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 171.45 109.982 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 171.45 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2894648"
+			(at 171.45 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d2aa41bb-e6ce-42d0-9279-2878f18d1b44")
+		)
+		(pin "1"
+			(uuid "f30e1621-4ec1-4445-970b-040b3c542396")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 179.07 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f676ec5-a6f4-4a7e-a190-272ea90ea9bc")
+		(property "Reference" "R4"
+			(at 181.61 118.1099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 181.61 120.6499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 177.292 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 179.07 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 179.07 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2721,7 +3616,7 @@
 			)
 		)
 		(property "LCSC" "C2894599"
-			(at 166.37 76.2 0)
+			(at 179.07 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2738,15 +3633,15 @@
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
-		(at 209.55 93.98 0)
+		(lib_id "IRF3710:IRF3710PBF")
+		(at 229.87 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2754,8 +3649,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "422588bc-94a8-4c5c-a9f9-d539c7a16fb4")
-		(property "Reference" "Q2"
-			(at 215.9 92.7099 0)
+		(property "Reference" "Q4"
+			(at 237.49 98.9329 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2763,8 +3658,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRF4905"
-			(at 215.9 95.2499 0)
+		(property "Value" "IRF3710"
+			(at 237.49 101.4729 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2773,28 +3668,25 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 214.63 95.885 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-			(at 214.63 97.79 0)
+			(at 229.87 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
-			(at 209.55 93.98 0)
+		(property "Datasheet" ""
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2803,7 +3695,52 @@
 			)
 		)
 		(property "LCSC" "C2564"
-			(at 209.55 93.98 0)
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "IRF3710PBF"
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon(英飞凌)"
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2562"
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 229.87 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "1个N沟道 耐压:100V 电流:57A"
+			(at 229.87 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2823,7 +3760,7 @@
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "Q2")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -2831,7 +3768,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 86.36 67.31 0)
+		(at 104.14 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2840,7 +3777,7 @@
 		(fields_autoplaced yes)
 		(uuid "44ec71f7-c5c7-4e77-91ae-51a407858f2b")
 		(property "Reference" "#PWR04"
-			(at 86.36 71.12 0)
+			(at 104.14 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2849,7 +3786,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 86.36 62.23 0)
+			(at 104.14 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2857,7 +3794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 67.31 0)
+			(at 104.14 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2866,7 +3803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 67.31 0)
+			(at 104.14 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2875,7 +3812,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 86.36 67.31 0)
+			(at 104.14 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2897,7 +3834,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
-		(at 86.36 111.76 90)
+		(at 91.44 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2906,7 +3843,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ca8e9d7-fe63-455b-abcc-e94d937a6ad6")
 		(property "Reference" "D1"
-			(at 91.44 110.5534 90)
+			(at 96.52 78.8034 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2915,7 +3852,7 @@
 			)
 		)
 		(property "Value" "MBR3060FCT"
-			(at 91.44 113.0934 90)
+			(at 96.52 81.3434 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2924,7 +3861,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220F-3_Vertical"
-			(at 86.36 110.49 0)
+			(at 91.44 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2933,7 +3870,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 86.36 110.49 0)
+			(at 91.44 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2942,7 +3879,7 @@
 			)
 		)
 		(property "Description" "Dual Schottky diode, common anode on pin 1"
-			(at 86.36 111.76 0)
+			(at 91.44 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2951,7 +3888,7 @@
 			)
 		)
 		(property "LCSC" "C2942724"
-			(at 86.36 111.76 0)
+			(at 91.44 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2969,7 +3906,7 @@
 			(uuid "e68e9d96-c65b-4e9e-9660-8b8adfb2cf09")
 		)
 		(instances
-			(project ""
+			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "D1")
 					(unit 1)
@@ -2978,8 +3915,135 @@
 		)
 	)
 	(symbol
+		(lib_id "IRF3710:IRF3710PBF")
+		(at 205.74 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "572fd9cb-8640-4280-b1ff-585cc727f282")
+		(property "Reference" "Q3"
+			(at 213.36 98.9329 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRF3710"
+			(at 213.36 101.4729 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2564"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "IRF3710PBF"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon(英飞凌)"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2562"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "1个N沟道 耐压:100V 电流:57A"
+			(at 205.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "f0cd41b2-edc1-40f6-8dea-3607a497b7f2")
+		)
+		(pin "1"
+			(uuid "784cfb77-f3b6-422c-a5f5-08633654aaf4")
+		)
+		(pin "2"
+			(uuid "3c832820-c30f-41fc-88e8-ec2fb23705b1")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:2SC1815")
-		(at 57.15 107.95 0)
+		(at 87.63 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2987,8 +4051,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cc7cdff-b86c-478d-a5b0-f69d006c1a38")
-		(property "Reference" "Q4"
-			(at 62.23 106.6799 0)
+		(property "Reference" "Q2"
+			(at 92.71 110.4899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2997,7 +4061,7 @@
 			)
 		)
 		(property "Value" "2SC1815"
-			(at 62.23 109.2199 0)
+			(at 92.71 113.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3006,7 +4070,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 62.23 109.855 0)
+			(at 92.71 113.665 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3017,7 +4081,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SC1815.pdf"
-			(at 57.15 107.95 0)
+			(at 87.63 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3027,7 +4091,7 @@
 			)
 		)
 		(property "Description" "0.15A Ic, 50V Vce, Low Noise Audio NPN Transistor, TO-92"
-			(at 57.15 107.95 0)
+			(at 87.63 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3047,7 +4111,7 @@
 		(instances
 			(project ""
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "Q4")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -3121,7 +4185,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 69.85 81.28 0)
+		(at 80.01 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3129,8 +4193,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6741f9c4-2bd8-411f-b80e-703d6c855f72")
-		(property "Reference" "R1"
-			(at 72.39 80.0099 0)
+		(property "Reference" "R2"
+			(at 82.55 118.1099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3139,7 +4203,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 72.39 82.5499 0)
+			(at 82.55 120.6499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3148,7 +4212,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 68.072 81.28 90)
+			(at 78.232 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3157,7 +4221,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 69.85 81.28 0)
+			(at 80.01 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3166,7 +4230,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 69.85 81.28 0)
+			(at 80.01 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3175,7 +4239,7 @@
 			)
 		)
 		(property "LCSC" "C2894599"
-			(at 69.85 81.28 0)
+			(at 80.01 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3190,9 +4254,9 @@
 			(uuid "21ff4752-fab4-435c-bc1b-9748fdfebf1c")
 		)
 		(instances
-			(project ""
+			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -3200,7 +4264,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
-		(at 212.09 111.76 90)
+		(at 218.44 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3208,8 +4272,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "744b2445-ad10-458a-be5d-e6761a0b0191")
-		(property "Reference" "D2"
-			(at 217.17 110.5534 90)
+		(property "Reference" "D3"
+			(at 223.52 78.8034 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3218,7 +4282,7 @@
 			)
 		)
 		(property "Value" "MBR3060FCT"
-			(at 217.17 113.0934 90)
+			(at 223.52 81.3434 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3227,7 +4291,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220F-3_Vertical"
-			(at 212.09 110.49 0)
+			(at 218.44 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3236,7 +4300,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 212.09 110.49 0)
+			(at 218.44 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3245,7 +4309,7 @@
 			)
 		)
 		(property "Description" "Dual Schottky diode, common anode on pin 1"
-			(at 212.09 111.76 0)
+			(at 218.44 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3254,7 +4318,7 @@
 			)
 		)
 		(property "LCSC" "C2942724"
-			(at 212.09 111.76 0)
+			(at 218.44 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3274,24 +4338,61 @@
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 41.91 21.59 0)
+		(lib_id "1017503_TDPT 2,5/2-SP-5,08:1017503")
+		(at 57.15 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "761a8742-6a6c-4c9d-81e8-5a57283da763")
-		(property "Reference" "#PWR01"
-			(at 41.91 25.4 0)
+		(uuid "802fae7b-f4c9-490f-882b-a9d5d5c3796f")
+		(property "Reference" "J3"
+			(at 75.184 137.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TRG_IN"
+			(at 66.548 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "1017503_TDPT 2,5_2-SP-5,08:1017503"
+			(at 78.74 235.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.phoenixcontact.com/de/produkte/1017503/pdf"
+			(at 78.74 335.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "PCB terminal block, nominal current: 32 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm?, Number of potentials: 2, Number of rows: 1, Number of positions per row: 2, product range: TDPT 2,5/..-SP, pitch: 5.08 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 ?, color: green, Pin layout: Linear double pinning, Solder pin [P]: 3.5 mm, type of packaging: packed in cardboard"
+			(at 57.15 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3299,16 +4400,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 41.91 16.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 21.59 0)
+		(property "lcsc" "C5349071"
+			(at 57.15 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3316,39 +4409,80 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 41.91 21.59 0)
+		(property "Height" "19.2"
+			(at 78.74 535.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 41.91 21.59 0)
+		(property "Mouser Part Number" "651-1017503"
+			(at 78.74 635.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 				(hide yes)
 			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017503?qs=F5EMLAvA7ICurcWsoxF7Hw%3D%3D"
+			(at 78.74 735.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 78.74 835.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1017503"
+			(at 78.74 935.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1f1df002-c5e3-435f-8508-6d50f587cdb3")
 		)
 		(pin "1"
-			(uuid "46925b9b-8c3f-4a0a-93e6-1f746281bc33")
+			(uuid "913db782-61c2-4f95-a9a5-5e8d53963aad")
+		)
+		(pin "3"
+			(uuid "92115dd4-f646-4832-b488-76508dfc6c02")
+		)
+		(pin "4"
+			(uuid "ce17a0e4-1ab1-4054-b679-3e8de9e52283")
 		)
 		(instances
-			(project ""
+			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#PWR01")
+					(reference "J3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
-		(at 83.82 93.98 0)
+		(lib_id "IRF3710:IRF3710PBF")
+		(at 101.6 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3357,7 +4491,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f62668b-fc15-4090-a8d8-15a7245dd75e")
 		(property "Reference" "Q1"
-			(at 90.17 92.7099 0)
+			(at 109.22 98.9329 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3365,8 +4499,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRF4905"
-			(at 90.17 95.2499 0)
+		(property "Value" "IRF3710"
+			(at 109.22 101.4729 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3375,28 +4509,25 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 88.9 95.885 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-			(at 88.9 97.79 0)
+			(at 101.6 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
-			(at 83.82 93.98 0)
+		(property "Datasheet" ""
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3405,7 +4536,52 @@
 			)
 		)
 		(property "LCSC" "C2564"
-			(at 83.82 93.98 0)
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "IRF3710PBF"
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon(英飞凌)"
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2562"
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 101.6 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "1个N沟道 耐压:100V 电流:57A"
+			(at 101.6 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3432,165 +4608,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 119.38 110.49 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99e7095b-0733-46f2-a24a-756c9268e329")
-		(property "Reference" "J1"
-			(at 121.92 110.4899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "INJ"
-			(at 121.92 113.0299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 119.38 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 119.38 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "dc3a5bdf-bdba-4aec-8b47-692e64c16154")
-		)
-		(pin "1"
-			(uuid "d386eab7-cb55-4d9c-b708-caf3a793df85")
-		)
-		(instances
-			(project ""
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 195.58 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a1895fd-7e45-4b6e-9cf4-d15ba528bd83")
-		(property "Reference" "R3"
-			(at 198.12 74.9299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 198.12 77.4699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 193.802 76.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 195.58 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 195.58 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2894599"
-			(at 195.58 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "404378e4-9f41-4886-9f00-047295243735")
-		)
-		(pin "1"
-			(uuid "560f652b-4e59-4140-9d84-a7ad519fdb16")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
-		(at 180.34 111.76 90)
+		(at 186.69 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "9ea4271a-c7b5-4c6f-99df-7c27029cad89")
-		(property "Reference" "D3"
-			(at 185.42 110.5534 90)
+		(property "Reference" "D2"
+			(at 191.77 78.8034 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3599,7 +4626,7 @@
 			)
 		)
 		(property "Value" "MBR3060FCT"
-			(at 185.42 113.0934 90)
+			(at 191.77 81.3434 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3608,7 +4635,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220F-3_Vertical"
-			(at 180.34 110.49 0)
+			(at 186.69 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3617,7 +4644,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 180.34 110.49 0)
+			(at 186.69 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3626,7 +4653,7 @@
 			)
 		)
 		(property "Description" "Dual Schottky diode, common anode on pin 1"
-			(at 180.34 111.76 0)
+			(at 186.69 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3635,7 +4662,7 @@
 			)
 		)
 		(property "LCSC" "C2942724"
-			(at 180.34 111.76 0)
+			(at 186.69 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3655,7 +4682,7 @@
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3663,7 +4690,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 125.73 0)
+		(at 104.14 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3672,7 +4699,7 @@
 		(fields_autoplaced yes)
 		(uuid "a23f89fe-ba1f-4756-b092-3a506d4bf14d")
 		(property "Reference" "#PWR05"
-			(at 86.36 132.08 0)
+			(at 104.14 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3681,7 +4708,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 130.81 0)
+			(at 104.14 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3689,7 +4716,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 125.73 0)
+			(at 104.14 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3698,7 +4725,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 125.73 0)
+			(at 104.14 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3707,7 +4734,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 125.73 0)
+			(at 104.14 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3729,7 +4756,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 125.73 0)
+		(at 229.87 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3738,7 +4765,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6d57b30-4b1c-48b2-b266-c5eca440f6b6")
 		(property "Reference" "#PWR07"
-			(at 212.09 132.08 0)
+			(at 229.87 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3747,7 +4774,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.09 130.81 0)
+			(at 229.87 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3755,7 +4782,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 125.73 0)
+			(at 229.87 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3764,7 +4791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 125.73 0)
+			(at 229.87 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3773,7 +4800,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 125.73 0)
+			(at 229.87 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3794,17 +4821,154 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 245.11 110.49 0)
+		(lib_id "1017531_TDPT16/2-SP-10,16-ZB:1017531")
+		(at 80.01 177.8 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c9156080-b310-4d0d-9ae1-ff19fda8f8f8")
+		(uuid "af3d12c4-d9cf-4dff-b055-8d9303fc7c4e")
+		(property "Reference" "J5"
+			(at 74.676 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "POWER_OUT"
+			(at 75.692 184.658 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "1017531_TDPT16/2-SP-10,16-ZB:1017531"
+			(at 63.5 272.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS40/DSANUWW004806.pdf"
+			(at 63.5 372.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Phoenix Contact TDPT, 2 Way 10.16mm Pitch PCB Terminal Block"
+			(at 80.01 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "lcsc" "C5354108"
+			(at 80.01 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "31.4"
+			(at 63.5 572.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1017531"
+			(at 63.5 672.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017531?qs=F5EMLAvA7ICogh5W9k2%2Fmw%3D%3D"
+			(at 63.5 772.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 63.5 872.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1017531"
+			(at 63.5 972.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "332773e5-7c72-4df1-8dd2-96e57daa8200")
+		)
+		(pin "1"
+			(uuid "aaa6805a-d1c4-4000-9e9b-bea8c4327585")
+		)
+		(pin "3"
+			(uuid "fdb2ce72-2532-40e4-8816-0e5913aaccb4")
+		)
+		(pin "4"
+			(uuid "b4047511-6ea4-4fe2-8936-ac0f8955cef3")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "1017531_TDPT16/2-SP-10,16-ZB:1017531")
+		(at 264.16 81.28 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "de3e5836-1257-4fc7-8b0c-6a437243861d")
 		(property "Reference" "J2"
-			(at 247.65 110.4899 0)
+			(at 258.826 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3813,7 +4977,7 @@
 			)
 		)
 		(property "Value" "STR"
-			(at 247.65 113.0299 0)
+			(at 258.826 87.884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3821,8 +4985,28 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 245.11 110.49 0)
+		(property "Footprint" "1017531_TDPT16/2-SP-10,16-ZB:1017531"
+			(at 247.65 176.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS40/DSANUWW004806.pdf"
+			(at 247.65 276.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Phoenix Contact TDPT, 2 Way 10.16mm Pitch PCB Terminal Block"
+			(at 264.16 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3830,8 +5014,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 245.11 110.49 0)
+		(property "lcsc" "C5354108"
+			(at 264.16 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3839,20 +5023,67 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 245.11 110.49 0)
+		(property "Height" "31.4"
+			(at 247.65 476.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1017531"
+			(at 247.65 576.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017531?qs=F5EMLAvA7ICogh5W9k2%2Fmw%3D%3D"
+			(at 247.65 676.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 247.65 776.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1017531"
+			(at 247.65 876.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 				(hide yes)
 			)
 		)
 		(pin "2"
-			(uuid "088f8e4f-6a15-4132-9c74-75287874b9df")
+			(uuid "0264045d-826e-44bf-90b1-74ed245c0a06")
 		)
 		(pin "1"
-			(uuid "4122a561-d539-4d13-9372-043afed84a6f")
+			(uuid "fda784f6-e611-40f1-8385-e8082c8a2733")
+		)
+		(pin "3"
+			(uuid "c902e139-460f-41fa-bf1d-0a9f712f7cf0")
+		)
+		(pin "4"
+			(uuid "f3492a7d-2da3-4dd4-9b44-b78802fdde38")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -3931,7 +5162,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:2SC1815")
-		(at 154.94 107.95 0)
+		(at 187.96 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3940,7 +5171,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee21b95d-7408-48f0-bb68-3a4fba1cde03")
 		(property "Reference" "Q5"
-			(at 160.02 106.6799 0)
+			(at 193.04 110.4899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3949,7 +5180,7 @@
 			)
 		)
 		(property "Value" "2SC1815"
-			(at 160.02 109.2199 0)
+			(at 193.04 113.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3958,7 +5189,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 160.02 109.855 0)
+			(at 193.04 113.665 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3969,7 +5200,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SC1815.pdf"
-			(at 154.94 107.95 0)
+			(at 187.96 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3979,7 +5210,7 @@
 			)
 		)
 		(property "Description" "0.15A Ic, 50V Vce, Low Noise Audio NPN Transistor, TO-92"
-			(at 154.94 107.95 0)
+			(at 187.96 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4000,6 +5231,72 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 52.07 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f363f804-b153-4790-981a-93cd86b194cc")
+		(property "Reference" "#PWR08"
+			(at 52.07 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 52.07 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 52.07 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1cab9a72-8e91-4649-818d-a3da2596352d")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
