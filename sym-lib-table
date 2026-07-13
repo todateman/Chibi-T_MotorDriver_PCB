@@ -1,6 +1,6 @@
 (sym_lib_table
-  (version 7)
-  (lib (name "IRF3710")(type "EasyEDA (JLCEDA) Pro")(uri "${KIPRJMOD}/IRF3710/IRF3710.elibz")(options "")(descr ""))
-  (lib (name "1017531_TDPT16/2-SP-10,16-ZB")(type "KiCad")(uri "${KIPRJMOD}/Phoenix Contact/1017531_TDPT16_2-SP-10,16-ZB/1017531.kicad_sym")(options "")(descr ""))
-  (lib (name "1017503_TDPT 2,5/2-SP-5,08")(type "KiCad")(uri "${KIPRJMOD}/Phoenix Contact/1017503_TDPT 2,5_2-SP-5,08/1017503.kicad_sym")(options "")(descr ""))
+	(version 7)
+	(lib (name "IRF3710") (type "EasyEDA (JLCEDA) Pro") (uri "${KIPRJMOD}/IRF3710/IRF3710.elibz") (options "") (descr ""))
+	(lib (name "1017531_TDPT16/2-SP-10,16-ZB") (type "KiCad") (uri "${KIPRJMOD}/Phoenix Contact/1017531_TDPT16_2-SP-10,16-ZB/1017531.kicad_sym") (options "") (descr ""))
+	(lib (name "1017503_TDPT 2,5/2-SP-5,08") (type "KiCad") (uri "${KIPRJMOD}/Phoenix Contact/1017503_TDPT 2,5_2-SP-5,08/1017503.kicad_sym") (options "") (descr ""))
 )

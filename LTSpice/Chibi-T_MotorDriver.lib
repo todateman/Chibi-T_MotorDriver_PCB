@@ -1,0 +1,8 @@
+* IRLZ34N 簡易モデル
+.model IRLZ34N NMOS (VTO=1.0 Ron=0.035 Rd=0.01)
+
+* ショットキーダイオード MBR10100CT 簡易モデル
+.model MBR10100 D (Is=1n Rs=0.01 N=1.0 BV=100 Cjo=100p)
+
+* TVSダイオード P6KE62A 簡易モデル
+.model P6KE62A D (Ron=0.1 BV=62 Ibv=1m Rs=0.1 Cjo=100p)

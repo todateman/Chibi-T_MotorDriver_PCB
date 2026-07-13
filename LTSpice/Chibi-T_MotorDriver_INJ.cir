@@ -1,0 +1,28 @@
+* Chibi-T MotorDriver - INJ channel verification (Rev: D1=P6KE33A TVSクランプ版)
+* Q1 IRLZ34N x1 / R1 100 / R2 10k / D1 P6KE33A (INJ- と GND の間, 閉弁高速化)
+* 負荷: 高抵抗インジェクタ相当 12ohm/10mH (低抵抗品は 3ohm/4mH に変更)
+.include irlz34n.spi
+
+Vbat BAT 0 DC 12
+Vtrg INJ_TRG 0 PULSE(0 5 2m 1u 1u 10m 20m)
+
+R1 INJ_TRG G1 100
+R2 G1 0 10k
+XQ1 INJM G1 0 irlz34n
+
+Rload BAT NL 12
+Lload NL INJM 10m
+
+* D1: P6KE33A ドレイン-GNDクランプ (旧MBR3060FCTショットキー還流から変更)
+D1 0 INJM DTVS33
+.model DTVS33 D(Is=1e-12 N=1 Rs=0.9 BV=33.7 Ibv=1m Cjo=500p)
+
+.tran 0 20m 0 1u
+
+* 確認ポイント:
+*  I(Lload) : ON中 ~1A / OFF後は~35Vクランプで急速減衰(1/4まで約0.26ms)
+*             旧ショットキー還流(約1ms)の約4倍高速 -> 閉弁遅れ改善
+*  V(INJM)  : OFF直後 最大~35V (IRLZ34N VDSS 55Vに対しマージン約20V)
+*  TVS吸収エネルギー: ~7.7mJ/回 (E=0.5*L*I^2*Vc/(Vc-Vbat))
+*             100Hz噴射でも平均~0.8W < P6KE定常定格5W
+.end
