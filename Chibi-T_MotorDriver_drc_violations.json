@@ -1,0 +1,1002 @@
+{
+  "board": "/Users/tomohirokusu/Library/CloudStorage/OneDrive-\u500b\u4eba\u7528/\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8/KiCad/Project/Chibi-T_MotorDriver_PCB/Chibi-T_MotorDriver.kicad_pcb",
+  "timestamp": "2026-08-16T18:05:51",
+  "total_violations": 98,
+  "violation_counts": {
+    "shorting_items": 7,
+    "solder_mask_bridge": 7,
+    "courtyards_overlap": 6,
+    "silk_edge_clearance": 2,
+    "holes_co_located": 1,
+    "lib_footprint_mismatch": 8,
+    "silk_overlap": 46,
+    "silk_over_copper": 21
+  },
+  "severity_counts": {
+    "error": 14,
+    "warning": 84,
+    "info": 0
+  },
+  "violations": [
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 /INJ- \u3068 INJ-)",
+      "location": {
+        "x": 186.945,
+        "y": 116.95,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 186.945,
+        "y": 108.25,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 189.29,
+        "y": 101.662,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 189.29,
+        "y": 101.662,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "shorting_items",
+      "severity": "error",
+      "message": "\uff12\u3064\u306e\u30cd\u30c3\u30c8\u3092\u77ed\u7d61\u3059\u308b\u30a2\u30a4\u30c6\u30e0 (\u30cd\u30c3\u30c8 INJ- \u3068 /INJ-)",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 198.5,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 186.945,
+        "y": 116.95,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 189.29,
+        "y": 105.905,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 189.29,
+        "y": 100.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "\u7570\u306a\u308b\u30cd\u30c3\u30c8\u306e\u30a2\u30a4\u30c6\u30e0\u304c\u88cf\u9762\u30cf\u30f3\u30c0\u30de\u30b9\u30af\u306e\u30a2\u30d1\u30fc\u30c1\u30e3\u3067\u63a5\u7d9a\u3055\u308c\u3066\u3044\u308b",
+      "location": {
+        "x": 189.29,
+        "y": 100.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 108.391,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 96.5,
+        "y": 134.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 122.996,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 166.684,
+        "y": 74.672,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 195.96,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "warning",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 152.206,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "\u57fa\u677f\u7aef\u3067\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u304c\u5207\u308a\u53d6\u3089\u308c\u3066\u3044\u308b (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0163 mm)",
+      "location": {
+        "x": 91.5,
+        "y": 137.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "\u57fa\u677f\u7aef\u3067\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u304c\u5207\u308a\u53d6\u3089\u308c\u3066\u3044\u308b (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0163 mm)",
+      "location": {
+        "x": 91.5,
+        "y": 137.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "holes_co_located",
+      "severity": "warning",
+      "message": "Drilled holes co-located",
+      "location": {
+        "x": 96.5,
+        "y": 134.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'TO-220F-3_Vertical' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Package_TO_SOT_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 108.391,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'TO-220F-3_Vertical' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Package_TO_SOT_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 122.996,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Resistor_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 205.8,
+        "y": 88.708,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'TO-220-3_Vertical' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Package_TO_SOT_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 195.96,
+        "y": 74.738,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Resistor_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 172.78,
+        "y": 88.708,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Resistor_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 199.45,
+        "y": 105.98,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Resistor_THT' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 172.78,
+        "y": 92.428,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'Heatsink_F5-8_hole_small_120_long_TO220_Vertical' \u304c\u3001\u30e9\u30a4\u30d6\u30e9\u30ea 'Heatsink_F5-8_hole_small_120_long_TO220_Vertical' \u306e\u30b3\u30d4\u30fc\u3068\u4e00\u81f4\u3057\u307e\u305b\u3093",
+      "location": {
+        "x": 162.0,
+        "y": 71.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0924 mm)",
+      "location": {
+        "x": 210.06,
+        "y": 117.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 221.02,
+        "y": 117.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0863 mm)",
+      "location": {
+        "x": 213.0,
+        "y": 120.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 211.81,
+        "y": 113.25,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 215.683679,
+        "y": 112.822835,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 211.81,
+        "y": 113.25,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 222.77,
+        "y": 113.25,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.1103 mm)",
+      "location": {
+        "x": 210.06,
+        "y": 135.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0842 mm)",
+      "location": {
+        "x": 208.5,
+        "y": 124.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0076 mm)",
+      "location": {
+        "x": 210.06,
+        "y": 135.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 139.902,
+        "y": 128.346,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 137.982,
+        "y": 131.126,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 137.982,
+        "y": 131.126,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 116.181,
+        "y": 71.57,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 149.636,
+        "y": 71.478,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 152.896,
+        "y": 71.478,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 174.334,
+        "y": 71.412,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 120.286,
+        "y": 71.57,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 200.351,
+        "y": 71.468,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 102.0,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.1122 mm)",
+      "location": {
+        "x": 159.856,
+        "y": 76.098,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.1122 mm)",
+      "location": {
+        "x": 174.334,
+        "y": 76.032,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 157.046,
+        "y": 86.915,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 157.166,
+        "y": 86.915,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 157.286,
+        "y": 86.915,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.1431 mm)",
+      "location": {
+        "x": 184.21,
+        "y": 101.662,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 186.87,
+        "y": 103.582,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u30af\u30ea\u30a2\u30e9\u30f3\u30b9 (\u57fa\u677f\u306e\u8a2d\u5b9a\u306e\u30b7\u30eb\u30af\u30b9\u30af\u30ea\u30fc\u30f3\u306e\u5236\u7d04 \u30af\u30ea\u30a2\u30e9\u30f3\u30b9 0.1524 mm; \u73fe\u72b6 0.0000 mm)",
+      "location": {
+        "x": 186.99,
+        "y": 103.582,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 208.5,
+        "y": 124.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 208.5,
+        "y": 124.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 213.0,
+        "y": 120.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 214.75,
+        "y": 97.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 100.5,
+        "y": 133.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 100.5,
+        "y": 133.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 109.661,
+        "y": 73.038,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 109.661,
+        "y": 73.038,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 112.261,
+        "y": 73.038,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 112.261,
+        "y": 73.038,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 124.2,
+        "y": 73.2,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 124.2,
+        "y": 73.2,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 126.8,
+        "y": 73.2,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 153.4,
+        "y": 73.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 168.0,
+        "y": 73.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 168.0,
+        "y": 73.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 170.6,
+        "y": 73.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 197.2,
+        "y": 73.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 197.2,
+        "y": 73.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 197.2,
+        "y": 73.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 199.8,
+        "y": 73.3,
+        "unit": "mm"
+      }
+    }
+  ]
+}
