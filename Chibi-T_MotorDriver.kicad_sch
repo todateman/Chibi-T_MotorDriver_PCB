@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Chibi-T MotorDriver")
-		(date "2026-11-21")
-		(rev "2.10")
+		(date "2026-11-22")
+		(rev "2.11")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
@@ -4292,7 +4292,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "D4: P6KE33A ドレイン-GNDクランプ (VCL max 45.7V < IRLZ34N VDSS 55V)"
+	(text "D4: P6KE33A ドレイン-GNDクランプ (VCL max 45.7V < IRLB3036PBF VDSS 60V)"
 		(exclude_from_sim no)
 		(at 172.72 120.02 0)
 		(effects
@@ -4303,7 +4303,7 @@
 		)
 		(uuid "5b630712-6f91-46c6-91ab-dd35b9d41455")
 	)
-	(text "STR出力: スターターリレー(マグネットスイッチ)コイル駆動用\n※車体アース式スターターモーターの直接駆動は不可(ローサイドスイッチ構成)\n※負荷は2端子(フローティング)であること"
+	(text "STR出力: 2線式スターターモーター直接駆動(運転 約30A)/ リレーコイル駆動\nQ2/Q3 = IRLB3036PBF ×2並列。モーター − は J2-3/4(STR−)へ接続し、バッテリー − に直結しないこと\n※ケース/−端子が車体アースのモーターは駆動不可(ローサイドスイッチ構成)"
 		(exclude_from_sim no)
 		(at 207.01 36.83 0)
 		(effects
@@ -6357,7 +6357,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRLZ34N"
+		(property "Value" "IRLB3036PBF"
 			(at 210.82 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6381,7 +6381,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irlz34npbf.pdf?fileId=5546d462533600a40153567206892720"
+		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/irlb3036/"
 			(at 209.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6393,7 +6393,18 @@
 				(justify left)
 			)
 		)
-		(property "Description" "30A Id, 55V Vds, 35mOhm Rds, N-Channel HEXFET Power MOSFET, TO-220AB"
+		(property "Description" "195A Id, 60V Vds, 2.4mOhm Rds(10V) / 2.8mOhm(4.5V), logic-level N-Channel MOSFET, TO-220AB (STR 30A starter motor direct drive)"
+			(at 204.47 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRLB3036PBF"
 			(at 204.47 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9759,7 +9770,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRLZ34N"
+		(property "Value" "IRLB3036PBF"
 			(at 261.62 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9783,7 +9794,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irlz34npbf.pdf?fileId=5546d462533600a40153567206892720"
+		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/irlb3036/"
 			(at 260.35 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9795,7 +9806,18 @@
 				(justify left)
 			)
 		)
-		(property "Description" "30A Id, 55V Vds, 35mOhm Rds, N-Channel HEXFET Power MOSFET, TO-220AB"
+		(property "Description" "195A Id, 60V Vds, 2.4mOhm Rds(10V) / 2.8mOhm(4.5V), logic-level N-Channel MOSFET, TO-220AB (STR 30A starter motor direct drive)"
+			(at 255.27 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRLB3036PBF"
 			(at 255.27 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12403,95 +12425,15 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 135.89 139.7 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "53bf8897-b06e-4541-a17f-214a570a28a3")
-		(property "Reference" "F1"
-			(at 135.89 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	(wire
+		(pts
+			(xy 132.08 139.7) (xy 139.7 139.7)
 		)
-		(property "Value" "3A"
-			(at 135.89 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
-			(at 135.89 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "STR branch fuse (mini blade, size to relay coil current)"
-			(at 135.89 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "Keystone 3568 + mini blade fuse"
-			(at 135.89 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ff11328-34f7-406d-a87c-3e925e1de9e5")
-		)
-		(pin "2"
-			(uuid "2e3eb936-f1aa-49b8-8860-6d3e27f92609")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "e3bdc862-5100-452d-8fa2-89c91f68c0e9")
 	)
 	(wire
 		(pts
@@ -13023,7 +12965,7 @@
 			)
 		)
 	)
-	(text "電源入力保護 (2026-11): D7 P6KE24A = +BATT_IN–GNDPWR サージ保護(J4直近に配置)\nF1 3A: STR系 / F2 5A: DC-DC系(ミニ平型)\nD8 + C7 2200µF: DC-DC入力の瞬低保持(クランキング時)"
+	(text "電源入力保護 (2026-11): D7 P6KE24A = +BATT_IN–GNDPWR サージ保護(J4直近に配置)\nSTR系はモーター電流(30A)が流れるため基板上ヒューズなし → J4上流に40Aメインヒューズ必須\nF2 5A: DC-DC系(ミニ平型)\nD8 + C7 2200µF: DC-DC入力の瞬低保持(クランキング時)"
 		(exclude_from_sim no)
 		(at 175.26 160.02 0)
 		(effects
