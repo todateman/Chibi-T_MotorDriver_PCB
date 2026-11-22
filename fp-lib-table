@@ -5,4 +5,5 @@
 	(lib (name "1017531_TDPT16/2-SP-10,16-ZB") (type "KiCad") (uri "${KIPRJMOD}/Phoenix Contact/1017531_TDPT16_2-SP-10,16-ZB") (options "") (descr ""))
 	(lib (name "1017503_TDPT 2,5_2-SP-5,08") (type "KiCad") (uri "${KIPRJMOD}/Phoenix Contact/1017503_TDPT 2,5_2-SP-5,08") (options "") (descr ""))
 	(lib (name "Heatsink_F5-8_hole_small_120_long_TO220_Vertical") (type "KiCad") (uri "${KIPRJMOD}/Heatsink_F5-8_hole_small_120_long_TO220_Vertical.pretty") (options "") (descr ""))
+	(lib (name "ML-950") (type "KiCad") (uri "${KIPRJMOD}/ML-950.pretty") (options "") (descr ""))
 )
