@@ -7,7 +7,7 @@
 	(title_block
 		(title "Chibi-T MotorDriver")
 		(date "2026-11-22")
-		(rev "2.11")
+		(rev "2.12")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
@@ -1116,6 +1116,251 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1597,6 +1842,172 @@
 				)
 			)
 			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -2487,6 +2898,496 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Isolator:TLP2745"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.112 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TLP2745"
+				(at 1.016 9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SO-6L_10x3.84mm_P1.27mm"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=29405&prodName=TLP2745"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10-Mbps low-power non inverting photocouple,5 kVrms, 4.5 - 30 Vdd, push-pull output"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Photocouple highspeed non inverting push-pull output"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SO*6L*10x3.84mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLP2745_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -5.08) (xy -5.08 -5.08) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.096 0.889) (xy -4.064 0.889) (xy -5.08 -0.762) (xy -6.096 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.096 -0.889) (xy -4.064 -0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -5.08 0.9144)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -5.08 5.08) (xy -7.62 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.016) (xy -5.08 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -1.27) (xy -5.08 -0.9144)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 0.508) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 -0.762) (xy -2.032 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.27) (xy -2.3368 1.3208)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.27) (xy -2.1844 0.9652)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0) (xy -2.3368 0.0508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0) (xy -2.1844 -0.3048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.5946) (xy 0 1.7018)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -7.62) (xy 0 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.1524 -0.889) (xy -0.1016 -0.635) (xy 0.4064 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.9144 0.889) (xy 0.9144 -1.143) (xy -0.8636 -1.143)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.9144 0.889) (xy 0.6604 0.635) (xy 1.1684 0.635) (xy 0.9144 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.4224 1.651)
+					(mid 2.5738 1.1514)
+					(end 3.0734 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.4224 1.651) (xy -1.6256 1.651) (xy -1.6256 -1.651) (xy 1.4224 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.0734 0)
+					(mid 2.6076 -1.1853)
+					(end 1.4224 -1.651)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.6764 1.143) (xy 0.1524 1.143) (xy 0.1524 -0.889) (xy 0.4064 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.5946 0) (xy 3.0734 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TLP2745_1_1"
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Controller:LM3478QMM"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2719,6 +3620,163 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:APE8865N-12-HF-3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "APE8865N-12-HF-3"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.tme.eu/fr/Document/ced3461ed31ea70a3c416fb648e0cde7/APE8865-3.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "300mA Low Dropout Voltage Regulator, Fixed Output 1.2V, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "300mA LDO Regulator Fixed Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "APE8865N-12-HF-3_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "APE8865N-12-HF-3_1_1"
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3272,6 +4330,320 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:IRF9540N"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IRF9540N"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf9540n.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "-23A Id, -100V Vds, 117mOhm Rds, P-Channel HEXFET Power MOSFET, TO-220"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET HEXFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?220*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IRF9540N_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IRF9540N_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4303,6 +5675,17 @@
 		)
 		(uuid "148dcf46-4b54-4379-8df5-e113fa817f51")
 	)
+	(text "STR出力(Rev 2.12): P-ch ハイサイドスイッチ(IRF4905 ×2)でスターターモーター + 側を開閉\nモーター + は J2-3/4(STR_OUT)、モーター −(ケース接地)は J2-1/2(GNDPWR)\nU1 ON → R8 経由でゲートを引き下げ ON / U1 OFF → R4,R6 でゲート = ソース(OFF、フェイルセーフ)"
+		(exclude_from_sim no)
+		(at 176.784 35.306 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c4881d3-827a-4ffe-901d-0e56a49a8227")
+	)
 	(text "J7: Arduino(ECU) VIN 給電(DC-DC二次側12V)"
 		(exclude_from_sim no)
 		(at 48.26 143.51 0)
@@ -4314,28 +5697,16 @@
 		)
 		(uuid "3f0cb619-374e-4d12-ae83-45cc6ac4ccb5")
 	)
-	(text "D4: P6KE33A ドレイン-GNDクランプ (VCL max 45.7V < IRLB3036PBF VDSS 60V)"
+	(text "D6: VGS を −13V にクランプ / D4: FET の S-D 間をクランプ(VCL max 45.7V < VDSS 55V)\nD2/D3: SK1010C(モーター還流、J2 直近)/ C3+R7: スナバ"
 		(exclude_from_sim no)
-		(at 172.72 120.02 0)
+		(at 152.4 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5b630712-6f91-46c6-91ab-dd35b9d41455")
-	)
-	(text "STR出力: 2線式スターターモーター直接駆動(運転 約30A)/ リレーコイル駆動\nQ2/Q3 = IRLB3036PBF ×2並列。モーター − は J2-3/4(STR−)へ接続し、バッテリー − に直結しないこと\n※ケース/−端子が車体アースのモーターは駆動不可(ローサイドスイッチ構成)"
-		(exclude_from_sim no)
-		(at 176.784 35.306 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d9d5a3b-30fd-459b-afb7-df88672ad4f5")
+		(uuid "5864dcf2-c22d-45bf-83d6-a4c26d20364b")
 	)
 	(text "D5: SMBJ15A DC-DC出力(+12V)側サージ保護 ※バッテリー入力側は D7"
 		(exclude_from_sim no)
@@ -4348,7 +5719,7 @@
 		)
 		(uuid "702ebee8-13b3-4658-84d8-961aeb001eed")
 	)
-	(text "J3-4: Arduino GND接続用(必須)\n信号リターン経路。Arduino GNDと本基板GNDを共通化しないとFETは動作しない"
+	(text "J3-5: Arduino GND接続用(必須)\n信号リターン経路。Arduino GNDと本基板GNDを共通化しないとFETは動作しない"
 		(exclude_from_sim no)
 		(at 49.276 121.666 0)
 		(effects
@@ -4360,7 +5731,7 @@
 		)
 		(uuid "9b1810c5-056e-4959-98ec-54aa6ec26f85")
 	)
-	(text "V_MON(J3-3) = +12V × 10k/(33k+10k)\n16.8Vで約3.9V → Arduino ADC"
+	(text "V_MON(J3-4) = +12V × 10k/(33k+10k)\n16.8Vで約3.9V → Arduino ADC"
 		(exclude_from_sim no)
 		(at 49.53 114.554 0)
 		(effects
@@ -4370,17 +5741,6 @@
 			(justify left bottom)
 		)
 		(uuid "ca4d4341-f78a-445d-89bc-01f67149d970")
-	)
-	(text "D6: 1SMA4743A(13V/1W) ゲート保護。VGS 16V 未満にクランプ"
-		(exclude_from_sim no)
-		(at 139.7 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cedfad85-9d22-4e41-b40c-a64e74c88cd9")
 	)
 	(text "電源入力保護 (2026-11): D7 SMBJ20A = +BATT_IN–GNDPWR サージ保護(J4直近に配置)\nSTR系はモーター電流(30A)が流れるため基板上ヒューズなし → J4上流に40Aメインヒューズ必須\nF2 5A: DC-DC系(ミニ平型)\nD8 + C7 2200µF: DC-DC入力の瞬低保持(クランキング時)"
 		(exclude_from_sim no)
@@ -4404,11 +5764,16 @@
 		)
 		(uuid "ee6ebafd-6663-4614-98b6-98744d411478")
 	)
-	(junction
-		(at 213.36 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01ec52f8-effe-46b2-9666-1b5ce9c38661")
+	(text "IGT 絶縁駆動(Rev 2.12): J3-5 IGN_TRG → R13 → U2 TLP2745(非反転)\n→ R14 → J8-1 → コイル IGT。U2 出力側は U3(+BATT→5V)で給電\nArduino 停止時は IGT = LOW。コイル +B はバッテリーから直接給電"
+		(exclude_from_sim no)
+		(at 196.85 164 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef39f855-a35b-4369-9142-9c132a5c393d")
 	)
 	(junction
 		(at 67.31 161.29)
@@ -4423,22 +5788,16 @@
 		(uuid "0a7f473b-3558-45db-82a3-bf16b53f8c14")
 	)
 	(junction
-		(at 234.95 107.95)
+		(at 270.51 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0a8dd47b-6ab4-4ec3-a4fa-9269344d1a5c")
+		(uuid "123b061f-130c-4310-8348-88276839ebe6")
 	)
 	(junction
 		(at 53.34 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a344b06-4ee9-492b-8951-62d914ffa92e")
-	)
-	(junction
-		(at 185.42 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1af1467f-6964-4f1e-b339-ea56585f729f")
 	)
 	(junction
 		(at 62.23 71.12)
@@ -4459,40 +5818,16 @@
 		(uuid "2b20ad39-5963-406c-9c6a-345613236825")
 	)
 	(junction
-		(at 185.42 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ba0ae6d-3df3-4295-b2a3-328edefe13d4")
-	)
-	(junction
-		(at 207.01 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31280697-346e-40ca-b03f-a8103c685932")
-	)
-	(junction
 		(at 143.51 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36c87fa6-b627-48b2-88f5-72e1c96fd0c0")
 	)
 	(junction
-		(at 184.15 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "375caf5c-8a03-4a14-a85f-6f274a52ed4a")
-	)
-	(junction
 		(at 107.95 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4323769c-1d06-4e1e-a978-065c2850e1d2")
-	)
-	(junction
-		(at 170.18 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "498208dd-ccd1-46d7-963b-0dae50c698da")
 	)
 	(junction
 		(at 173.99 144.78)
@@ -4513,18 +5848,6 @@
 		(uuid "5242caf0-312d-44ea-ad93-7c0d540ed761")
 	)
 	(junction
-		(at 184.15 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "547cab9b-8c8c-43cf-93b2-0ad1215751cc")
-	)
-	(junction
-		(at 257.81 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "582362ab-44a3-49b8-980d-d7b2264a29ea")
-	)
-	(junction
 		(at 107.95 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4537,52 +5860,16 @@
 		(uuid "67c04b46-aa19-455f-a50d-cb746cfe5ed5")
 	)
 	(junction
-		(at 228.6 107.95)
+		(at 271.78 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "73009b98-fb56-4768-80be-9c2581b33385")
-	)
-	(junction
-		(at 270.51 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77ffe6c0-316f-4683-b2b2-6090681bfea9")
-	)
-	(junction
-		(at 257.81 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f2a4e86-1187-4948-8994-10898ac9b146")
-	)
-	(junction
-		(at 228.6 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f71f500-24a4-4bcd-8d17-a43372c03f58")
-	)
-	(junction
-		(at 185.42 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a184ac48-5ef9-4e5e-9ef6-2fbaab2905a4")
+		(uuid "97c4a07e-5c07-419b-9ae0-ff55e7b94d7d")
 	)
 	(junction
 		(at 53.34 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7e3c612-d7a2-46ee-af7a-b4825afcb2a3")
-	)
-	(junction
-		(at 213.36 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1f2b73a-c5e7-4e86-8225-02c1f674f1e0")
-	)
-	(junction
-		(at 250.19 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c019b8e9-9897-40f1-afc6-de6380f0b406")
 	)
 	(junction
 		(at 46.99 80.01)
@@ -4602,55 +5889,9 @@
 		(color 0 0 0 0)
 		(uuid "d1860026-e5d3-49ab-8a46-5f8314c74579")
 	)
-	(junction
-		(at 234.95 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d186193a-99e3-453f-a6b3-e3f7c853a082")
-	)
-	(junction
-		(at 217.17 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e44f515c-f323-49ed-a886-495cc7e024a8")
-	)
-	(junction
-		(at 217.17 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1f762f6-13e3-482a-9dc5-9e74cc4769f3")
-	)
-	(junction
-		(at 213.36 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2d0ed4c-c982-4f4e-96ff-f5dc7ad1095f")
-	)
-	(junction
-		(at 168.91 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbc654ba-bb4f-460a-bfe4-2ea22e88fe5e")
-	)
-	(wire
-		(pts
-			(xy 170.18 102.87) (xy 170.18 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "006b7beb-9f37-439c-b166-795135df2912")
-	)
-	(wire
-		(pts
-			(xy 184.15 87.63) (xy 184.15 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "031001c0-ff91-4657-a4c2-acfa01fcf71b")
+	(no_connect
+		(at 238.76 121.92)
+		(uuid "ccc36979-c025-4630-9b61-9cdc82d64549")
 	)
 	(wire
 		(pts
@@ -4664,16 +5905,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 74.93) (xy 158.75 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0329d8b1-9c83-4e19-b7c8-9455d0defa6a")
-	)
-	(wire
-		(pts
 			(xy 62.23 71.12) (xy 62.23 74.93)
 		)
 		(stroke
@@ -4684,43 +5915,13 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 67.31) (xy 158.75 54.61)
+			(xy 233.68 78.74) (xy 231.14 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "040174ef-158a-455c-9d8c-827ce56306ef")
-	)
-	(wire
-		(pts
-			(xy 30.48 118.11) (xy 30.48 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05885f98-6c3a-496d-a943-43d13aef8ed8")
-	)
-	(wire
-		(pts
-			(xy 168.91 57.15) (xy 168.91 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "071aae8f-dd5d-4b4b-a0f2-036273d5a256")
-	)
-	(wire
-		(pts
-			(xy 184.15 104.14) (xy 184.15 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09c14358-8436-4677-aded-2e2a37ee6d81")
+		(uuid "0623e619-47cf-42b3-8092-87b56b9e4724")
 	)
 	(wire
 		(pts
@@ -4734,46 +5935,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 87.63) (xy 199.39 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0aa1773a-5a4f-4a14-9420-fb194f7b7dfd")
-	)
-	(wire
-		(pts
-			(xy 207.01 92.71) (xy 207.01 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d2af397-8f29-4f23-ba60-f75543c815f9")
-	)
-	(wire
-		(pts
-			(xy 185.42 69.85) (xy 187.96 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d862556-58cb-480a-88b2-9546dcc0185d")
-	)
-	(wire
-		(pts
-			(xy 228.6 45.72) (xy 228.6 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11e69042-e071-4740-84ca-646c200d9c13")
-	)
-	(wire
-		(pts
 			(xy 134.62 88.9) (xy 140.97 88.9)
 		)
 		(stroke
@@ -4781,16 +5942,6 @@
 			(type default)
 		)
 		(uuid "14634e28-0d91-4e9b-8e1d-1f2688eb5f9f")
-	)
-	(wire
-		(pts
-			(xy 185.42 54.61) (xy 185.42 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b3237e3-8911-4531-b466-48c485bd03b2")
 	)
 	(wire
 		(pts
@@ -4804,23 +5955,53 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 54.61) (xy 168.91 54.61)
+			(xy 269.24 97.79) (xy 271.78 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1be48fc1-242b-4f49-96ec-b904e6c527e2")
+		(uuid "1ca58f85-f953-458c-b44a-164a3a77e42d")
 	)
 	(wire
 		(pts
-			(xy 182.88 69.85) (xy 185.42 69.85)
+			(xy 213.36 135.89) (xy 213.36 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21e40b9f-da2f-4386-b57c-db61893efb16")
+		(uuid "1d5049e1-3eed-4613-992a-7b0e50630c48")
+	)
+	(wire
+		(pts
+			(xy 200.66 128.27) (xy 200.66 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fa67e29-66ab-4299-ae6c-db9cd5a2eb55")
+	)
+	(wire
+		(pts
+			(xy 275.59 78.74) (xy 275.59 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21530c68-2bc0-44c2-bd8f-19e84327455c")
+	)
+	(wire
+		(pts
+			(xy 275.59 71.12) (xy 275.59 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21f1917f-2d80-4499-b814-1fae8e03bffc")
 	)
 	(wire
 		(pts
@@ -4831,6 +6012,26 @@
 			(type default)
 		)
 		(uuid "225eb48c-c172-455f-8139-6d2d65560812")
+	)
+	(wire
+		(pts
+			(xy 156.21 93.98) (xy 158.75 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "227e2668-68b2-402d-80f5-e144f4f5fbea")
+	)
+	(wire
+		(pts
+			(xy 246.38 111.76) (xy 246.38 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b48ab5-da04-46b3-82fb-6ed549d8bb8a")
 	)
 	(wire
 		(pts
@@ -4874,36 +6075,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 77.47) (xy 270.51 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28b1d251-2596-4c1a-b836-9704f6b87b32")
-	)
-	(wire
-		(pts
-			(xy 213.36 77.47) (xy 217.17 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c954620-03f9-40a4-9c08-9a288dfab75b")
-	)
-	(wire
-		(pts
-			(xy 270.51 54.61) (xy 270.51 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cb5efa7-bf8f-45f1-b5d8-c8a715419d20")
-	)
-	(wire
-		(pts
 			(xy 67.31 156.21) (xy 67.31 161.29)
 		)
 		(stroke
@@ -4931,6 +6102,16 @@
 			(type default)
 		)
 		(uuid "2fe4bfcd-b37e-4db9-850f-0530f95b9551")
+	)
+	(wire
+		(pts
+			(xy 248.92 95.25) (xy 246.38 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "312b9471-fba7-4f77-a17e-86a0d8cf23dc")
 	)
 	(wire
 		(pts
@@ -4994,6 +6175,26 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 50.8) (xy 218.44 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a174ac8-1e0c-4a13-a9ba-192fa480b6ee")
+	)
+	(wire
+		(pts
+			(xy 207.01 116.84) (xy 204.47 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e5ca73f-12c4-43cd-9142-21f101d4ca97")
+	)
+	(wire
+		(pts
 			(xy 33.02 80.01) (xy 35.56 80.01)
 		)
 		(stroke
@@ -5004,23 +6205,33 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 88.9) (xy 158.75 88.9)
+			(xy 189.23 91.44) (xy 189.23 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "459195f9-a817-47b5-b3c8-8931b311737f")
+		(uuid "40cdab31-bc4f-45eb-8a82-0ad8d6fcc912")
 	)
 	(wire
 		(pts
-			(xy 170.18 93.98) (xy 223.52 93.98)
+			(xy 25.4 120.65) (xy 35.56 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45d1ab51-d3cf-46da-ae26-dbf87972aba5")
+		(uuid "420b0594-d723-4731-869b-c022605553dc")
+	)
+	(wire
+		(pts
+			(xy 236.22 127) (xy 233.68 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "435b28ff-6977-430f-a462-c7032f675b13")
 	)
 	(wire
 		(pts
@@ -5064,13 +6275,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 54.61) (xy 228.6 54.61)
+			(xy 200.66 135.89) (xy 200.66 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "47fcd1a9-85cc-44b0-95b2-69dc13e25109")
+		(uuid "494f4916-489d-4a68-ab99-17d7ec55a159")
 	)
 	(wire
 		(pts
@@ -5104,6 +6315,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 60.96) (xy 218.44 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e66b653-fd00-4dce-9c09-2ba04628be2d")
+	)
+	(wire
+		(pts
 			(xy 46.99 80.01) (xy 54.61 80.01)
 		)
 		(stroke
@@ -5111,6 +6332,16 @@
 			(type default)
 		)
 		(uuid "4e816269-1260-42d2-a3e3-2e0b1bd01155")
+	)
+	(wire
+		(pts
+			(xy 256.54 50.8) (xy 256.54 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f0b337a-8a92-4909-80b5-6d769aca9321")
 	)
 	(wire
 		(pts
@@ -5144,6 +6375,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 99.06) (xy 176.53 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "535770f7-4e75-403c-9249-bb760b54bff1")
+	)
+	(wire
+		(pts
 			(xy 107.95 163.83) (xy 107.95 161.29)
 		)
 		(stroke
@@ -5164,6 +6405,26 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 121.92) (xy 257.81 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54f9f362-3d27-4b39-81ff-5a9272bf5288")
+	)
+	(wire
+		(pts
+			(xy 265.43 121.92) (xy 270.51 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5674daf2-a567-4fda-931b-a603cdabd099")
+	)
+	(wire
+		(pts
 			(xy 121.92 24.13) (xy 121.92 21.59)
 		)
 		(stroke
@@ -5174,23 +6435,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 107.95) (xy 234.95 107.95)
+			(xy 201.93 78.74) (xy 204.47 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58ae467d-7233-4907-9455-db0e1581442e")
-	)
-	(wire
-		(pts
-			(xy 170.18 87.63) (xy 170.18 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59f6c680-8037-4c33-8820-902c891de0bc")
+		(uuid "5afe83e2-4f11-4137-bf10-8a3c13a90db2")
 	)
 	(wire
 		(pts
@@ -5201,26 +6452,6 @@
 			(type default)
 		)
 		(uuid "5f27e0a1-2560-48c7-8f1b-aa11ec6611aa")
-	)
-	(wire
-		(pts
-			(xy 185.42 77.47) (xy 213.36 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fd8f307-09d1-46cf-8166-b4d2afbb640e")
-	)
-	(wire
-		(pts
-			(xy 185.42 54.61) (xy 213.36 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "610a6b4a-ef57-41ab-8709-561271e13b74")
 	)
 	(wire
 		(pts
@@ -5244,16 +6475,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 87.63) (xy 184.15 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63341be3-9f8e-4706-a53b-1c4f94d2e865")
-	)
-	(wire
-		(pts
 			(xy 121.92 31.75) (xy 121.92 34.29)
 		)
 		(stroke
@@ -5274,43 +6495,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 54.61) (xy 250.19 54.61)
+			(xy 241.3 71.12) (xy 243.84 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6909cec5-6dd6-4627-aa24-ed0635f5dbc8")
-	)
-	(wire
-		(pts
-			(xy 215.9 69.85) (xy 215.9 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a1c7a49-1e55-46d3-a4a8-1ee7aca18605")
-	)
-	(wire
-		(pts
-			(xy 234.95 107.95) (xy 257.81 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a55b426-ec6b-4b2c-b610-eb115a0aa892")
-	)
-	(wire
-		(pts
-			(xy 234.95 93.98) (xy 234.95 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6af7f5e5-930d-4551-b8b4-fde9226daa75")
+		(uuid "6a97b087-41fb-461f-8a86-6d8a9b73a08f")
 	)
 	(wire
 		(pts
@@ -5324,13 +6515,13 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 96.52) (xy 270.51 107.95)
+			(xy 271.78 97.79) (xy 271.78 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e4aaf45-40c2-4c8d-a90a-f91e6bbff476")
+		(uuid "6d32e193-f32f-4ed7-8f9a-a34f72b5659b")
 	)
 	(wire
 		(pts
@@ -5344,36 +6535,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 92.71) (xy 257.81 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f3cf902-faa0-45f2-8def-4ff67abbd460")
-	)
-	(wire
-		(pts
-			(xy 156.21 93.98) (xy 170.18 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74bb55f2-5056-4a78-a325-c6df069a8c72")
-	)
-	(wire
-		(pts
-			(xy 182.88 68.58) (xy 182.88 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7655c181-8776-4222-9443-fb6fad2ba23b")
-	)
-	(wire
-		(pts
 			(xy 111.76 64.77) (xy 111.76 62.23)
 		)
 		(stroke
@@ -5381,6 +6542,16 @@
 			(type default)
 		)
 		(uuid "76a6b078-b7e6-454f-ba94-5483a258e25d")
+	)
+	(wire
+		(pts
+			(xy 233.68 71.12) (xy 231.14 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78fecd8b-00ca-4d24-a970-532864059e14")
 	)
 	(wire
 		(pts
@@ -5404,6 +6575,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 129.54) (xy 270.51 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d52f1e2-142b-4d3f-99d3-cae82a1ea11b")
+	)
+	(wire
+		(pts
 			(xy 120.65 88.9) (xy 127 88.9)
 		)
 		(stroke
@@ -5411,6 +6592,16 @@
 			(type default)
 		)
 		(uuid "7f9c36c7-c163-47ce-bc3a-0f8db55ca6be")
+	)
+	(wire
+		(pts
+			(xy 156.21 88.9) (xy 158.75 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fbdcf94-4de0-4292-bee8-62280efaf5ee")
 	)
 	(wire
 		(pts
@@ -5474,26 +6665,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 107.95) (xy 207.01 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89a66df2-68ba-424f-aaba-74e01c889e71")
-	)
-	(wire
-		(pts
-			(xy 207.01 81.28) (xy 217.17 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89b0d191-8bc8-4b0f-bd9f-643265720b6d")
-	)
-	(wire
-		(pts
 			(xy 53.34 175.26) (xy 53.34 177.8)
 		)
 		(stroke
@@ -5504,83 +6675,73 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 82.55) (xy 207.01 81.28)
+			(xy 176.53 91.44) (xy 176.53 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8abd4a33-9fc3-49d6-a7f9-9f8582f50b8d")
+		(uuid "8bf06dc4-9a47-4351-a27e-16706858870b")
 	)
 	(wire
 		(pts
-			(xy 185.42 69.85) (xy 185.42 77.47)
+			(xy 194.31 71.12) (xy 191.77 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b4b068f-6489-4ccb-95b8-8f5f80d3a236")
+		(uuid "9034db87-d70a-41fe-a7ce-07349e06e759")
 	)
 	(wire
 		(pts
-			(xy 213.36 69.85) (xy 215.9 69.85)
+			(xy 214.63 116.84) (xy 236.22 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8dc45a7e-baa1-4082-956d-a7fdf19ec1ba")
+		(uuid "93200373-bcca-4f49-aa30-e13f96502d19")
 	)
 	(wire
 		(pts
-			(xy 210.82 68.58) (xy 210.82 69.85)
+			(xy 248.92 97.79) (xy 246.38 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9540182b-3efe-46f3-85d0-dbb973d6a49d")
+		(uuid "95cec626-1fa3-4c7a-a35b-57e087079639")
 	)
 	(wire
 		(pts
-			(xy 250.19 54.61) (xy 250.19 57.15)
+			(xy 271.78 95.25) (xy 271.78 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "976d5daa-85c4-4271-88a2-7b9729244cef")
+		(uuid "97424555-0a9b-4530-b433-932c2b991f40")
 	)
 	(wire
 		(pts
-			(xy 231.14 93.98) (xy 234.95 93.98)
+			(xy 256.54 60.96) (xy 256.54 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "99bae3f2-0435-4b12-9187-61b2f9be4fdf")
+		(uuid "977b9397-35b0-44a8-9987-4bb3ce8e8525")
 	)
 	(wire
 		(pts
-			(xy 213.36 54.61) (xy 213.36 58.42)
+			(xy 256.54 135.89) (xy 256.54 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9b3b208c-0b0e-4a91-888d-dba853a950ac")
-	)
-	(wire
-		(pts
-			(xy 168.91 74.93) (xy 168.91 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cae55a0-0863-4410-bb73-aa559e616718")
+		(uuid "9c505ba3-4076-4728-8e0f-dc515e911e00")
 	)
 	(wire
 		(pts
@@ -5594,6 +6755,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 55.88) (xy 246.38 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9de787cf-3b1d-4450-9983-ba2e0e149d7f")
+	)
+	(wire
+		(pts
 			(xy 46.99 93.98) (xy 62.23 93.98)
 		)
 		(stroke
@@ -5601,16 +6772,6 @@
 			(type default)
 		)
 		(uuid "9ed74892-7227-48b0-a505-a75e953e9d6a")
-	)
-	(wire
-		(pts
-			(xy 257.81 81.28) (xy 257.81 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9eeb19bc-c098-4d22-8c87-48a072c81583")
 	)
 	(wire
 		(pts
@@ -5624,23 +6785,33 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 107.95) (xy 257.81 107.95)
+			(xy 246.38 132.08) (xy 246.38 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a0fb74de-377e-42d2-ad38-1367b3f1d4b2")
+		(uuid "a0742621-1d66-486a-a838-d2fe9986b57f")
 	)
 	(wire
 		(pts
-			(xy 168.91 77.47) (xy 185.42 77.47)
+			(xy 220.98 128.27) (xy 226.06 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a2d73d83-61f4-4c63-8ab4-a17072f978a9")
+		(uuid "a3b1f511-062c-4dd5-844b-9db63dc5cdc4")
+	)
+	(wire
+		(pts
+			(xy 226.06 135.89) (xy 226.06 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a46db7bb-38e1-4780-b978-c0f785d5baae")
 	)
 	(wire
 		(pts
@@ -5654,6 +6825,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 95.25) (xy 271.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7b4d203-b8d9-4027-869f-d93203448441")
+	)
+	(wire
+		(pts
 			(xy 53.34 21.59) (xy 53.34 30.48)
 		)
 		(stroke
@@ -5661,16 +6842,6 @@
 			(type default)
 		)
 		(uuid "a8933774-8281-498c-967a-81fcd5d9edc8")
-	)
-	(wire
-		(pts
-			(xy 168.91 54.61) (xy 185.42 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abdd461f-b38d-4a33-b1e3-ba346e8a3fa6")
 	)
 	(wire
 		(pts
@@ -5694,13 +6865,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 81.28) (xy 217.17 77.47)
+			(xy 158.75 71.12) (xy 156.21 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af8ec5a7-be3f-4994-8ba6-23ff7bdadc7d")
+		(uuid "af993c3a-2caf-41a2-9779-93b7d18d4fe1")
 	)
 	(wire
 		(pts
@@ -5714,13 +6885,23 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 104.14) (xy 234.95 107.95)
+			(xy 215.9 87.63) (xy 215.9 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b27d6e3b-460c-4c21-90ad-4311852f59e9")
+		(uuid "b16496e8-bc99-4b61-a7c5-a3dcaedfa452")
+	)
+	(wire
+		(pts
+			(xy 166.37 71.12) (xy 168.91 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b21c3e9a-ef31-45f7-933b-b6e4c6960220")
 	)
 	(wire
 		(pts
@@ -5744,6 +6925,26 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 124.46) (xy 275.59 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7aedd34-ac66-4def-b942-189c62f66a88")
+	)
+	(wire
+		(pts
+			(xy 278.13 124.46) (xy 275.59 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b95f5c36-4e0f-439e-b9b4-1f08ba880faf")
+	)
+	(wire
+		(pts
 			(xy 67.31 176.53) (xy 67.31 163.83)
 		)
 		(stroke
@@ -5764,6 +6965,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 71.12) (xy 204.47 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc664e39-b53e-424f-9d95-a2a853bb4cd1")
+	)
+	(wire
+		(pts
 			(xy 143.51 143.51) (xy 143.51 146.05)
 		)
 		(stroke
@@ -5774,16 +6985,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 93.98) (xy 170.18 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c21ce2ed-7c7a-41f9-b7bd-b78cc3c49446")
-	)
-	(wire
-		(pts
 			(xy 133.35 93.98) (xy 140.97 93.98)
 		)
 		(stroke
@@ -5791,6 +6992,16 @@
 			(type default)
 		)
 		(uuid "c318e668-2a8e-4bfe-9400-a6b55d184115")
+	)
+	(wire
+		(pts
+			(xy 201.93 99.06) (xy 201.93 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c42025d8-8e19-4326-8179-c776c2090ae1")
 	)
 	(wire
 		(pts
@@ -5824,13 +7035,13 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 64.77) (xy 168.91 67.31)
+			(xy 215.9 102.87) (xy 215.9 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca30a911-afcf-456a-b826-b4d248a617cc")
+		(uuid "ca8e066b-41f0-4eec-b845-455f5daff7c4")
 	)
 	(wire
 		(pts
@@ -5844,23 +7055,33 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 107.95) (xy 184.15 107.95)
+			(xy 256.54 128.27) (xy 256.54 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d038e223-5dc7-436f-b670-05fefaa055a9")
+		(uuid "d18549f4-134f-464b-9c35-65d3da90ea30")
 	)
 	(wire
 		(pts
-			(xy 217.17 81.28) (xy 257.81 81.28)
+			(xy 210.82 55.88) (xy 208.28 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d0edae66-96b8-4d43-94cd-f385c99ac560")
+		(uuid "d31214d8-4f7c-4703-a5ef-dbb7739958de")
+	)
+	(wire
+		(pts
+			(xy 194.31 78.74) (xy 191.77 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34aa913-b3cb-4d49-8cbc-d805e3a4f9f9")
 	)
 	(wire
 		(pts
@@ -5874,6 +7095,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 78.74) (xy 243.84 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d452fd9a-0d0c-4238-8b26-d797ec32134c")
+	)
+	(wire
+		(pts
 			(xy 82.55 21.59) (xy 82.55 24.13)
 		)
 		(stroke
@@ -5884,16 +7115,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 57.15) (xy 270.51 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7511d6a-9ebb-4e65-8909-fbd544671038")
-	)
-	(wire
-		(pts
 			(xy 17.78 177.8) (xy 17.78 175.26)
 		)
 		(stroke
@@ -5901,6 +7122,16 @@
 			(type default)
 		)
 		(uuid "d8fd10ef-62dd-4022-bcb4-8bfd7cca070e")
+	)
+	(wire
+		(pts
+			(xy 201.93 91.44) (xy 201.93 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8fdfc48-0059-4052-be91-c1880a3d4fd7")
 	)
 	(wire
 		(pts
@@ -5944,16 +7175,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 87.63) (xy 250.19 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc49665f-aa44-412f-b569-44bce23ec8ed")
-	)
-	(wire
-		(pts
 			(xy 143.51 132.08) (xy 148.59 132.08)
 		)
 		(stroke
@@ -5961,16 +7182,6 @@
 			(type default)
 		)
 		(uuid "decd50e2-56ce-4263-b9b4-07b93ea1c975")
-	)
-	(wire
-		(pts
-			(xy 270.51 88.9) (xy 270.51 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dee3f96f-916d-4505-bbd7-0c814c9103fc")
 	)
 	(wire
 		(pts
@@ -6014,26 +7225,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 87.63) (xy 172.72 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec03afcd-b7c8-499e-8b7f-0e3ef3965910")
-	)
-	(wire
-		(pts
-			(xy 213.36 69.85) (xy 213.36 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edbb44b4-2490-4396-b00c-46659bacab70")
-	)
-	(wire
-		(pts
 			(xy 107.95 176.53) (xy 107.95 182.88)
 		)
 		(stroke
@@ -6054,23 +7245,13 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 69.85) (xy 213.36 69.85)
+			(xy 25.4 120.65) (xy 25.4 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0aebc09-1fdf-4d8b-ad66-834f3bf31692")
-	)
-	(wire
-		(pts
-			(xy 257.81 81.28) (xy 270.51 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f16d0c13-0b1e-4441-a6a9-4d3e4815e82a")
+		(uuid "f08dade4-749f-47fb-b52e-8537cc94cba3")
 	)
 	(wire
 		(pts
@@ -6084,23 +7265,13 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 107.95) (xy 228.6 107.95)
+			(xy 270.51 121.92) (xy 278.13 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f27eeef9-ebe6-4edd-b52e-6bb7c82ff074")
-	)
-	(wire
-		(pts
-			(xy 187.96 68.58) (xy 187.96 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2a2df17-44cc-4e48-bd26-f1c0689e1358")
+		(uuid "f2a3a9bc-aafd-4bb0-b1fb-6dfdd93be3a3")
 	)
 	(wire
 		(pts
@@ -6111,16 +7282,6 @@
 			(type default)
 		)
 		(uuid "f3dd5bf1-6141-4b17-95aa-d1222e5f8c9b")
-	)
-	(wire
-		(pts
-			(xy 234.95 87.63) (xy 234.95 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f479e61f-b34e-48be-8ff1-67dbffc0ae27")
 	)
 	(wire
 		(pts
@@ -6154,6 +7315,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 128.27) (xy 200.66 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcd4f9e7-4a69-4989-a894-dadd3f9f6c43")
+	)
+	(wire
+		(pts
 			(xy 121.92 34.29) (xy 132.08 34.29)
 		)
 		(stroke
@@ -6164,13 +7335,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 107.95) (xy 228.6 111.76)
+			(xy 189.23 99.06) (xy 189.23 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ff9acac3-a75b-4f20-b71e-06430653b44e")
+		(uuid "fec80682-4492-4cf4-89f4-9be52c391967")
 	)
 	(label "+BATT_IN"
 		(at 17.78 151.13 90)
@@ -6181,6 +7352,16 @@
 			(justify left bottom)
 		)
 		(uuid "0534df98-d089-40b8-96be-51acb5db4ce3")
+	)
+	(label "STR_G3"
+		(at 246.38 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c66f11f-f99c-4bf1-882b-f56b15f2f67c")
 	)
 	(label "+DCDC_IN"
 		(at 181.61 144.78 0)
@@ -6202,6 +7383,26 @@
 		)
 		(uuid "19798c14-48a8-4632-a194-e9c3ffd6b133")
 	)
+	(label "STR_G2"
+		(at 208.28 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e0ac5dd-bd97-409f-bdf6-be4c3023a5a3")
+	)
+	(label "STR_G2"
+		(at 191.77 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e5da4d4-4a18-4dc7-a9b3-c5cfbb841f1b")
+	)
 	(label "INJ_ISENSE"
 		(at 87.63 24.13 270)
 		(effects
@@ -6211,6 +7412,16 @@
 			(justify right bottom)
 		)
 		(uuid "1ebf95df-1f67-4f37-9493-765389608b3d")
+	)
+	(label "STR_GDRV"
+		(at 168.91 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2192e800-85c3-4aca-9f17-63c6f48cebae")
 	)
 	(label "+DCDC_IN"
 		(at 17.78 175.26 90)
@@ -6222,15 +7433,45 @@
 		)
 		(uuid "28d88818-5b46-4251-9ce1-c611eff2519b")
 	)
-	(label "STR+"
-		(at 238.76 54.61 0)
+	(label "STR_G3"
+		(at 231.14 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2dd443f4-6341-47ee-844f-fbc29928c540")
+	)
+	(label "STR_OUT"
+		(at 201.93 88.9 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4b1fa92f-7fc6-40dc-9611-dcd389909ab8")
+		(uuid "307b651c-b50c-4c09-b370-39c5f0ad1e00")
+	)
+	(label "STR_OUT"
+		(at 275.59 81.28 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "350ef929-9f38-4b04-b358-3f743dfac7ae")
+	)
+	(label "IGN_LED"
+		(at 222.25 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38f468e8-1b4b-4df8-9890-0dec895b14ec")
 	)
 	(label "INJ_ISENSE"
 		(at 62.23 86.36 0)
@@ -6241,6 +7482,46 @@
 			(justify left bottom)
 		)
 		(uuid "4c99fa88-f51b-4d39-a406-cb607c2f08c0")
+	)
+	(label "STR_PD"
+		(at 158.75 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4eb79dac-7352-451d-9115-469c1d3a6928")
+	)
+	(label "STR_GDRV"
+		(at 243.84 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "538ec023-188e-47fe-a474-cf4b60f7cd92")
+	)
+	(label "STR_OUT"
+		(at 215.9 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "540c134d-4af1-432c-949d-036bc7021a78")
+	)
+	(label "STR_G2"
+		(at 191.77 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "55cd19ad-e0bb-4e41-a690-68a3ab0beed5")
 	)
 	(label "+BATT_IN"
 		(at 138.43 132.08 180)
@@ -6272,15 +7553,15 @@
 		)
 		(uuid "746de941-2f46-4037-ad72-24bb7f0b4544")
 	)
-	(label "STR-"
-		(at 270.51 68.58 0)
+	(label "IGT_OUT"
+		(at 271.78 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "92979e90-45ba-4877-8786-00dde430a61b")
+		(uuid "7e58c24a-7403-4c92-b1d7-05c4c76e64e3")
 	)
 	(label "INJ_G"
 		(at 48.26 80.01 0)
@@ -6291,6 +7572,126 @@
 			(justify left bottom)
 		)
 		(uuid "95335164-533d-408c-8e2a-3b3ecaea80ad")
+	)
+	(label "STR_OUT"
+		(at 218.44 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "965ea295-c9e6-426f-a6be-c55b143cffb0")
+	)
+	(label "STR_PD"
+		(at 176.53 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9765d67d-1bdd-4fff-b88b-f86fa07fbd5e")
+	)
+	(label "STR_OUT"
+		(at 246.38 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9cb1b728-1e98-4135-a30b-ffdcadcab33f")
+	)
+	(label "IGT_5V"
+		(at 256.54 125.73 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a96ad1f5-1461-4121-a2c8-e932ad24d0cf")
+	)
+	(label "STR_GDRV"
+		(at 158.75 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aaa19713-2685-4359-95fd-91f25f326b4c")
+	)
+	(label "STR_OUT"
+		(at 256.54 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "add456f2-3d2f-4261-af98-ee03e2175598")
+	)
+	(label "IGT_5V"
+		(at 223.52 128.27 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4e66fe3-96a4-4c6c-b0be-e266045e346d")
+	)
+	(label "STR_GDRV"
+		(at 204.47 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b688421a-48bc-4dd2-af80-8709f07a4166")
+	)
+	(label "STR_OUT"
+		(at 189.23 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cabf2a18-784c-4b9f-b26d-8e6a12a7bf88")
+	)
+	(label "STR_G3"
+		(at 231.14 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e07e3589-a994-4c84-8a89-a61296f07179")
+	)
+	(label "IGT_5V"
+		(at 246.38 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7c8865e-7781-4bd7-b819-e6c971693fa4")
+	)
+	(label "STR_OUT"
+		(at 246.38 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e988e8bb-2e06-49bb-b755-40f420db6e15")
 	)
 	(label "INJ_G"
 		(at 82.55 24.13 270)
@@ -6312,9 +7713,9 @@
 		)
 		(uuid "f430f2f6-4c54-4b53-9a7c-840cd09bb573")
 	)
-	(global_label "STR_TRG"
-		(shape output)
-		(at 31.75 113.03 180)
+	(global_label "IGN_TRG"
+		(shape input)
+		(at 204.47 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6322,9 +7723,33 @@
 			)
 			(justify right)
 		)
-		(uuid "1a8e9972-3118-4653-9003-d9b1d92e2380")
+		(uuid "0e4e72af-c8f8-4dcf-96c1-f64482b021ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.8425 113.03 0)
+			(at 204.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "V_MON"
+		(shape output)
+		(at 30.48 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "57d67d62-1972-4b07-9008-1934d6810cc2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.48 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,8 +7809,32 @@
 			)
 		)
 	)
+	(global_label "IGN_TRG"
+		(shape input)
+		(at 31.75 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1bf7635-136d-4ab4-b977-da74b6efee0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 31.75 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "INJ_TRG"
-		(shape output)
+		(shape input)
 		(at 31.75 110.49 180)
 		(fields_autoplaced yes)
 		(effects
@@ -6432,8 +7881,8 @@
 			)
 		)
 	)
-	(global_label "V_MON"
-		(shape output)
+	(global_label "STR_TRG"
+		(shape input)
 		(at 31.75 115.57 180)
 		(fields_autoplaced yes)
 		(effects
@@ -6442,9 +7891,9 @@
 			)
 			(justify right)
 		)
-		(uuid "f48cf8ea-740c-42a3-bf0d-5d57d1fd4e29")
+		(uuid "f2a46db0-de68-4950-9daa-ecbc0edabb1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 115.57 0)
+			(at 20.8425 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6453,6 +7902,83 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 271.78 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "001f5059-5fe4-48e0-bdd1-1671aaf2aebc")
+		(property "Reference" "#PWR041"
+			(at 271.78 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 271.78 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 271.78 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e9426fe-bd0e-4e87-b194-fa8e43eaeb9a")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR041")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -6528,6 +8054,83 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 226.06 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0b29fa6e-26e3-4fbf-bc18-055b7733642a")
+		(property "Reference" "#PWR049"
+			(at 226.06 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 226.06 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 226.06 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f806d0e8-29a0-44b8-9b2a-89d19b10f9d1")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -6727,6 +8330,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 201.93 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0f71464a-becc-4feb-9713-263c3b745fd6")
+		(property "Reference" "#PWR038"
+			(at 201.93 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 201.93 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 201.93 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a79749b1-e47a-4da7-8994-c27eb62e92b4")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 19.05 30.48 0)
 		(unit 1)
@@ -6877,6 +8557,160 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 213.36 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "180b464d-7bf3-4786-9939-c10248f54ee7")
+		(property "Reference" "#PWR046"
+			(at 213.36 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 213.36 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 213.36 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb4d0cd3-a268-413f-852b-84f00de97783")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 189.23 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "20f2c290-190d-4f1f-90d8-49658dfd006e")
+		(property "Reference" "#PWR037"
+			(at 189.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 189.23 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 189.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01e16ab9-a80d-4802-b797-f0965cb74202")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -7147,8 +8981,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRLZ34N")
-		(at 204.47 87.63 0)
+		(lib_id "Device:R")
+		(at 210.82 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7156,10 +8990,265 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
+		(uuid "263ca1a6-7c07-4e99-86be-c7ff80b8b416")
+		(property "Reference" "R13"
+			(at 210.82 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "680Ω"
+			(at 210.82 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 210.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 210.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F6800T5E"
+			(at 210.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17798"
+			(at 210.82 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb6927d3-75e5-47d6-b0c8-a8e640bef790")
+		)
+		(pin "2"
+			(uuid "74f6c573-cfc3-496e-bf93-bd7916751838")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 270.51 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2bced0ac-20c9-44d0-999d-a55b290b3752")
+		(property "Reference" "#PWR044"
+			(at 270.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 270.51 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 270.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22253de3-44a6-4ea4-9637-a1d882d22704")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 256.54 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2fe79334-a01f-4629-a882-b0cf90424f1c")
+		(property "Reference" "#PWR050"
+			(at 256.54 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 256.54 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 256.54 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2be149a1-781a-43fc-9d5e-982010b64ecd")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:IRF9540N")
+		(at 215.9 55.88 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "35f359dd-8046-4f37-a3ad-344fa950e5b2")
 		(property "Reference" "Q2"
-			(at 210.82 86.3599 0)
+			(at 221 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7169,8 +9258,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRLB3036PBF"
-			(at 210.82 88.8999 0)
+		(property "Value" "IRF4905PBF"
+			(at 221 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7181,32 +9270,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 209.55 89.535 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/irlb3036/"
-			(at 209.55 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "195A Id, 60V Vds, 2.4mOhm Rds(10V) / 2.8mOhm(4.5V), logic-level N-Channel MOSFET, TO-220AB (STR 30A starter motor direct drive)"
-			(at 204.47 87.63 0)
+			(at 215.9 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,8 +9280,8 @@
 				)
 			)
 		)
-		(property "MPN" "IRLB3036PBF"
-			(at 204.47 87.63 0)
+		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905pbf.pdf"
+			(at 215.9 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7227,8 +9291,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C538145"
-			(at 204.47 87.63 0)
+		(property "Description" "-55V -74A 20mOhm P-Channel MOSFET, TO-220AB (STR high-side switch)"
+			(at 215.9 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7238,14 +9302,36 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "ad241e40-d7f5-4fa4-b902-2d89ac498722")
+		(property "MPN" "IRF4905PBF"
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2564"
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "22ce935b-211d-468e-95be-e259ba5db643")
+			(uuid "ca158c27-4130-46d6-9fcb-215a14eaf942")
 		)
 		(pin "2"
-			(uuid "05accea4-f40f-494f-a880-ad64a7056beb")
+			(uuid "11df88b0-d6b6-4395-a17f-16b46d7bdd16")
+		)
+		(pin "3"
+			(uuid "39a28bcc-38a9-4ca9-acd5-4a478ab98383")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -7360,7 +9446,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 176.53 87.63 270)
+		(at 198.12 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7368,10 +9454,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3bfc367c-e80a-4b43-ba3e-7bfcd4ee0414")
 		(property "Reference" "R3"
-			(at 176.53 81.28 90)
+			(at 198.12 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7381,7 +9466,7 @@
 			)
 		)
 		(property "Value" "22Ω"
-			(at 176.53 83.82 90)
+			(at 198.12 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7391,7 +9476,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 176.53 85.852 90)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7402,7 +9487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 87.63 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7413,7 +9498,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 176.53 87.63 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +9509,7 @@
 			)
 		)
 		(property "MPN" "0805W8F220JT5E"
-			(at 176.53 87.63 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +9520,7 @@
 			)
 		)
 		(property "LCSC" "C17561"
-			(at 176.53 87.63 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7445,11 +9530,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "d2aa41bb-e6ce-42d0-9279-2878f18d1b44")
-		)
 		(pin "1"
-			(uuid "f30e1621-4ec1-4445-970b-040b3c542396")
+			(uuid "d64ad382-526b-49a6-92be-f01ebabce7ed")
+		)
+		(pin "2"
+			(uuid "4e6ebf15-9429-41db-a668-f21fcefbf251")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -7461,8 +9546,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 184.15 100.33 0)
+		(lib_id "Device:C")
+		(at 200.66 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7470,10 +9555,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f676ec5-a6f4-4a7e-a190-272ea90ea9bc")
-		(property "Reference" "R4"
-			(at 186.69 99.0599 0)
+		(uuid "3ec58279-69c9-4034-a431-c6e8687ba6cb")
+		(property "Reference" "C9"
+			(at 196 130.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7483,8 +9567,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
-			(at 186.69 101.5999 0)
+		(property "Value" "1uF 50V"
+			(at 192.5 133.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7494,8 +9578,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 182.372 100.33 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7506,7 +9590,108 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 100.33 0)
+			(at 200.66 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 200.66 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 200.66 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 200.66 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47321423-3e52-494f-b7fc-e7e1a2240be6")
+		)
+		(pin "2"
+			(uuid "9ba4b3a9-a814-48e7-a1e1-3b3ac7414a4c")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 198.12 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f676ec5-a6f4-4a7e-a190-272ea90ea9bc")
+		(property "Reference" "R4"
+			(at 198.12 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 198.12 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 198.12 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7517,7 +9702,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 184.15 100.33 0)
+			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7528,7 +9713,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 184.15 100.33 0)
+			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7539,7 +9724,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 184.15 100.33 0)
+			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,11 +9734,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "8ba4b6f3-839c-4cfb-8faa-73702d27b477")
-		)
 		(pin "1"
-			(uuid "43a41048-e891-4b7d-99ca-dc6c37476b7e")
+			(uuid "e127ec02-493a-4d3c-9a85-c97e8ac7d79b")
+		)
+		(pin "2"
+			(uuid "0a9241d0-315e-43dd-81d8-a38894a18a2f")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -7668,19 +9853,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 227.33 93.98 270)
+		(lib_id "power:+BATT")
+		(at 256.54 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41977872-59e7-4271-b262-59d87202068b")
-		(property "Reference" "R5"
-			(at 227.33 87.63 90)
+		(uuid "400b970c-cf05-4438-9735-dbbbaf6aeaf7")
+		(property "Reference" "#PWR032"
+			(at 256.54 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7689,8 +9874,8 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
-			(at 227.33 90.17 90)
+		(property "Value" "+BATT"
+			(at 256.54 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7699,8 +9884,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 227.33 92.202 90)
+		(property "Footprint" ""
+			(at 256.54 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7711,7 +9896,198 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 93.98 0)
+			(at 256.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 256.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5210aaea-d8a5-4ab1-b105-276904111d03")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Isolator:TLP2745")
+		(at 246.38 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41359e26-2cf2-4907-8826-867ac0a1baa7")
+		(property "Reference" "U2"
+			(at 249 113.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TLP2745"
+			(at 249 130.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SO-6L_10x3.84mm_P1.27mm"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=12919&prodName=TLP2745"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IGT isolated driver: non-inverting push-pull photocoupler (LED on -> VO high)"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLP2745(D4-TP,E"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5125644"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cefd52f-7578-4579-9115-d448e2a07373")
+		)
+		(pin "2"
+			(uuid "931862e0-f5ee-4796-97c6-16442f8ba8ed")
+		)
+		(pin "3"
+			(uuid "840b9ab4-040f-4bba-a14a-eb468e840440")
+		)
+		(pin "4"
+			(uuid "38660c6d-a9b5-4cdb-ac89-fe4c28fbf036")
+		)
+		(pin "5"
+			(uuid "ab2efff0-d46c-44d8-a449-0470371ae7d9")
+		)
+		(pin "6"
+			(uuid "9bba2b75-6f01-43c2-bcac-88b4df5d2786")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 237.49 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41977872-59e7-4271-b262-59d87202068b")
+		(property "Reference" "R5"
+			(at 237.49 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 237.49 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 237.49 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7722,7 +10098,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 227.33 93.98 0)
+			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,7 +10109,7 @@
 			)
 		)
 		(property "MPN" "0805W8F220JT5E"
-			(at 227.33 93.98 0)
+			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,7 +10120,7 @@
 			)
 		)
 		(property "LCSC" "C17561"
-			(at 227.33 93.98 0)
+			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,16 +10130,93 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "d455f26e-d6ba-43e8-89fd-92edbc1bc683")
-		)
 		(pin "1"
-			(uuid "9e2d4b61-2fc3-40e9-ac9e-7c064ebcd783")
+			(uuid "3833dcfe-aaab-43bb-b949-50a171e9bf75")
+		)
+		(pin "2"
+			(uuid "14716c82-f621-4336-bc2d-cc4ff2725ef5")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 218.44 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "43fb8049-860a-4b72-83ee-712d0e6f19eb")
+		(property "Reference" "#PWR031"
+			(at 218.44 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 218.44 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 218.44 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15e1f331-7fb7-4551-bdc6-f1e0a6b6bbff")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7848,40 +10301,39 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Zener")
-		(at 270.51 92.71 270)
+		(lib_id "power:GNDPWR")
+		(at 246.38 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "4a586319-a934-4d63-ba27-c5c027b6d4da")
-		(property "Reference" "D4"
-			(at 273.68 90.17 0)
+		(uuid "45a3ef03-d482-43a3-adcf-0dab3f9aa06c")
+		(property "Reference" "#PWR042"
+			(at 246.38 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "P6KE33A"
-			(at 273.68 93.35 0)
+		(property "Value" "GNDPWR"
+			(at 246.38 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 270.51 92.71 0)
+		(property "Footprint" ""
+			(at 246.38 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7892,7 +10344,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 92.71 0)
+			(at 246.38 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7902,30 +10354,8 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
-			(at 270.51 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "P6KE33A"
-			(at 270.51 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C49256783"
-			(at 270.51 92.71 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 246.38 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7936,10 +10366,110 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f492747-b6ff-4c4a-a147-91b411c321b6")
+			(uuid "6a13f953-cf9a-4933-8434-8eacac3e7566")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 275.59 74.93 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a586319-a934-4d63-ba27-c5c027b6d4da")
+		(property "Reference" "D4"
+			(at 278.13 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "P6KE33A"
+			(at 278.13 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS: P-ch source-drain clamp (K=+BATT, A=STR_OUT)"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "P6KE33A"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49256783"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e775d4fa-b74d-4971-a3fb-70cb79a45a97")
 		)
 		(pin "2"
-			(uuid "5d486bc5-bf6a-401f-a3bc-04569ec6e7fd")
+			(uuid "8a878647-7d5b-4495-ade5-2e6c535765dc")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -7951,18 +10481,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 30.48 121.92 0)
+		(lib_id "power:GNDPWR")
+		(at 176.53 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "4ac1df22-49ae-46fd-8894-8cb5e78134b0")
-		(property "Reference" "#PWR010"
-			(at 30.48 128.27 0)
+		(uuid "4c0913d3-6d71-44df-99fe-0e0a858b9e5d")
+		(property "Reference" "#PWR036"
+			(at 176.53 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7972,8 +10502,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 28.194 122.174 0)
+		(property "Value" "GNDPWR"
+			(at 176.53 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7983,7 +10513,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 121.92 0)
+			(at 176.53 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,7 +10524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 121.92 0)
+			(at 176.53 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,8 +10534,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 121.92 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 176.53 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,12 +10546,166 @@
 			)
 		)
 		(pin "1"
-			(uuid "9684a930-f913-4966-b5e9-fdddcfc18f52")
+			(uuid "4049ae52-1e9c-4600-864a-bc3ffb71d528")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#PWR010")
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 275.59 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4cc782b9-b289-434b-8203-296bda111de6")
+		(property "Reference" "#PWR040"
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 275.59 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 275.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a974afb2-337b-4077-9238-92db10a448a7")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 200.66 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4df32be0-1453-4bcb-a040-8b4ea60d3473")
+		(property "Reference" "#PWR048"
+			(at 200.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 200.66 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 200.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68b41e13-9e77-4fa8-bce5-7dd5e2285604")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -8285,6 +10969,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 200.66 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "56a8437d-fa27-4274-959a-a632dc2bf8c4")
+		(property "Reference" "#PWR047"
+			(at 200.66 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 200.66 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 200.66 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0897a5eb-0c6d-4819-b625-48a8a4f6bec1")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
 		(at 78.74 80.01 270)
 		(unit 1)
@@ -8389,7 +11150,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 168.91 71.12 0)
+		(at 215.9 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8397,10 +11158,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5ab51ecc-cca6-4fd0-8724-e786294dd23e")
 		(property "Reference" "R7"
-			(at 171.45 69.8499 0)
+			(at 218.44 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8411,7 +11171,7 @@
 			)
 		)
 		(property "Value" "100Ω"
-			(at 171.45 72.3899 0)
+			(at 218.44 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8422,7 +11182,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 167.132 71.12 90)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +11193,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 71.12 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8444,7 +11204,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 168.91 71.12 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8455,7 +11215,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1000T5E"
-			(at 168.91 71.12 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8466,7 +11226,7 @@
 			)
 		)
 		(property "LCSC" "C17408"
-			(at 168.91 71.12 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8476,16 +11236,117 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "73ec1146-c287-402f-885b-6012bcdb5a24")
-		)
 		(pin "1"
-			(uuid "11f3b152-b1c0-451d-be98-dcbfede53ba2")
+			(uuid "2b2311d9-075b-4e69-9d3e-821a69b9b8e3")
+		)
+		(pin "2"
+			(uuid "649a85de-91a0-4baf-88a5-f938dd9bacd8")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 283.21 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "619b9725-33d1-4db6-be8d-7a73bf54d8d9")
+		(property "Reference" "J8"
+			(at 281.94 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGT_OUT"
+			(at 281.94 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+			(at 283.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ignition coil IGT output: 1 = IGT, 2 = GNDPWR (coil GND)"
+			(at 283.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 283.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C158012"
+			(at 283.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55cfc565-d6ae-4e24-8c19-2db80eddfff3")
+		)
+		(pin "2"
+			(uuid "31f7d86d-8d63-4f12-aef6-85c10c14ef70")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -8564,6 +11425,110 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:APE8865N-12-HF-3")
+		(at 213.36 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64e85960-0ec9-47dc-9f70-553bfff0a60c")
+		(property "Reference" "U3"
+			(at 213.36 122.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ME6203A50M3G"
+			(at 213.36 124.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_Nanjing-Micro-One-Elec-ME6203A50M3G_C92717.pdf"
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5V LDO 40V input (primary side 5V for U2)"
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ME6203A50M3G"
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C92717"
+			(at 213.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b539286c-c549-439c-ae4e-974cf1a4d22d")
+		)
+		(pin "2"
+			(uuid "34c8d5ca-4a53-4a78-bb5f-a48a37f38dc7")
+		)
+		(pin "3"
+			(uuid "61016974-0cd7-4ee9-b2b8-7a4f6afe6c0f")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -8654,6 +11619,109 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 270.51 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66ced885-4a9d-477b-9d1d-1bceb865a404")
+		(property "Reference" "R15"
+			(at 266 125.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 264.5 127.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 270.51 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 270.51 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 270.51 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 270.51 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33f3d2eb-f0f0-4471-84cc-31a9b7cd8d7f")
+		)
+		(pin "2"
+			(uuid "58199360-c115-47d8-9a46-29e0f7fca06c")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -8995,6 +12063,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 261.62 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "700a4bd9-f336-4da6-935a-45ef720935a8")
+		(property "Reference" "R14"
+			(at 261.62 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100Ω"
+			(at 261.62 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 261.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 261.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 261.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 261.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f163d11-50be-4ee0-89c8-2f4ecb914c61")
+		)
+		(pin "2"
+			(uuid "d9764151-705c-4d91-9930-371727ac31fe")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "1017503_TDPT 2,5/2-SP-5,08:1017503")
 		(at 22.86 175.26 0)
 		(unit 1)
@@ -9258,8 +12427,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
-		(at 213.36 63.5 90)
+		(lib_id "Device:D_Schottky")
+		(at 201.93 95.25 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9267,32 +12436,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "744b2445-ad10-458a-be5d-e6761a0b0191")
 		(property "Reference" "D3"
-			(at 218.44 62.2934 90)
+			(at 204.47 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "MBR10100CT"
-			(at 218.44 64.8334 90)
+		(property "Value" "SK1010C"
+			(at 204.47 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220F-3_Vertical"
-			(at 213.36 62.23 0)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9303,7 +12471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 62.23 0)
+			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9313,8 +12481,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Schottky diode, common anode on pin 1"
-			(at 213.36 63.5 0)
+		(property "Description" "100V 10A Schottky, motor freewheel (K=STR_OUT, A=GNDPWR)"
+			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9324,8 +12492,8 @@
 				)
 			)
 		)
-		(property "MPN" "MBR10100CT"
-			(at 213.36 63.5 0)
+		(property "MPN" "SK1010C"
+			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,8 +12503,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C402265"
-			(at 213.36 63.5 0)
+		(property "LCSC" "C18199193"
+			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9345,15 +12513,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "1228488b-bfa0-4abc-94e6-9243b426ff74")
 		)
 		(pin "1"
-			(uuid "c551c216-df2e-4610-a6c1-f3a47f5a3466")
+			(uuid "ae7079fa-531f-4612-934c-adffa0b980da")
 		)
 		(pin "2"
-			(uuid "c7ba6edb-e8cf-49f9-a674-0075d01ba565")
+			(uuid "2712e91d-9360-46f3-9fcc-590016f9303f")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -9600,7 +12765,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 170.18 99.06 270)
+		(at 162.56 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9610,29 +12775,27 @@
 		(dnp no)
 		(uuid "7853043e-3e88-4ca6-8c64-6fb6c7e594cd")
 		(property "Reference" "D6"
-			(at 173.35 96.52 0)
+			(at 162.56 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "1SMA4743A"
-			(at 173.35 99.7 0)
+			(at 162.56 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 170.18 99.06 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9643,7 +12806,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 99.06 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9653,8 +12816,8 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
-			(at 170.18 99.06 0)
+		(property "Description" "13V 1W zener: clamps P-ch VGS to -13V (K=+BATT/source, A=gate drive)"
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9665,7 +12828,7 @@
 			)
 		)
 		(property "MPN" "1SMA4743A"
-			(at 170.18 99.06 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9676,7 +12839,7 @@
 			)
 		)
 		(property "LCSC" "C19077481"
-			(at 170.18 99.06 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9687,10 +12850,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a57ed930-7230-4ff0-b23e-1b3b16271fe2")
+			(uuid "99c4898c-d937-4643-9d61-0d94e50e26ff")
 		)
 		(pin "2"
-			(uuid "61ce54d5-5067-482b-933c-04dd0748e2d1")
+			(uuid "b18d1376-3fa0-4d94-9092-b3141dc24cb0")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -10062,8 +13225,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 40.64 113.03 0)
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 40.64 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10082,8 +13245,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 40.64 120.65 0)
+		(property "Value" "Conn_01x05"
+			(at 40.386 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10092,7 +13255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_EH_B5B-EH-A_1x05_P2.50mm_Vertical"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10114,7 +13277,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04 (JST EH, TRG_IN + V_MON)"
+		(property "Description" "Generic connector, single row, 01x05 (JST EH, TRG_IN + V_MON + IGN_TRG)"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10125,7 +13288,7 @@
 				)
 			)
 		)
-		(property "MPN" "B4B-EH(LF)(SN)"
+		(property "MPN" "B5B-EH-A(LF)(SN)"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10136,7 +13299,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C265288"
+		(property "LCSC" "C160256"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10159,7 +13322,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B4B-EH-A"
+		(property "Manufacturer_Part_Number" "B5B-EH-A"
 			(at 62.23 907.95 0)
 			(hide yes)
 			(show_name no)
@@ -10183,10 +13346,116 @@
 		(pin "4"
 			(uuid "47b278a8-80f1-4a3d-b8d0-0f15117d8d8f")
 		)
+		(pin "5"
+			(uuid "82b0aedc-8c53-4391-98b2-b8dfb47f1e03")
+		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.06 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82277de2-9735-4ad7-b168-20fe727b6dce")
+		(property "Reference" "C10"
+			(at 227.5 132.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 50V"
+			(at 227.5 134.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 226.06 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 226.06 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 226.06 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 226.06 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46db936b-7454-47fd-8ab3-4733eb55b617")
+		)
+		(pin "2"
+			(uuid "6c511b1e-08b9-421f-8e65-9f4d6fab3275")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10382,7 +13651,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 168.91 60.96 0)
+		(at 215.9 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10390,10 +13659,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "85e61884-0fda-48cd-9dfc-b6da9d5ee9fd")
 		(property "Reference" "C3"
-			(at 172.72 59.6899 0)
+			(at 218.44 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10404,7 +13672,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 172.72 62.2299 0)
+			(at 218.44 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10415,7 +13683,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4"
-			(at 169.8752 64.77 0)
+			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10426,7 +13694,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 60.96 0)
+			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,8 +13704,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 168.91 60.96 0)
+		(property "Description" "Snubber capacitor (across motor)"
+			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10448,7 +13716,7 @@
 			)
 		)
 		(property "MPN" "CFC2A104JD1IJ5074100"
-			(at 168.91 60.96 0)
+			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10459,7 +13727,7 @@
 			)
 		)
 		(property "LCSC" "C2858537"
-			(at 168.91 60.96 0)
+			(at 215.9 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10469,11 +13737,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "c1db3d8f-27a4-45b0-bbd6-488a9bb75875")
-		)
 		(pin "1"
-			(uuid "1bd0cd4a-95ed-4a04-bd6d-40d85c349076")
+			(uuid "d28fabf0-6939-42a7-a84e-84e611918d68")
+		)
+		(pin "2"
+			(uuid "607637b9-2c33-4f39-8305-5c6dfd37cd1b")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -11112,6 +14380,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 233.68 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9989791e-ec70-449a-a224-b86a7deb6dd3")
+		(property "Reference" "#PWR043"
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22c8bfec-b790-4d1c-af09-436ad4810bf2")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 111.76 62.23 0)
 		(unit 1)
@@ -11189,8 +14534,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
-		(at 185.42 63.5 90)
+		(lib_id "power:GND")
+		(at 25.4 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11198,31 +14543,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9ea4271a-c7b5-4c6f-99df-7c27029cad89")
-		(property "Reference" "D2"
-			(at 190.5 62.2934 90)
+		(uuid "9e7604b2-f598-4960-a142-beb840a4ee7d")
+		(property "Reference" "#PWR010"
+			(at 35.56 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "MBR10100CT"
-			(at 190.5 64.8334 90)
+		(property "Value" "GND"
+			(at 24.13 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220F-3_Vertical"
-			(at 185.42 62.23 0)
+		(property "Footprint" ""
+			(at 29.21 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11233,7 +14577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 62.23 0)
+			(at 29.21 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11243,8 +14587,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Schottky diode, common anode on pin 1"
-			(at 185.42 63.5 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11253,37 +14597,112 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "MPN" "MBR10100CT"
-			(at 185.42 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C402265"
-			(at 185.42 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "2f58b6ad-623b-44c7-820d-0862239fa6c2")
 		)
 		(pin "1"
-			(uuid "3aa0d3f8-7581-401d-95b9-51381d3f4c36")
+			(uuid "00e3d317-bd62-42a6-9114-989753c808d5")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 189.23 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ea4271a-c7b5-4c6f-99df-7c27029cad89")
+		(property "Reference" "D2"
+			(at 191.77 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SK1010C"
+			(at 191.77 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 10A Schottky, motor freewheel (K=STR_OUT, A=GNDPWR)"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SK1010C"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C18199193"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f080917-7bb8-4265-b3c9-40bdb1b05255")
 		)
 		(pin "2"
-			(uuid "14d0cac2-e002-4622-adbd-4f8f273c4ff9")
+			(uuid "f31022f5-7415-40f4-bc45-eded0861f34b")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -11373,19 +14792,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 228.6 111.76 0)
+		(lib_id "power:+BATT")
+		(at 156.21 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6d57b30-4b1c-48b2-b266-c5eca440f6b6")
-		(property "Reference" "#PWR07"
-			(at 228.6 118.11 0)
+		(uuid "a58614e8-ade2-49d3-a8bf-96da6f07acdd")
+		(property "Reference" "#PWR035"
+			(at 156.21 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11395,8 +14813,8 @@
 				)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 228.6 116.84 0)
+		(property "Value" "+BATT"
+			(at 156.21 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11406,7 +14824,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 111.76 0)
+			(at 156.21 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11417,7 +14835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 111.76 0)
+			(at 156.21 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11427,8 +14845,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 228.6 111.76 0)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 156.21 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11439,12 +14857,89 @@
 			)
 		)
 		(pin "1"
-			(uuid "862c68c2-4951-4926-a5c4-c6c146b088a2")
+			(uuid "05737524-a68b-44b6-9a3d-2a29436736bc")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#PWR07")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 275.59 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "aa2b2316-79a6-4beb-b1ef-391b110218c1")
+		(property "Reference" "#PWR045"
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 275.59 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92d35678-276e-4d9d-a452-c76a09edd8d8")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -11964,8 +15459,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 215.9 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bd46094d-f4b7-47d3-8193-2c35072fe277")
+		(property "Reference" "#PWR039"
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 215.9 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 215.9 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85cc2974-15cb-48e8-994f-a3e6ec33b918")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 158.75 71.12 0)
+		(at 176.53 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11973,10 +15545,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bd50afe3-1688-4b06-8afd-e0076fcbc3cb")
 		(property "Reference" "R8"
-			(at 161.29 69.8499 0)
+			(at 179.07 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11986,8 +15557,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2kΩ"
-			(at 161.29 72.3899 0)
+		(property "Value" "680Ω"
+			(at 179.07 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11998,7 +15569,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 156.972 71.12 90)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12009,7 +15580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 71.12 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12020,7 +15591,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 158.75 71.12 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12030,8 +15601,8 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F2201T5E"
-			(at 158.75 71.12 0)
+		(property "MPN" "0805W8F6800T5E"
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12041,8 +15612,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
-			(at 158.75 71.12 0)
+		(property "LCSC" "C17798"
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12051,95 +15622,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "d40d9a1f-000a-49e9-b533-87374dd6c60e")
 		)
 		(pin "1"
-			(uuid "b8e621f5-0ca4-4324-ba82-057e62530bd4")
+			(uuid "d1225006-161b-4d3c-a9c3-4df392713249")
+		)
+		(pin "2"
+			(uuid "16d98232-a500-4d8d-8683-cc0869b53549")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 228.6 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c1de1069-6403-42e2-91e5-49722f96cc91")
-		(property "Reference" "#PWR011"
-			(at 228.6 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 228.6 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 228.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ac7fa17-b74b-4424-8418-754e79186651")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -12217,6 +15710,109 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 256.54 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc5ae017-8386-44eb-bb7b-d76772c6880b")
+		(property "Reference" "C11"
+			(at 258.5 131.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 258.5 133.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 256.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 256.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 256.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 256.54 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d359455a-577b-4e01-af4c-3e0606d603e1")
+		)
+		(pin "2"
+			(uuid "80a5d0d1-e67f-4aa2-809a-812b34827c08")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -12301,8 +15897,7 @@
 	)
 	(symbol
 		(lib_id "1017531_TDPT16/2-SP-10,16-ZB:1017531")
-		(at 270.51 54.61 0)
-		(mirror y)
+		(at 248.92 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12312,53 +15907,27 @@
 		(dnp no)
 		(uuid "de3e5836-1257-4fc7-8b0c-6a437243861d")
 		(property "Reference" "J2"
-			(at 265.176 50.8 0)
+			(at 256.54 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "STR"
-			(at 265.176 61.214 0)
+			(at 256.54 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "1017531_TDPT16/2-SP-10,16-ZB:1017531"
-			(at 254 149.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS40/DSANUWW004806.pdf"
-			(at 254 249.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Phoenix Contact TDPT, 2 Way 10.16mm Pitch PCB Terminal Block"
-			(at 270.51 54.61 0)
+			(at 248.92 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12368,8 +15937,8 @@
 				)
 			)
 		)
-		(property "lcsc" "C5354108"
-			(at 270.51 54.61 0)
+		(property "Datasheet" ""
+			(at 248.92 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12379,8 +15948,8 @@
 				)
 			)
 		)
-		(property "Height" "31.4"
-			(at 254 449.53 0)
+		(property "Description" "Starter motor output: 1,2 = motor - (GNDPWR), 3,4 = motor + (STR_OUT)"
+			(at 248.92 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12388,68 +15957,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
-		)
-		(property "Mouser Part Number" "651-1017531"
-			(at 254 549.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017531?qs=F5EMLAvA7ICogh5W9k2%2Fmw%3D%3D"
-			(at 254 649.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Phoenix Contact"
-			(at 254 749.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1017531"
-			(at 254 849.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "0264045d-826e-44bf-90b1-74ed245c0a06")
 		)
 		(pin "1"
-			(uuid "fda784f6-e611-40f1-8385-e8082c8a2733")
+			(uuid "95e9d74f-99b7-4626-9805-ec32b06e3aff")
+		)
+		(pin "2"
+			(uuid "dcd31c41-9e39-43ea-8afd-f29dec79759a")
 		)
 		(pin "3"
-			(uuid "c902e139-460f-41fa-bf1d-0a9f712f7cf0")
+			(uuid "62cbc0a3-4f99-468e-8124-4fce560236e8")
 		)
 		(pin "4"
-			(uuid "f3492a7d-2da3-4dd4-9b44-b78802fdde38")
+			(uuid "30f27df6-bbc0-4f02-ab7f-895723ad4ec8")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -12621,6 +16141,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+BATT")
+		(at 204.47 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "decfe270-42a6-472c-b91f-aad284beb54a")
+		(property "Reference" "#PWR033"
+			(at 204.47 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 204.47 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 204.47 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d72123b1-3c32-41af-880d-74c7bbe9cbe7")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 30.48 30.48 180)
 		(unit 1)
@@ -12778,7 +16375,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 234.95 100.33 0)
+		(at 237.49 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12786,32 +16383,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e54f9174-5d63-42bd-9fc1-cae79354842d")
 		(property "Reference" "R6"
-			(at 237.49 99.0599 0)
+			(at 237.49 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 237.49 101.5999 0)
+			(at 237.49 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 233.172 100.33 90)
+			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12822,7 +16416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 100.33 0)
+			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12833,7 +16427,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 234.95 100.33 0)
+			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12844,7 +16438,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 234.95 100.33 0)
+			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12855,7 +16449,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 234.95 100.33 0)
+			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12865,16 +16459,93 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "17236ef5-45d1-4d9a-98ef-44b7a2dcf2b7")
-		)
 		(pin "1"
-			(uuid "4f08230b-69ef-43be-8588-a0e0ee3d87ac")
+			(uuid "f62f74bf-fcd5-47da-ab08-1a2a6318c567")
+		)
+		(pin "2"
+			(uuid "f44fa41f-e115-4eb2-997f-2900ab956847")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 243.84 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ee339a5d-a11f-4eaf-a77d-a3da6a7b6750")
+		(property "Reference" "#PWR034"
+			(at 243.84 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 243.84 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 243.84 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36d50890-abcb-4ead-ba5d-15fceb374760")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -13373,8 +17044,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRLZ34N")
-		(at 255.27 87.63 0)
+		(lib_id "Transistor_FET:IRF9540N")
+		(at 254 55.88 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13382,10 +17054,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fd24541b-3b12-4d43-87b2-ac6fb53261b0")
 		(property "Reference" "Q3"
-			(at 261.62 86.3599 0)
+			(at 259.08 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13395,8 +17066,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IRLB3036PBF"
-			(at 261.62 88.8999 0)
+		(property "Value" "IRF4905PBF"
+			(at 259.08 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13407,32 +17078,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 260.35 89.535 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/cms/en/product/power/mosfet/n-channel/irlb3036/"
-			(at 260.35 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "195A Id, 60V Vds, 2.4mOhm Rds(10V) / 2.8mOhm(4.5V), logic-level N-Channel MOSFET, TO-220AB (STR 30A starter motor direct drive)"
-			(at 255.27 87.63 0)
+			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13442,8 +17088,8 @@
 				)
 			)
 		)
-		(property "MPN" "IRLB3036PBF"
-			(at 255.27 87.63 0)
+		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905pbf.pdf"
+			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13453,8 +17099,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C538145"
-			(at 255.27 87.63 0)
+		(property "Description" "-55V -74A 20mOhm P-Channel MOSFET, TO-220AB (STR high-side switch)"
+			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13464,14 +17110,36 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "ae8d571b-5398-45f6-9bd5-bba520b9b066")
+		(property "MPN" "IRF4905PBF"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2564"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "b7bd761a-976a-4dff-817b-3d865f99a0fe")
+			(uuid "45beba0a-c701-4ea7-9e92-8ff74f6ee0d5")
 		)
 		(pin "2"
-			(uuid "3572ba20-3e63-437e-a8c7-52fdb49f05b1")
+			(uuid "84eae0df-2d3a-491a-9088-bd41aea659f5")
+		)
+		(pin "3"
+			(uuid "ffd14d64-732e-4ad1-83e0-c15e083e2cce")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
