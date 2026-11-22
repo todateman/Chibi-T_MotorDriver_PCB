@@ -1,0 +1,37 @@
+* Chibi-T MotorDriver Rev 2.11 - cranking: starter direct drive vs. RSD-30G-12 input (primary side)
+* Same model as sim_pwr_crank.py.  Case A (14.8V, Rbat 0.09, Ra 0.10) by default.
+*   Case B: Ra=0.05 / Case C: Voc=13.6 Rbat=0.15 Ra=0.05 / Case D: Voc=16.4
+.param Voc=14.8 Rbat=0.09 Ra=0.10
+.param Rwire=0.02 K=0.03 Irun=30 J={0.05*K*K/0.1}
+
+Vbat B0 0 {Voc}
+Rbat B0 BATT {Rbat+Rwire}
+
+* --- STR: J2 -> starter motor -> Q2/Q3 (switch, 5mohm incl. PCB) -> GNDPWR ---
+Ra   BATT M1 {Ra}
+La   M1 M2 100u
+Bemf M2 STRM V=K*V(W)
+S1   STRM 0 CTL 0 SWQ
+.model SWQ SW(Ron=5m Roff=1Meg Vt=0.5 Vh=0)
+Vctl CTL 0 PWL(0 0 50m 0 50.01m 1)
+D2   STRM BATT DMBR
+* mechanical: V(W)=omega, C=inertia, torque = K*I - load (compression ripple 2.5Hz)
+Cj   W 0 {J}
+Bt   0 W I=K*I(La) - K*Irun*(1+0.4*sin(2*pi*2.5*(time-50m)))*(time>50m)
+Dw   0 W DIDEAL
+.model DIDEAL D(Ron=1m Roff=1G Vfwd=0)
+
+* --- DC-DC branch: F2 5A -> D8 MBR10100CT -> C7 2200uF -> J5 -> RSD-30G-12 ---
+RF2  BATT F1 15m
+D8   F1 VIN DMBR
+C7   VIN 0 2200u Rser=30m
+* RSD-30G-12: constant input power (12V x 1.3A / 85%) , UVLO 6.3V (no hysteresis in this model)
+Brsd VIN 0 I=if(V(VIN)>6.3, min(18.4/max(V(VIN),1), 6.3), 0)
+.model DMBR D(Is=5.31e-13 Rs=0.03 N=1.011 BV=100)
+
+.tran 0 1.2 0 10u
+.meas TRAN IpkStarter MAX I(La)
+.meas TRAN VbattMin MIN V(BATT) FROM 50m TO 1.2
+.meas TRAN VinMin   MIN V(VIN)  FROM 50m TO 1.2
+.meas TRAN Tbelow9  INTEG (V(VIN)<9) FROM 50m TO 1.2
+.end

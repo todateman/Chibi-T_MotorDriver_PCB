@@ -1,0 +1,50 @@
+* Starter Motor Switch Circuit (Simplified for Simulation)
+Vin STR_TRG 0 PULSE(0 5 0 1u 1u 1m 10m)
+
+* Gate drive
+R3 STR_TRG G1 22
+R4 G1 0 10k
+C1 G1 0 10n
+
+* MOSFET Q2
+M1 DRAIN1 G1 SOURCE1 0 IRLZ34N
+R5 SOURCE1 0 0.1
+
+* MOSFET Q3
+R6 G1 G2 22
+R7 G2 0 10k
+C2 G2 0 10n
+M2 DRAIN2 G2 SOURCE2 0 IRLZ34N
+R8 SOURCE2 0 0.1
+
+* Load (starter motor)
+Rload STR+ 0 0.4
+
+* Flyback and protection
+D2 STR+ DRAIN1 MBR10100
+D3 STR+ DRAIN2 MBR10100
+D4 STR+ 0 P6KE62A
+C3 STR+ 0 100n
+R9 STR+ 0 100
+
+* Connections
+.model IRLZ34N NMOS (VTO=1.0 Ron=0.035 Rd=0.01)
+.model MBR10100 D (Is=1n Rs=0.01 N=1.0 BV=100)
+.model P6KE62A D (Ron=0.1 BV=62 Ibv=1m Rs=0.1 Cjo=100p)
+
+* Voltage Source
+V12V STR+ 0 DC 12
+
+* Connect drains to load
+Rconn1 DRAIN1 STR- 0.01
+Rconn2 DRAIN2 STR- 0.01
+
+* Output node
+Rload_out STR- 0 0.1
+
+* .control
+* tran 0 20m 0 10u
+* plot V(STR_TRG) V(STR-) I(V12V)
+* .endc
+
+.end

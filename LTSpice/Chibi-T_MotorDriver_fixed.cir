@@ -1,0 +1,50 @@
+* Chibi-T MotorDriver (FIXED) - STR channel verification
+* 修正後回路: R5/R8(0.1Ω)削除 / C1/C2削除 / D4=P6KE33A(ドレイン-GND) / D5=P6KE24A(入力)
+* 負荷 = スターターリレーコイル相当 (8ohm / 30mH)
+* LTspiceでこのファイルを開き、Runで実行 (irlz34n.spi を同じフォルダに置くこと)
+.include irlz34n.spi
+
+* --- 電源とトリガ (Arduino 5V, 5ms ON -> 30ms OFF) ---
+Vbat BAT 0 DC 12
+Vtrg STR_TRG 0 PULSE(0 5 5m 1u 1u 25m 50m)
+
+* --- ゲート駆動 (修正後: ソース抵抗なし・ゲートコンデンサなし) ---
+R3 STR_TRG G2 22
+R4 G2 0 10k
+R6 STR_TRG G3 22
+R7 G3 0 10k
+
+* --- ローサイドFET (IRLZ34N x2 並列, ソース直接GND) ---
+XQ2 STRM G2 0 irlz34n
+XQ3 STRM G3 0 irlz34n
+
+* --- 負荷 (12Vソレノイド/スターターリレーコイル相当) ---
+Rload BAT NL 8
+Lload NL STRM 30m
+
+* --- フライバック (MBR10100CT x2, 負荷両端) ---
+D2 STRM BAT DMBR
+D3 STRM BAT DMBR
+.model DMBR D(Is=5.31e-13 N=1.011 Rs=0.009 Cjo=590p BV=100 TT=50n)
+
+* --- D4: P6KE33A ドレイン-GNDクランプ (VBR~33.7V, VCLmax 45.7V < VDSS 55V) ---
+D4 0 STRM DTVS33
+.model DTVS33 D(Is=1e-12 N=1 Rs=0.9 BV=33.7 Ibv=1m Cjo=500p)
+
+* --- D5: P6KE24A 入力サージ保護 ---
+D5 0 BAT DTVS24
+.model DTVS24 D(Is=1e-12 N=1 Rs=0.8 BV=24 Ibv=1m Cjo=500p)
+
+* --- RCスナバ (C3+R9, 負荷両端) ---
+C3 BAT N9 0.1u
+R9 N9 STRM 100
+
+.tran 0 45m 0 1u
+
+* 確認ポイント:
+*  V(STRM)  : ON中ほぼ0V / OFF直後は~12.7Vにクランプ(フライバック動作)
+*  I(Lload) : ON中 ~1.5A / OFF後 L/Rで減衰
+*  V(G2)    : ~4.99V (10k/22Ω分圧, ロジックレベル駆動OK)
+* フライバック故障を模擬する場合: D2,D3の行を*でコメントアウト
+*  -> V(STRM)は~35Vでクランプ(P6KE33A)され、55V耐圧以下に収まることを確認
+.end
