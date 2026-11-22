@@ -158,7 +158,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E102L"
+		(property "MPN" "25YXJ1000M10X20"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -167,6 +167,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C88720"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "db3be8e9-0621-4ac1-9cde-bb3d26b71931")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3060,7 +3072,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2942724"
+		(property "LCSC" "C402265"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3081,6 +3093,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MBR10100CT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8168d338-bb1b-42e3-b9f7-5e1e0d0fc014")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3792,7 +3816,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2942724"
+		(property "LCSC" "C402265"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3813,6 +3837,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MBR10100CT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0e83c092-cec1-49f5-b20e-11aa442fb5f0")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4101,7 +4137,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "22Ω"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4589,7 +4625,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 0 1.65 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5421,7 +5457,7 @@
 				)
 			)
 		)
-		(property "Value" "100Ω"
+		(property "Value" "100Ω"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6143,7 +6179,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEHAZA1E331B"
+		(property "MPN" "APSG250ELL331MJB5S"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6152,6 +6188,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C133439"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c51a0add-8a5c-4d62-9833-f98dc08097c2")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8736,7 +8784,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C538145"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9453,7 +9501,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 0 1.65 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9778,6 +9826,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2858537"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "428ed39f-faf3-4b05-8398-a10774edb391")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CFC2A104JD1IJ5074100"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "71651f12-b0cd-41f7-a6a9-17a587c91569")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10256,7 +10328,7 @@
 				)
 			)
 		)
-		(property "Value" "TLP222A"
+		(property "Value" "TLP240A"
 			(at 3.81 4.87 0)
 			(layer "F.Fab")
 			(uuid "4accd5e5-63e2-49c7-aaef-37b5c74b538e")
@@ -10267,7 +10339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=17036&prodName=TLP222A"
+		(property "Datasheet" "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP240A.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10278,7 +10350,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET Photorelay 1-Form-A, Voff 60V, Ion 0,5A, DIP4"
+		(property "Description" "Photorelay 60V/0.5A, Ron max 2ohm, IFT max 3mA, DIP-4 (TLP222A successor)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10301,7 +10373,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C141535"
+		(property "LCSC" "C1560442"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10310,6 +10382,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TLP240A(F)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e438b87f-63bd-4bfd-b0d0-130748428cea")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10754,7 +10838,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C513144"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10828,6 +10912,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "IRLZ34NPBF"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "796332fb-ba4f-4209-b7ea-3df6b223faa8")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11444,7 +11540,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 0 1.65 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11672,7 +11768,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C538145"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12114,7 +12210,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1V222"
+		(property "MPN" "35YXJ2200M16X25"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12123,6 +12219,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C95096"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e10fb542-5238-4325-9c09-8c8a5ec6c854")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15024,7 +15132,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "22Ω"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15587,6 +15695,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C49256783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7d45909e-42d2-4135-a186-aaba52ff430f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "P6KE33A"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a77adbb9-ef1d-43a8-bf38-72ad73bfcc18")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16485,6 +16617,30 @@
 				)
 			)
 		)
+		(property "LCSC" "C49841324"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "16286136-6986-43a7-aa5a-7e0405997a36")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MBR10100CT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a824c9b1-bd90-4349-a248-4c713f83192e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/f3361b86-6cc7-4d5a-8e2f-ba17fdc172a6")
 		(sheetname "/")
 		(sheetfile "Chibi-T_MotorDriver.kicad_sch")
@@ -17377,6 +17533,30 @@
 				)
 			)
 		)
+		(property "LCSC" "C49256783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "63a8a7b3-85e0-4e9c-93ba-43218f6fe9f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "P6KE33A"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7b375069-21fa-46d1-85de-fea7809fc80d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/59de58bc-515c-496d-a614-1d722a7fba63")
 		(sheetname "/")
@@ -17704,6 +17884,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C265288"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4c9d0811-f7e1-4e73-a912-70f76148ff25")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-EH(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "70ebd97b-bfc7-47ca-a934-60dafd96ee95")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)

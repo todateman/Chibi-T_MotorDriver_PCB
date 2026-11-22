@@ -7207,7 +7207,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C538145"
 			(at 204.47 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7360,7 +7360,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "22Ω"
 			(at 176.53 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7463,7 +7463,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 186.69 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7669,7 +7669,7 @@
 				)
 			)
 		)
-		(property "Value" "22Ω"
+		(property "Value" "22Ω"
 			(at 227.33 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7883,6 +7883,28 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 270.51 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "P6KE33A"
+			(at 270.51 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49256783"
 			(at 270.51 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8308,6 +8330,28 @@
 				)
 			)
 		)
+		(property "MPN" "P6KE33A"
+			(at 81.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49256783"
+			(at 81.28 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "108c79c7-3639-4bdf-8809-ffd59c9dc2e4")
 		)
@@ -8346,7 +8390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100Ω"
+		(property "Value" "100Ω"
 			(at 171.45 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8618,7 +8662,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 52.07 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9260,7 +9304,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C2942724"
+		(property "MPN" "MBR10100CT"
+			(at 213.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C402265"
 			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9950,7 +10005,18 @@
 				)
 			)
 		)
-		(property "MPN" "EEHAZA1E331B"
+		(property "LCSC" "C133439"
+			(at 93.98 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APSG250ELL331MJB5S"
 			(at 93.98 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10040,6 +10106,28 @@
 				)
 			)
 		)
+		(property "MPN" "B4B-EH(LF)(SN)"
+			(at 40.64 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C265288"
+			(at 40.64 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Name" "JST"
 			(at 62.23 815.57 0)
 			(hide yes)
@@ -10107,7 +10195,7 @@
 				)
 			)
 		)
-		(property "Value" "TLP222A"
+		(property "Value" "TLP240A"
 			(at 148.59 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10130,7 +10218,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=17036&prodName=TLP222A"
+		(property "Datasheet" "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP240A.html"
 			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10142,7 +10230,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET Photorelay 1-Form-A, Voff 60V, Ion 0,5A, DIP4"
+		(property "Description" "Photorelay 60V/0.5A, Ron max 2ohm, IFT max 3mA, DIP-4 (TLP222A successor)"
 			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10153,7 +10241,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C141535"
+		(property "MPN" "TLP240A(F)"
+			(at 148.59 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1560442"
 			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10329,6 +10428,28 @@
 				)
 			)
 		)
+		(property "MPN" "CFC2A104JD1IJ5074100"
+			(at 168.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2858537"
+			(at 168.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c1db3d8f-27a4-45b0-bbd6-488a9bb75875")
 		)
@@ -10492,7 +10613,18 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "MPN" "IRLZ34NPBF"
+			(at 62.23 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C513144"
 			(at 62.23 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -10845,7 +10977,18 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E102L"
+		(property "LCSC" "C88720"
+			(at 116.84 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "25YXJ1000M10X20"
 			(at 116.84 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11092,7 +11235,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C2942724"
+		(property "MPN" "MBR10100CT"
+			(at 185.42 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C402265"
 			(at 185.42 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -11420,7 +11574,18 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1V222"
+		(property "LCSC" "C95096"
+			(at 173.99 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "35YXJ2200M16X25"
 			(at 173.99 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12615,7 +12780,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10kΩ"
 			(at 237.49 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12905,6 +13070,28 @@
 			)
 		)
 		(property "Description" "Hold-up isolation diode (both anodes paralleled)"
+			(at 163.83 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MBR10100CT"
+			(at 163.83 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49841324"
 			(at 163.83 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -13247,7 +13434,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C538145"
 			(at 255.27 87.63 0)
 			(hide yes)
 			(show_name no)
