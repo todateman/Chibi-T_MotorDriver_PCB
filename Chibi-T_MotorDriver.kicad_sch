@@ -5664,7 +5664,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "C4/C5: Q1直近に配置\nC6: J1(DC-DC出力 3番)直近に配置"
+	(text "C4/C5: Q1直近に配置\nC6: J1(DC-DC出力 2/3番)直近に配置"
 		(exclude_from_sim no)
 		(at 88.9 87.63 0)
 		(effects
@@ -5764,7 +5764,7 @@
 		)
 		(uuid "ee6ebafd-6663-4614-98b6-98744d411478")
 	)
-	(text "IGT 絶縁駆動(Rev 2.12): J3-2 IGN_TRG → R13 → U2 TLP2745(非反転)\n→ R14 → J1-1 → イグナイター IGT。U2 出力側は U3(+BATT→5V)で給電\nArduino 停止時は IGT = LOW。コイル +B はバッテリーから直接給電"
+	(text "IGT 絶縁駆動(Rev 2.12): J3-2 IGN_TRG → R13 → U2 TLP2745(非反転)\n→ R14 → J6-2 → イグナイター IGT(J6-1 = GNDPWR)。U2 出力側は U3(+BATT→5V)で給電\nArduino 停止時は IGT = LOW。コイル +B はバッテリーから直接給電"
 		(exclude_from_sim no)
 		(at 196.85 164 0)
 		(effects
@@ -5888,6 +5888,16 @@
 			(type default)
 		)
 		(uuid "03494be2-1b0c-44ab-8b33-1e42eff549af")
+	)
+	(wire
+		(pts
+			(xy 72.39 45.72) (xy 72.39 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05c47d21-1c79-4107-a30e-384eabf7ea9a")
 	)
 	(wire
 		(pts
@@ -6281,7 +6291,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 50.8) (xy 256.54 48.26)
+			(xy 265.43 50.8) (xy 265.43 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6381,7 +6391,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 78.74) (xy 204.47 78.74)
+			(xy 199.39 72.39) (xy 201.93 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6391,7 +6401,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 40.64) (xy 45.72 40.64)
+			(xy 77.47 45.72) (xy 72.39 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6631,7 +6641,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 71.12) (xy 191.77 71.12)
+			(xy 191.77 64.77) (xy 189.23 64.77)
 		)
 		(stroke
 			(width 0)
@@ -6671,7 +6681,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 60.96) (xy 256.54 63.5)
+			(xy 265.43 60.96) (xy 265.43 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6701,7 +6711,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 55.88) (xy 246.38 55.88)
+			(xy 257.81 55.88) (xy 255.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6881,7 +6891,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 71.12) (xy 204.47 71.12)
+			(xy 199.39 64.77) (xy 201.93 64.77)
 		)
 		(stroke
 			(width 0)
@@ -6991,7 +7001,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 78.74) (xy 191.77 78.74)
+			(xy 191.77 72.39) (xy 189.23 72.39)
 		)
 		(stroke
 			(width 0)
@@ -7201,6 +7211,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 48.26) (xy 77.47 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f312e2fc-7c70-4511-b5d0-08c79ac453ca")
+	)
+	(wire
+		(pts
 			(xy 62.23 71.12) (xy 78.74 71.12)
 		)
 		(stroke
@@ -7270,7 +7290,7 @@
 		(uuid "0534df98-d089-40b8-96be-51acb5db4ce3")
 	)
 	(label "STR_G3"
-		(at 246.38 55.88 180)
+		(at 255.27 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7310,7 +7330,7 @@
 		(uuid "1e0ac5dd-bd97-409f-bdf6-be4c3023a5a3")
 	)
 	(label "STR_G2"
-		(at 191.77 71.12 180)
+		(at 189.23 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7430,7 +7450,7 @@
 		(uuid "540c134d-4af1-432c-949d-036bc7021a78")
 	)
 	(label "STR_G2"
-		(at 191.77 78.74 180)
+		(at 189.23 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7468,6 +7488,16 @@
 			(justify left bottom)
 		)
 		(uuid "746de941-2f46-4037-ad72-24bb7f0b4544")
+	)
+	(label "IGT_OUT"
+		(at 69.85 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7b65b880-5396-447d-81b7-8a467f5b339e")
 	)
 	(label "IGT_OUT"
 		(at 278.13 121.92 0)
@@ -7550,7 +7580,7 @@
 		(uuid "aaa19713-2685-4359-95fd-91f25f326b4c")
 	)
 	(label "STR_OUT"
-		(at 256.54 63.5 270)
+		(at 265.43 63.5 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7570,7 +7600,7 @@
 		(uuid "b4e66fe3-96a4-4c6c-b0be-e266045e346d")
 	)
 	(label "STR_GDRV"
-		(at 204.47 71.12 0)
+		(at 201.93 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7638,16 +7668,6 @@
 			(justify right bottom)
 		)
 		(uuid "eb2f05ba-cba8-4fac-8759-5f972989acda")
-	)
-	(label "IGT_OUT"
-		(at 45.72 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f31f7d27-9f7e-4669-81c2-9c1f8f67cbb7")
 	)
 	(label "INJ-"
 		(at 41.91 66.04 0)
@@ -8028,7 +8048,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 226.06 138.43 0)
+			(at 226.06 141.986 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8186,7 +8206,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 55.88 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -8197,7 +8217,7 @@
 		(dnp no)
 		(uuid "0da4b225-22dc-4ca1-a2f1-d68eb5340967")
 		(property "Reference" "J1"
-			(at 59.69 45.72 0)
+			(at 55.88 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8206,8 +8226,8 @@
 				)
 			)
 		)
-		(property "Value" "OUT (IGT/DCDC/INJ)"
-			(at 57.15 54.61 0)
+		(property "Value" "Conn_01x04"
+			(at 55.88 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8216,7 +8236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ML-950:ML-950-5P"
+		(property "Footprint" "ML-950:ML-950-4P"
 			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8238,7 +8258,7 @@
 				)
 			)
 		)
-		(property "Description" "Screwless terminal block 5P 5.0mm (Sato Parts ML-950-5P): 1 IGT (GNDPWR ref.) / 2 GND / 3 +12V (DC-DC out) / 4 INJ+ / 5 INJ-"
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8249,7 +8269,7 @@
 				)
 			)
 		)
-		(property "MPN" "ML-950-5P"
+		(property "MPN" "ML-950-4P"
 			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8271,7 +8291,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "ML-950-5P"
+		(property "Manufacturer_Part_Number" "ML-950-4P"
 			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8293,9 +8313,6 @@
 		)
 		(pin "4"
 			(uuid "046901e1-3919-479d-80dd-5942f657d7e5")
-		)
-		(pin "5"
-			(uuid "edab0737-aa69-473c-a238-80230630ca07")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -8562,7 +8579,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 213.36 138.43 0)
+			(at 213.36 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9500,7 +9517,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 71.12 90)
+		(at 195.58 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9510,7 +9527,7 @@
 		(dnp no)
 		(uuid "3bfc367c-e80a-4b43-ba3e-7bfcd4ee0414")
 		(property "Reference" "R3"
-			(at 198.12 68.58 90)
+			(at 195.58 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9520,7 +9537,7 @@
 			)
 		)
 		(property "Value" "22Ω"
-			(at 198.12 73.66 90)
+			(at 195.58 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9530,7 +9547,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 198.12 71.12 0)
+			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9541,7 +9558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 71.12 0)
+			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9552,7 +9569,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 71.12 0)
+			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9563,7 +9580,7 @@
 			)
 		)
 		(property "MPN" "0805W8F220JT5E"
-			(at 198.12 71.12 0)
+			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9574,7 +9591,7 @@
 			)
 		)
 		(property "LCSC" "C17561"
-			(at 198.12 71.12 0)
+			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9611,7 +9628,7 @@
 		(dnp no)
 		(uuid "3ec58279-69c9-4034-a431-c6e8687ba6cb")
 		(property "Reference" "C9"
-			(at 196 130.88 0)
+			(at 193.294 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9622,7 +9639,7 @@
 			)
 		)
 		(property "Value" "1uF 50V"
-			(at 192.5 133.38 0)
+			(at 189.794 133.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9704,7 +9721,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 78.74 90)
+		(at 195.58 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9714,7 +9731,7 @@
 		(dnp no)
 		(uuid "3f676ec5-a6f4-4a7e-a190-272ea90ea9bc")
 		(property "Reference" "R4"
-			(at 198.12 76.2 90)
+			(at 195.58 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9724,7 +9741,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 198.12 81.28 90)
+			(at 195.58 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9734,7 +9751,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 198.12 78.74 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9745,7 +9762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 78.74 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9756,7 +9773,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 78.74 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +9784,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 198.12 78.74 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9778,7 +9795,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 198.12 78.74 0)
+			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9908,7 +9925,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 256.54 48.26 0)
+		(at 265.43 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9918,7 +9935,7 @@
 		(dnp no)
 		(uuid "400b970c-cf05-4438-9735-dbbbaf6aeaf7")
 		(property "Reference" "#PWR032"
-			(at 256.54 48.26 0)
+			(at 265.43 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9929,7 +9946,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 256.54 48.26 0)
+			(at 265.43 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9939,7 +9956,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 48.26 0)
+			(at 265.43 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +9967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 48.26 0)
+			(at 265.43 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,7 +9978,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 256.54 48.26 0)
+			(at 265.43 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10634,7 +10651,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 275.59 68.58 0)
+			(at 275.336 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10711,7 +10728,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 200.66 125.73 0)
+			(at 200.66 121.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10946,6 +10963,118 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 82.55 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52bbedb0-40c4-494a-80a4-189ccba224b1")
+		(property "Reference" "J6"
+			(at 82.55 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 82.55 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ML-950:ML-950-2P"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.satoparts.co.jp/ENG/products/search/SL/ML-950"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ML-950-2P"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Sato Parts"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ML-950-2P"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7332c725-a47c-41c9-a6c3-9d45a77d17db")
+		)
+		(pin "2"
+			(uuid "21d88c1b-6603-4782-994f-53c9d229b09f")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDPWR")
 		(at 143.51 146.05 0)
 		(unit 1)
@@ -11045,7 +11174,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 200.66 138.43 0)
+			(at 200.66 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15772,6 +15901,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 72.39 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d23f8033-526a-4eac-9c80-cd3ab0c5fe22")
+		(property "Reference" "#PWR011"
+			(at 72.39 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 72.263 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 72.39 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c840814-80a1-4d55-8d8b-22d382b7dc7b")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
 		(at 166.37 132.08 0)
 		(unit 1)
@@ -15935,7 +16142,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 204.47 78.74 270)
+		(at 201.93 72.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15945,7 +16152,7 @@
 		(dnp no)
 		(uuid "decfe270-42a6-472c-b91f-aad284beb54a")
 		(property "Reference" "#PWR033"
-			(at 204.47 78.74 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15956,7 +16163,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 204.47 78.74 0)
+			(at 208.026 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15966,7 +16173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 78.74 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15977,7 +16184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 78.74 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15988,7 +16195,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 204.47 78.74 0)
+			(at 201.93 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16290,7 +16497,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 243.84 78.74 0)
+			(at 249.936 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16838,7 +17045,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRF9540N")
-		(at 254 55.88 0)
+		(at 262.89 55.88 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -16849,7 +17056,7 @@
 		(dnp no)
 		(uuid "fd24541b-3b12-4d43-87b2-ac6fb53261b0")
 		(property "Reference" "Q3"
-			(at 259.08 54.61 0)
+			(at 267.97 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16860,7 +17067,7 @@
 			)
 		)
 		(property "Value" "IRF4905PBF"
-			(at 259.08 57.15 0)
+			(at 267.97 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16871,7 +17078,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 254 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16882,7 +17089,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905pbf.pdf"
-			(at 254 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16893,7 +17100,7 @@
 			)
 		)
 		(property "Description" "-55V -74A 20mOhm P-Channel MOSFET, TO-220AB (STR high-side switch)"
-			(at 254 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16904,7 +17111,7 @@
 			)
 		)
 		(property "MPN" "IRF4905PBF"
-			(at 254 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16915,7 +17122,7 @@
 			)
 		)
 		(property "LCSC" "C2564"
-			(at 254 55.88 0)
+			(at 262.89 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
