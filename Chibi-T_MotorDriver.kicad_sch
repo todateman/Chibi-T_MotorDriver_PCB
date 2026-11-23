@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Chibi-T MotorDriver")
-		(date "2026-11-22")
-		(rev "2.12")
+		(date "2026-11-23")
+		(rev "2.13")
 		(company "Chibi-T International")
 		(comment 1 "Tomohiro Kusu")
 	)
@@ -5664,7 +5664,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "C4/C5: J1・Q1直近に配置\nC6: J6直近に配置"
+	(text "C4/C5: Q1直近に配置\nC6: J1(DC-DC出力 3番)直近に配置"
 		(exclude_from_sim no)
 		(at 88.9 87.63 0)
 		(effects
@@ -5764,7 +5764,7 @@
 		)
 		(uuid "ee6ebafd-6663-4614-98b6-98744d411478")
 	)
-	(text "IGT 絶縁駆動(Rev 2.12): J3-5 IGN_TRG → R13 → U2 TLP2745(非反転)\n→ R14 → J8-1 → コイル IGT。U2 出力側は U3(+BATT→5V)で給電\nArduino 停止時は IGT = LOW。コイル +B はバッテリーから直接給電"
+	(text "IGT 絶縁駆動(Rev 2.12): J3-2 IGN_TRG → R13 → U2 TLP2745(非反転)\n→ R14 → J1-1 → イグナイター IGT。U2 出力側は U3(+BATT→5V)で給電\nArduino 停止時は IGT = LOW。コイル +B はバッテリーから直接給電"
 		(exclude_from_sim no)
 		(at 196.85 164 0)
 		(effects
@@ -5774,12 +5774,6 @@
 			(justify left bottom)
 		)
 		(uuid "ef39f855-a35b-4369-9142-9c132a5c393d")
-	)
-	(junction
-		(at 67.31 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0441bc40-ab34-4b6b-a15f-8929df073b21")
 	)
 	(junction
 		(at 17.78 156.21)
@@ -5824,12 +5818,6 @@
 		(uuid "36c87fa6-b627-48b2-88f5-72e1c96fd0c0")
 	)
 	(junction
-		(at 107.95 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4323769c-1d06-4e1e-a978-065c2850e1d2")
-	)
-	(junction
 		(at 173.99 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5846,12 +5834,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5242caf0-312d-44ea-ad93-7c0d540ed761")
-	)
-	(junction
-		(at 107.95 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6221baf6-a179-4fe3-be60-19fcc11c6424")
 	)
 	(junction
 		(at 132.08 34.29)
@@ -5882,12 +5864,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf9bc8ca-6cfb-4020-86b3-68cc1f55035b")
-	)
-	(junction
-		(at 67.31 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1860026-e5d3-49ab-8a46-5f8314c74579")
 	)
 	(no_connect
 		(at 238.76 121.92)
@@ -6005,16 +5981,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 161.29) (xy 99.06 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "225eb48c-c172-455f-8139-6d2d65560812")
-	)
-	(wire
-		(pts
 			(xy 156.21 93.98) (xy 158.75 93.98)
 		)
 		(stroke
@@ -6075,7 +6041,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 156.21) (xy 67.31 161.29)
+			(xy 67.31 156.21) (xy 67.31 176.53)
 		)
 		(stroke
 			(width 0)
@@ -6092,16 +6058,6 @@
 			(type default)
 		)
 		(uuid "2f79871e-3dbc-4289-b1b2-2af477386efd")
-	)
-	(wire
-		(pts
-			(xy 67.31 161.29) (xy 73.66 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fe4bfcd-b37e-4db9-850f-0530f95b9551")
 	)
 	(wire
 		(pts
@@ -6132,16 +6088,6 @@
 			(type default)
 		)
 		(uuid "32711fe5-3729-4540-95b9-b1b9067c17fe")
-	)
-	(wire
-		(pts
-			(xy 99.06 163.83) (xy 107.95 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32c46dba-8799-477d-add8-d14d270636e2")
 	)
 	(wire
 		(pts
@@ -6385,16 +6331,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 163.83) (xy 107.95 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53ddfbba-c9cf-4ffd-abf8-cf53bb7f7a3a")
-	)
-	(wire
-		(pts
 			(xy 132.08 34.29) (xy 137.16 34.29)
 		)
 		(stroke
@@ -6435,6 +6371,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 50.8) (xy 45.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f7d928-66e1-4405-a7ec-231436d4f415")
+	)
+	(wire
+		(pts
 			(xy 201.93 78.74) (xy 204.47 78.74)
 		)
 		(stroke
@@ -6445,6 +6391,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 40.64) (xy 45.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4443d7-55e6-4b11-82e1-fa69d911ca52")
+	)
+	(wire
+		(pts
 			(xy 143.51 132.08) (xy 143.51 135.89)
 		)
 		(stroke
@@ -6452,16 +6408,6 @@
 			(type default)
 		)
 		(uuid "5f27e0a1-2560-48c7-8f1b-aa11ec6611aa")
-	)
-	(wire
-		(pts
-			(xy 107.95 163.83) (xy 107.95 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6121757a-eb8f-482f-916f-f261a284a383")
 	)
 	(wire
 		(pts
@@ -6525,13 +6471,13 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 66.04) (xy 39.37 66.04)
+			(xy 50.8 45.72) (xy 45.72 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f0731fd-5637-4a57-9851-a3988a6f5c81")
+		(uuid "701274e9-6d5e-4445-bed8-75f2fb8427e5")
 	)
 	(wire
 		(pts
@@ -6925,36 +6871,6 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 124.46) (xy 275.59 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7aedd34-ac66-4def-b942-189c62f66a88")
-	)
-	(wire
-		(pts
-			(xy 278.13 124.46) (xy 275.59 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b95f5c36-4e0f-439e-b9b4-1f08ba880faf")
-	)
-	(wire
-		(pts
-			(xy 67.31 176.53) (xy 67.31 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba1b62c5-a311-49ae-984e-20f974c5f03e")
-	)
-	(wire
-		(pts
 			(xy 19.05 21.59) (xy 19.05 30.48)
 		)
 		(stroke
@@ -7215,6 +7131,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 48.26) (xy 45.72 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2fe0d51-6321-433c-b2d5-479fe0df1f05")
+	)
+	(wire
+		(pts
 			(xy 29.21 139.7) (xy 35.56 139.7)
 		)
 		(stroke
@@ -7222,6 +7148,16 @@
 			(type default)
 		)
 		(uuid "e75daf51-44f7-498f-80cc-9e5f2f605601")
+	)
+	(wire
+		(pts
+			(xy 50.8 43.18) (xy 45.72 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8235168-affc-40dd-92a8-e722c5dc3a0b")
 	)
 	(wire
 		(pts
@@ -7255,16 +7191,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 163.83) (xy 73.66 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1889685-c04d-4c3e-bef8-370f69330cba")
-	)
-	(wire
-		(pts
 			(xy 270.51 121.92) (xy 278.13 121.92)
 		)
 		(stroke
@@ -7272,16 +7198,6 @@
 			(type default)
 		)
 		(uuid "f2a3a9bc-aafd-4bb0-b1fb-6dfdd93be3a3")
-	)
-	(wire
-		(pts
-			(xy 67.31 161.29) (xy 67.31 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3dd5bf1-6141-4b17-95aa-d1222e5f8c9b")
 	)
 	(wire
 		(pts
@@ -7554,7 +7470,7 @@
 		(uuid "746de941-2f46-4037-ad72-24bb7f0b4544")
 	)
 	(label "IGT_OUT"
-		(at 271.78 121.92 0)
+		(at 278.13 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7562,6 +7478,16 @@
 			(justify left bottom)
 		)
 		(uuid "7e58c24a-7403-4c92-b1d7-05c4c76e64e3")
+	)
+	(label "INJ-"
+		(at 45.72 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8abc135f-09dc-4b67-b4cc-7c38984ad050")
 	)
 	(label "INJ_G"
 		(at 48.26 80.01 0)
@@ -7653,6 +7579,16 @@
 		)
 		(uuid "b688421a-48bc-4dd2-af80-8709f07a4166")
 	)
+	(label "INJ+"
+		(at 45.72 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c70e1975-158b-4c3b-874b-afb606ca613c")
+	)
 	(label "STR_OUT"
 		(at 189.23 88.9 90)
 		(effects
@@ -7703,8 +7639,18 @@
 		)
 		(uuid "eb2f05ba-cba8-4fac-8759-5f972989acda")
 	)
+	(label "IGT_OUT"
+		(at 45.72 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f31f7d27-9f7e-4669-81c2-9c1f8f67cbb7")
+	)
 	(label "INJ-"
-		(at 46.99 66.04 0)
+		(at 41.91 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8240,8 +8186,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 39.37 60.96 90)
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8251,7 +8197,7 @@
 		(dnp no)
 		(uuid "0da4b225-22dc-4ca1-a2f1-d68eb5340967")
 		(property "Reference" "J1"
-			(at 36.83 60.96 0)
+			(at 59.69 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8260,8 +8206,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
-			(at 44.45 60.96 0)
+		(property "Value" "OUT (IGT/DCDC/INJ)"
+			(at 57.15 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8270,8 +8216,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 39.37 60.96 0)
+		(property "Footprint" "ML-950:ML-950-5P"
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8281,8 +8227,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 39.37 60.96 0)
+		(property "Datasheet" "https://www.satoparts.co.jp/ENG/products/search/SL/ML-950"
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8292,8 +8238,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 39.37 60.96 0)
+		(property "Description" "Screwless terminal block 5P 5.0mm (Sato Parts ML-950-5P): 1 IGT (GNDPWR ref.) / 2 GND / 3 +12V (DC-DC out) / 4 INJ+ / 5 INJ-"
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8303,8 +8249,8 @@
 				)
 			)
 		)
-		(property "lcsc" "C158012"
-			(at 39.37 60.96 0)
+		(property "MPN" "ML-950-5P"
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8314,11 +8260,42 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "e93fb016-7f2a-4c44-b893-0ef48fe93471")
+		(property "Manufacturer_Name" "Sato Parts"
+			(at 55.88 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ML-950-5P"
+			(at 55.88 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "597a39fb-95a7-4bbb-bde8-b85a10d8fa78")
+			(uuid "f7ff248d-5c6e-4d1f-9ab9-56e0d27774ff")
+		)
+		(pin "2"
+			(uuid "779a84f7-5827-446f-8568-7612f3afdbd3")
+		)
+		(pin "3"
+			(uuid "88b2e34e-9122-44d8-b127-c220857c74e7")
+		)
+		(pin "4"
+			(uuid "046901e1-3919-479d-80dd-5942f657d7e5")
+		)
+		(pin "5"
+			(uuid "edab0737-aa69-473c-a238-80230630ca07")
 		)
 		(instances
 			(project "Chibi-T_MotorDriver"
@@ -9076,6 +9053,83 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 45.72 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27b1112a-3599-4069-944f-8596fea83375")
+		(property "Reference" "#PWR052"
+			(at 45.72 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 40.64 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25452ad7-d745-4146-9c74-e5ef2b366d23")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -11252,107 +11306,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 283.21 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "619b9725-33d1-4db6-be8d-7a73bf54d8d9")
-		(property "Reference" "J8"
-			(at 281.94 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IGT_OUT"
-			(at 281.94 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 283.21 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ignition coil IGT output: 1 = IGT, 2 = GNDPWR (coil GND)"
-			(at 283.21 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B2B-XH-A(LF)(SN)"
-			(at 283.21 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C158012"
-			(at 283.21 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55cfc565-d6ae-4e24-8c19-2db80eddfff3")
-		)
-		(pin "2"
-			(uuid "31f7d86d-8d63-4f12-aef6-85c10c14ef70")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+12V")
 		(at 30.48 21.59 0)
 		(unit 1)
@@ -13255,7 +13208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_EH_B5B-EH-A_1x05_P2.50mm_Vertical"
+		(property "Footprint" "ML-700:ML-700-NV-5P"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13266,7 +13219,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eEH.pdf"
+		(property "Datasheet" "https://www.satoparts.co.jp/ENG/products/search/SL/ML-700-NV"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13277,7 +13230,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x05 (JST EH, TRG_IN + V_MON + IGN_TRG)"
+		(property "Description" "Screwless terminal block 5P 2.54mm (Sato Parts ML-700-NV-5P): INJ_TRG / IGN_TRG / STR_TRG / V_MON / GND"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13288,7 +13241,7 @@
 				)
 			)
 		)
-		(property "MPN" "B5B-EH-A(LF)(SN)"
+		(property "MPN" "ML-700-NV-5P"
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13299,7 +13252,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C160256"
+		(property "LCSC" ""
 			(at 40.64 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13310,7 +13263,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "JST"
+		(property "Manufacturer_Name" "Sato Parts"
 			(at 62.23 807.95 0)
 			(hide yes)
 			(show_name no)
@@ -13322,7 +13275,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B5B-EH-A"
+		(property "Manufacturer_Part_Number" "ML-700-NV-5P"
 			(at 62.23 907.95 0)
 			(hide yes)
 			(show_name no)
@@ -14457,6 +14410,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 45.72 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9beb96f7-0566-456e-89ae-5b8bb6f3d730")
+		(property "Reference" "#PWR051"
+			(at 45.72 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 43.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e62fba90-02e0-4272-9f45-c7952d1435f4")
+		)
+		(instances
+			(project "Chibi-T_MotorDriver"
+				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 111.76 62.23 0)
 		(unit 1)
@@ -14863,83 +14893,6 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 275.59 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "aa2b2316-79a6-4beb-b1ef-391b110218c1")
-		(property "Reference" "#PWR045"
-			(at 275.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 275.59 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 275.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 275.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 275.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "92d35678-276e-4d9d-a452-c76a09edd8d8")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -15975,166 +15928,6 @@
 			(project "Chibi-T_MotorDriver"
 				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1017503_TDPT 2,5/2-SP-5,08:1017503")
-		(at 73.66 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "de5bb527-041f-4aae-9eda-bec03175a86f")
-		(property "Reference" "J6"
-			(at 91.948 157.226 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DCDC_OUT"
-			(at 85.344 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "1017503_TDPT 2,5_2-SP-5,08:1017503"
-			(at 95.25 256.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "http://www.phoenixcontact.com/de/produkte/1017503/pdf"
-			(at 95.25 356.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "PCB terminal block, nominal current: 32 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm?, Number of potentials: 2, Number of rows: 1, Number of positions per row: 2, product range: TDPT 2,5/..-SP, pitch: 5.08 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 ?, color: green, Pin layout: Linear double pinning, Solder pin [P]: 3.5 mm, type of packaging: packed in cardboard"
-			(at 73.66 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc" "C5349071"
-			(at 73.66 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "19.2"
-			(at 95.25 556.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "651-1017503"
-			(at 95.25 656.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1017503?qs=F5EMLAvA7ICurcWsoxF7Hw%3D%3D"
-			(at 95.25 756.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Phoenix Contact"
-			(at 95.25 856.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1017503"
-			(at 95.25 956.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "ce02d38c-e056-41a5-8023-d17458590de1")
-		)
-		(pin "1"
-			(uuid "c5622e12-4a85-45e1-90c4-e8174daec9d3")
-		)
-		(pin "3"
-			(uuid "09ecd215-d92e-434c-9f2c-e6b81c840c02")
-		)
-		(pin "4"
-			(uuid "c5dac68d-57a2-43c7-bd31-72c1ce49d535")
-		)
-		(instances
-			(project "Chibi-T_MotorDriver"
-				(path "/19449805-1e6f-43e0-b7d2-83ae40028125"
-					(reference "J6")
 					(unit 1)
 				)
 			)
