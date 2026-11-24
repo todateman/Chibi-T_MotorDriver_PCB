@@ -1,0 +1,58 @@
+* Chibi-T MotorDriver Rev 2.13 - STR channel switching (primary side): P-ch high side Q2/Q3 IRF4905 x2
+* Same circuit as sim_str_rev213.py (case A, U1 typical, turn-on from rest).  Not run here (LTspice/Wine);
+* the Python version gives: inrush 60.5A, VSD 90%->10% in 65us, turn-off (30A) 73us / 5.0mJ per FET.
+* IRF4905: VDMOS approximation (Vth 3V, Rds ~30mohm hot @VSG 10V, Ciss 3.4nF, Crss 0.64nF, Coss 1.4nF)
+.param Voc=14.8 Rbat=0.09 Rwire=0.02 Ra=0.10 K=0.03 Irun=30 J={0.05*K*K/0.1}
+.param ton=1m toff=0.2m Ron=1.5
+
+Vbat B0 0 {Voc}
+Rbat B0 BW {Rbat+Rwire}
+Lw   BW BATT 1.5u
+C9   BATT 0 1u
+D7   0 BATT DTVS20
+
+* --- Q2/Q3 (S = +BATT, D = STR_OUT), gate drive ---
+M2   STR G2 BATT BATT IRF4905
+M3   STR G3 BATT BATT IRF4905
+R3   GD G2 22
+R5   GD G3 22
+R4   G2 BATT 10k
+R6   G3 BATT 10k
+D6   GD BATT DZ13
+* U1 TLP240A contact: time-varying resistance (ON at 0.2ms; see sim_str_rev213.py for the model)
+Ru1  GD U1O R=if(time<0.2m, 1G, Ron + 1e8*exp(-(time-0.2m)/({ton}/ln(5e6))))
+R8   U1O 0 680
+D4   STR BATT DTVS33
+
+* --- STR_OUT -> J2 -> starter -> GNDPWR, freewheel D2/D3, snubber C3/R7 ---
+D2   0 STR DSK
+Ra   STR M1 {Ra}
+La   M1 M2 100u
+Bemf M2 0 V=K*V(W)
+Cj   W 0 {J}
+Bt   0 W I=K*I(La) - K*Irun
+Dw   0 W DIDEAL
+C3   STR SN 0.1u
+R7   SN 0 100
+
+* --- DC-DC branch: F2 -> D8 -> C7 -> RSD-30G-12 (12.4W / 85%) ---
+RF2  BATT F1 15m
+D8   F1 VIN DSBR
+C7   VIN 0 2200u Rser=30m
+Brsd VIN 0 I=if(V(VIN)>6.3, min({12.4/0.85}/max(V(VIN),1), 6.3), 0)
+
+.model IRF4905 VDMOS(pchan Vto=-3.0 Kp=4.75 Lambda=0.005 Rd=1m Rs=1m Rg=2
++ Cgs=2.8n Cgdmax=4n Cgdmin=0.5n a=0.5 Cjo=0.76n Is=1e-9 N=1.5 Rb=10m)
+.model DSK    D(Is=5e-6 Rs=0.024 N=1.2 BV=100)
+.model DSBR   D(Is=1.8e-5 Rs=0.012 N=1.0 BV=45)
+.model DZ13   D(Is=1e-12 Rs=10 BV=13 Ibv=1m)
+.model DTVS33 D(Is=1e-12 N=1 Rs=0.9 BV=33.7 Ibv=1m Cjo=500p)
+.model DTVS20 D(Is=1e-12 N=1 Rs=0.5 BV=23 Ibv=1m Cjo=2n)
+.model DIDEAL D(Ron=1m Roff=1G Vfwd=0)
+
+.tran 0 8m 0 50n
+.meas TRAN Ipk   MAX I(La)
+.meas TRAN VBmin MIN V(BATT)
+.meas TRAN Esw   INTEG V(BATT,STR)*Id(M2) FROM 0.2m TO 8m
+* Turn-off: start with the motor running (e.g. .ic or extend .tran and switch Ru1 back off), see the Python model.
+.end
