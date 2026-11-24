@@ -1,13 +1,14 @@
-* Chibi-T MotorDriver Rev 2.11 - INJ channel (secondary side, 12V from RSD-30G-12)
+* Chibi-T MotorDriver Rev 2.13 - INJ channel (secondary side, 12V from RSD-30G-12)
 * Q1 IRLZ34N / R1 330 / R2 10k / R12 0.05 (source shunt) / D1 P6KE33A (INJ- to GND)
 * Load: measured injector 10.7ohm, L 10mH (upper; try 4mH)
 .include irlz34n.spi
 
-* RSD-30G-12 output + J6 harness, C6 1000uF (J6) + C4 330uF (J1)
+* RSD-30G-12 output -> J1-2 (+12V), C6 1000uF + C4 330uF; other 12V loads 0.47A typ (1.25A heavy)
 Vdc  DC 0 12
 Rout DC P12 30m
 C6   P12 0 1000u Rser=40m
 C4   P12 0 330u  Rser=15m
+Ioth P12 0 0.47
 
 * Arduino pin (5V, ~25ohm) : PW 5ms @ 100Hz
 Vtrg TRG 0 PULSE(0 5 1m 1u 1u 5m 10m 3)
@@ -30,5 +31,5 @@ D1   0 INJM DTVS33
 .meas TRAN VdPk  MAX V(INJM)
 .meas TRAN Etvs  INTEG -V(INJM)*I(D1) FROM 6m TO 10m
 .meas TRAN V12min MIN V(P12)
-* Python version: sim_inj_rev211.py  ->  Ion 1.11A, Vgs 4.77V, VdPk 34.7V, E_tvs 7.0mJ/pulse
+* Python version: sim_inj_rev213.py  ->  Ion 1.10A, Vgs 4.77V, VdPk 34.7V, E_tvs 7.0mJ/pulse, V12min 11.95V
 .end

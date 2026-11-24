@@ -18332,18 +18332,18 @@
 				)
 			)
 		)
-		(property "Value" "MBR10100CT"
-			(at 2.54 2.61 0)
+		(property "Value" "SBR20A45CTFP"
+			(at 2.54 3 0)
 			(layer "F.SilkS")
 			(uuid "eac8be1b-f94b-481d-83c0-818173d60580")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/part/view/SBR20A45CTFP"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18354,7 +18354,7 @@
 				)
 			)
 		)
-		(property "Description" "Hold-up isolation diode (both anodes paralleled)"
+		(property "Description" "Hold-up isolation diode, 45V 2x10A SBR, ITO-220AB (both anodes paralleled)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18377,7 +18377,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C49841324"
+		(property "LCSC" "C177078"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18389,7 +18389,7 @@
 				)
 			)
 		)
-		(property "MPN" "MBR10100CT"
+		(property "MPN" "SBR20A45CTFP"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
