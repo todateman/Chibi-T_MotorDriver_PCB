@@ -5686,7 +5686,7 @@
 		)
 		(uuid "2c4881d3-827a-4ffe-901d-0e56a49a8227")
 	)
-	(text "J7: Arduino(ECU) VIN 給電(DC-DC二次側12V)"
+	(text "J7: ECUシールド J11 へ給電(DC-DC二次側12V)"
 		(exclude_from_sim no)
 		(at 48.26 143.51 0)
 		(effects
