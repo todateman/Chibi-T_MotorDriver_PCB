@@ -537,6 +537,8 @@ U1 TLP240A の接点は、データシートの動作時間(ON 1ms typ / 3ms max
 6. J6-2 をイグナイターの IGT に、J6-1(GNDPWR)をイグナイターの GND に接続(コイル +B はバッテリーからヒューズ経由で直接)
 7. 出力ピンを HIGH にすると対応チャンネルが ON(IGN_TRG は HIGH でコイル通電、LOW で点火)
 
+実車に載せる前の動作確認は [docs/bench_test.md](docs/bench_test.md) の手順で行う(電源なしの点検 → 小電流 → 手動トリガ → ECU の試験スケッチ → ベンチでの実負荷)。
+
 ### V_MON の接続(Chibi-T EFI RMC-RA4M1 Shield Rev 2.05 以降)
 
 V_MON は ECU シールド([Chibi-T_EFI_ArduinoUno](https://github.com/todateman/Chibi-T_EFI_ArduinoUno))の ADC1(A4)で読む。
@@ -577,6 +579,7 @@ Chibi-T_MotorDriver_PCB/
 ├── Chibi-T_MotorDriver.kicad_pcb.bak_before_highside         修正前バックアップ(2026-11 STR ハイサイド化・IGT 追加)
 ├── Chibi-T_MotorDriver.kicad_sch.bak_before_screwless        修正前バックアップ(2026-11 スクリューレス端子台化)
 ├── Chibi-T_MotorDriver.kicad_pcb.bak_before_screwless        修正前バックアップ(2026-11 スクリューレス端子台化)
+├── docs/bench_test.md                                        動作確認手順(実車に載せる前のベンチ試験)
 ├── LTSpice/                                                  シミュレーション一式
 ├── Phoenix Contact/                                          端子台ライブラリ(1017503 / 1017531)
 ├── ML-950.pretty / ML-700.pretty                             サトーパーツ スクリューレス端子台(ML-950-2P/4P/5P、ML-700-NV-5P)
