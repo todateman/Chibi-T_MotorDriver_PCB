@@ -3752,7 +3752,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF C0G"
+		(property "Value" "10nF"
 			(at 74.168 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,7 +3796,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0805COG103J500DT"
+		(property "MPN" "CL21B103KBANNNC"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3807,7 +3807,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "CCTC"
+		(property "Manufacturer_Name" "Samsung"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3818,7 +3818,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5375936"
+		(property "LCSC" "C1710"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4199,7 +4199,7 @@
 				)
 			)
 		)
-		(property "MPN" "CGA4J3X7R1H105KT0Y0N"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 15.24 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4210,7 +4210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "TDK"
+		(property "Manufacturer_Name" "Samsung"
 			(at 15.24 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4221,7 +4221,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C342759"
+		(property "LCSC" "C28323"
 			(at 15.24 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4309,7 +4309,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "1nF"
 			(at 33.528 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +4353,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C102JBCNNNC"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 30.48 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4375,7 +4375,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1791"
+		(property "LCSC" "C46653"
 			(at 30.48 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4507,7 +4507,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KBFNNNE"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 45.72 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4518,7 +4518,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "Manufacturer_Name" "YAGEO"
 			(at 45.72 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4529,7 +4529,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C136621"
+		(property "LCSC" "C49678"
 			(at 45.72 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4661,7 +4661,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KBFNNNE"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4672,7 +4672,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "Manufacturer_Name" "YAGEO"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4683,7 +4683,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C136621"
+		(property "LCSC" "C49678"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4771,7 +4771,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "1nF"
 			(at 79.248 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4815,7 +4815,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C102JBCNNNC"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 76.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4837,7 +4837,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1791"
+		(property "LCSC" "C46653"
 			(at 76.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5631,7 +5631,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KBFNNNE"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5642,7 +5642,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "Manufacturer_Name" "YAGEO"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5653,7 +5653,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C136621"
+		(property "LCSC" "C49678"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5808,7 +5808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "1nF"
 			(at 168.148 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5852,7 +5852,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C102JBCNNNC"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 165.1 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5874,7 +5874,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1791"
+		(property "LCSC" "C46653"
 			(at 165.1 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6140,7 +6140,7 @@
 				)
 			)
 		)
-		(property "MPN" "CGA4J3X7R1H105KT0Y0N"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 180.34 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6151,7 +6151,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "TDK"
+		(property "Manufacturer_Name" "Samsung"
 			(at 180.34 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6162,7 +6162,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C342759"
+		(property "LCSC" "C28323"
 			(at 180.34 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6439,7 +6439,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0747KL"
+		(property "MPN" "0805W8F4702T5E"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6450,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "Manufacturer_Name" "UNI-ROYAL"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6461,7 +6461,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C126351"
+		(property "LCSC" "C17713"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7141,7 +7141,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "1nF"
 			(at 185.928 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7185,7 +7185,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C102JBCNNNC"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7207,7 +7207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1791"
+		(property "LCSC" "C46653"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7870,7 +7870,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KBFNNNE"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 233.68 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7881,7 +7881,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "Manufacturer_Name" "YAGEO"
 			(at 233.68 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7892,7 +7892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C136621"
+		(property "LCSC" "C49678"
 			(at 233.68 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8225,7 +8225,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "1nF"
 			(at 203.2 132.842 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,7 +8268,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C102JBCNNNC"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 203.2 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -8290,7 +8290,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1791"
+		(property "LCSC" "C46653"
 			(at 203.2 129.54 90)
 			(hide yes)
 			(show_name no)

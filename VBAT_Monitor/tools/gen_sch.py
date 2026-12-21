@@ -416,6 +416,8 @@ POWER_NETS = {"+BATT", "GNDPWR", "+5V", "GND"}
 TWO_PIN = {"R", "C", "Fuse", "FerriteBead"}
 
 # 部品の MPN / LCSC(2026-12-21 に LCSC で在庫を確認。AMC3311 は LCSC で在庫切れ、DigiKey で入手)
+# JLCPCB の実装費を抑えるため、精度に効かない部品は Basic 部品にしている(2026-12-22)。
+# 0.1% の抵抗・TLV9001・ヒューズ・フェライトビーズは Basic に同等品がないので Extended のまま
 R0805 = "Resistor_SMD:R_0805_2012Metric"
 C0805 = "Capacitor_SMD:C_0805_2012Metric"
 
@@ -432,12 +434,12 @@ R300K = res("RT0805BRD07300KL", "C865386", "YAGEO")  # 300kΩ ±0.1% 25ppm
 R100K = res("RT0805BRD07100KL", "C122537", "YAGEO")  # 100kΩ ±0.1% 25ppm
 R10K = res("ARG05BTC1002", "C406725", "Viking")  # 10kΩ ±0.1% 25ppm
 R20K = res("ARG05BTC2002", "C2828714", "Viking")  # 20kΩ ±0.1% 25ppm
-R47K = res("RC0805FR-0747KL", "C126351", "YAGEO")  # 47kΩ ±1%
+R47K = res("0805W8F4702T5E", "C17713", "UNI-ROYAL")  # 47kΩ ±1%(Basic)
 R100 = res("0805W8F1000T5E", "C17408", "UNI-ROYAL")  # 100Ω ±1%
-C1U = cap("CGA4J3X7R1H105KT0Y0N", "C342759", "TDK")  # 1µF 50V X7R
-C100N = cap("CL21B104KBFNNNE", "C136621", "Samsung")  # 100nF 50V X7R
-C10N = cap("TCC0805COG103J500DT", "C5375936", "CCTC")  # 10nF 50V C0G
-C1N = cap("CL21C102JBCNNNC", "C1791", "Samsung")  # 1nF 50V C0G
+C1U = cap("CL21B105KBFNNNE", "C28323", "Samsung")  # 1µF 50V X7R(Basic)
+C100N = cap("CC0805KRX7R9BB104", "C49678", "YAGEO")  # 100nF 50V X7R(Basic)
+C10N = cap("CL21B103KBANNNC", "C1710", "Samsung")  # 10nF 50V X7R(Basic。0805 の C0G は Basic にない)
+C1N = cap("CL21B102KBCNNNC", "C46653", "Samsung")  # 1nF 50V X7R(Basic。0805 の C0G は Basic にない)
 FB = {
     "Footprint": "Inductor_SMD:L_0805_2012Metric",
     "MPN": "BLM21BD182SN1D",
@@ -506,7 +508,7 @@ def build():
 
     fb1 = s.part("Device:FerriteBead", "FB1", "BLM21BD182SN1D", (24, 35), rot=90, fields=FB)
     s.wire(vdiv, fb1["1"][0])
-    c1 = s.part("Device:C", "C1", "10nF C0G", (28, 38), fields=C10N)
+    c1 = s.part("Device:C", "C1", "10nF", (28, 38), fields=C10N)
     ain = (28 * G, 35 * G)
     s.wire(fb1["2"][0], ain, c1["1"][0])
     s.wire(ain, (31 * G, ain[1]))
@@ -526,10 +528,10 @@ def build():
         s.conn(c["2"], bot_net, 1)
 
     cap_pair("C2", "1uF", C1U, (6, 55), "HDCDC", "HGND")
-    cap_pair("C3", "1nF C0G", C1N, (12, 55), "HDCDC", "HGND")
+    cap_pair("C3", "1nF", C1N, (12, 55), "HDCDC", "HGND")
     cap_pair("C4", "100nF", C100N, (18, 55), "HDCDC", "HGND")
     cap_pair("C5", "100nF", C100N, (24, 55), "HLDO", "HGND")
-    cap_pair("C6", "1nF C0G", C1N, (30, 55), "HLDO", "HGND")
+    cap_pair("C6", "1nF", C1N, (30, 55), "HLDO", "HGND")
     s.text("C2・C3: DCDC_OUT 直近 / C4: HLDO_IN 直近 / C5・C6: HLDO_OUT 直近", (4, 61))
 
     # ------------------------------------------------------------ AMC3311
@@ -565,7 +567,7 @@ def build():
     # ------------------------------------------------------------ 二次側(GND 基準)
     s.text("二次側(GND 基準。ECU シールドの J21 から +5V をもらう)", (56, 8), 1.524)
     cap_pair("C7", "100nF", C100N, (59, 20), "LDCDC", "GND")
-    cap_pair("C8", "1nF C0G", C1N, (65, 20), "+5V", "GND")
+    cap_pair("C8", "1nF", C1N, (65, 20), "+5V", "GND")
     cap_pair("C9", "1uF", C1U, (71, 20), "+5V", "GND")
     s.text("C7: DCDC_IN 直近\nC8・C9: VDD 直近", (58, 15))
 
@@ -592,7 +594,7 @@ def build():
     s.conn(r6["2"], "OPN", 1)
 
     r7 = s.part("Device:R", "R7", "20k 0.1%", (66, 48), fields=R20K)
-    c10 = s.part("Device:C", "C10", "1nF C0G", (72, 48), fields=C1N)
+    c10 = s.part("Device:C", "C10", "1nF", (72, 48), fields=C1N)
     s.conn(r7["1"], "OPP", 1)
     s.conn(r7["2"], "GND", 1)
     s.conn(c10["1"], "OPP", 1)
@@ -616,7 +618,7 @@ def build():
     s.conn(c12["2"], "GND", 1)
 
     r8 = s.part("Device:R", "R8", "20k 0.1%", (80, 46), rot=90, fields=R20K)
-    c11 = s.part("Device:C", "C11", "1nF C0G", (80, 51), rot=90, fields=C1N)
+    c11 = s.part("Device:C", "C11", "1nF", (80, 51), rot=90, fields=C1N)
     s.conn(r8["1"], "OPN", 1)
     s.conn(r8["2"], "AOUT", 1)
     s.conn(c11["1"], "OPN", 1)
