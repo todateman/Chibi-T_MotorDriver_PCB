@@ -562,6 +562,7 @@ V_MON は ECU シールド([Chibi-T_EFI_ArduinoUno](https://github.com/todateman
 | V_MON の断線 | 約5V(**4.5V 超で断線と判定**。12V の状態から約0.7秒) |
 
 - 上の値は計算値で、実機では未確認。抵抗の公差 ±1% で、12V の読みは最大 約±0.2V ずれる。ADC 基準(シールドの 5V)の誤差も同じ割合で加わる
+- V_MON を DC12V からバッテリー電圧(+BATT)に変える外付け基板を検討中(AMC3311 で絶縁。Issue #9)。[docs/vbatt_monitor.md](docs/vbatt_monitor.md) を参照
 
 ## ファイル構成
 
@@ -580,6 +581,8 @@ Chibi-T_MotorDriver_PCB/
 ├── Chibi-T_MotorDriver.kicad_sch.bak_before_screwless        修正前バックアップ(2026-11 スクリューレス端子台化)
 ├── Chibi-T_MotorDriver.kicad_pcb.bak_before_screwless        修正前バックアップ(2026-11 スクリューレス端子台化)
 ├── docs/bench_test.md                                        動作確認手順(実車に載せる前のベンチ試験)
+├── docs/vbatt_monitor.md                                     バッテリー電圧の絶縁監視の検討(Issue #9)
+├── VBAT_Monitor/                                             バッテリー電圧監視の外付け小基板(回路図。tools/gen_sch.py で生成)
 ├── LTSpice/                                                  シミュレーション一式
 ├── Phoenix Contact/                                          端子台ライブラリ(1017503 / 1017531)
 ├── ML-950.pretty / ML-700.pretty                             サトーパーツ スクリューレス端子台(ML-950-2P/4P/5P、ML-700-NV-5P)

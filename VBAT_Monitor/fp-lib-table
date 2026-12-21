@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ML-950") (type "KiCad") (uri "${KIPRJMOD}/../ML-950.pretty") (options "") (descr "Sato Parts ML-950 screwless terminal blocks (shared with the main board)"))
+)
