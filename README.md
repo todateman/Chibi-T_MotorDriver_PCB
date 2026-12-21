@@ -582,7 +582,7 @@ Chibi-T_MotorDriver_PCB/
 ├── Chibi-T_MotorDriver.kicad_pcb.bak_before_screwless        修正前バックアップ(2026-11 スクリューレス端子台化)
 ├── docs/bench_test.md                                        動作確認手順(実車に載せる前のベンチ試験)
 ├── docs/vbatt_monitor.md                                     バッテリー電圧の絶縁監視の検討(Issue #9)
-├── VBAT_Monitor/                                             バッテリー電圧監視の外付け小基板(回路図。tools/gen_sch.py で生成)
+├── VBAT_Monitor/                                             バッテリー電圧監視の外付け小基板(回路図・基板・製造データ。tools/gen_sch.py・gen_pcb.py で生成)
 ├── LTSpice/                                                  シミュレーション一式
 ├── Phoenix Contact/                                          端子台ライブラリ(1017503 / 1017531)
 ├── ML-950.pretty / ML-700.pretty                             サトーパーツ スクリューレス端子台(ML-950-2P/4P/5P、ML-700-NV-5P)

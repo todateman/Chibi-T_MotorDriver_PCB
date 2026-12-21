@@ -2575,7 +2575,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "一次側(GNDPWR 基準。本体基板の J4 から取る)"
+	(text "一次側(GNDPWR 基準。バッテリーのハーネスから取る)"
 		(exclude_from_sim no)
 		(at 15.24 20.32 0)
 		(effects
@@ -2584,7 +2584,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "588624cf-4bbe-5e26-8313-85fc3a1b027f")
+		(uuid "2a0c264b-284a-519c-b613-d6c66144e8bb")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -2618,7 +2618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ML-950:ML-950-2P"
+		(property "Footprint" "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal"
 			(at 20.32 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -2629,7 +2629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.satoparts.co.jp/ENG/products/search/SL/ML-950"
+		(property "Datasheet" ""
 			(at 20.32 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -2651,7 +2651,7 @@
 				)
 			)
 		)
-		(property "MPN" "ML-950-2P"
+		(property "MPN" "S2B-EH(LF)(SN)"
 			(at 20.32 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -2662,7 +2662,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Sato Parts"
+		(property "Manufacturer_Name" "JST"
+			(at 20.32 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C514173"
 			(at 20.32 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6589,7 +6600,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8579,7 +8590,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_EH_S3B-EH_1x03_P2.50mm_Horizontal"
 			(at 264.16 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8612,7 +8623,7 @@
 				)
 			)
 		)
-		(property "MPN" "B3B-EH-A(LF)(SN)"
+		(property "MPN" "S3B-EH(LF)(SN)"
 			(at 264.16 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8634,7 +8645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C160259"
+		(property "LCSC" "C263754"
 			(at 264.16 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9544,7 +9555,7 @@
 			)
 		)
 	)
-	(text "J1 ← 本体基板の J4(1: +BATT ← J4-1/2、2: GNDPWR ← J4-3/4)。J4 からの線は短く。\nAMC3311 の IN に保護ダイオードを付けない(漏れ電流が誤差になる。データシート 8.3)"
+	(text "J1 ← バッテリーのハーネス(1: +BATT、2: GNDPWR)。分岐点の近くにヒューズを入れる。\nAMC3311 の IN に保護ダイオードを付けない(漏れ電流が誤差になる。データシート 8.3)"
 		(exclude_from_sim no)
 		(at 10.16 177.8 0)
 		(effects
@@ -9553,7 +9564,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "72a4eb8b-7eb1-5838-8d4a-37c1ea7ad831")
+		(uuid "05b794e8-3378-5168-8b80-fbf59c43abc0")
 	)
 	(junction
 		(at 50.8 55.88)

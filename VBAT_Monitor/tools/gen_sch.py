@@ -200,7 +200,7 @@ class Sch:
         return (round(x + rx, 4), round(y - ry, 4))
 
     # -- 部品
-    def part(self, lib_id, ref, value, at, rot=0, mirror=False, fields=None, show_value=True, text_at=None):
+    def part(self, lib_id, ref, value, at, rot=0, mirror=False, fields=None, show_value=True, text_at=None, in_bom=True):
         """at はグリッド単位。戻り値はピン番号 -> (座標 mm, 外向きの向き)。
 
         text_at: {"Reference": (dx, dy, justify), "Value": (...)}(グリッド単位、部品の中心から)。
@@ -241,7 +241,7 @@ class Sch:
         out.append("\t\t(unit 1)")
         out.append("\t\t(body_style 1)")
         out.append("\t\t(exclude_from_sim no)")
-        out.append("\t\t(in_bom %s)" % ("no" if is_power else "yes"))
+        out.append("\t\t(in_bom %s)" % ("no" if is_power or not in_bom else "yes"))
         out.append("\t\t(on_board %s)" % ("no" if is_power else "yes"))
         out.append("\t\t(in_pos_files %s)" % ("no" if is_power else "yes"))
         out.append("\t\t(dnp no)")
@@ -450,7 +450,7 @@ def build():
     s = Sch()
     # ------------------------------------------------------------ 一次側(GNDPWR 基準)
     s.text(
-        "一次側(GNDPWR 基準。本体基板の J4 から取る)",
+        "一次側(GNDPWR 基準。バッテリーのハーネスから取る)",
         (6, 8),
         1.524,
     )
@@ -462,10 +462,10 @@ def build():
         mirror=True,
         text_at={"Reference": (1, -1.5, None), "Value": (1, 2.5, None)},
         fields={
-            "Footprint": "ML-950:ML-950-2P",
-            "Datasheet": "https://www.satoparts.co.jp/ENG/products/search/SL/ML-950",
-            "MPN": "ML-950-2P",
-            "Manufacturer_Name": "Sato Parts",
+            "Footprint": "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal",
+            "MPN": "S2B-EH(LF)(SN)",
+            "Manufacturer_Name": "JST",
+            "LCSC": "C514173",
         },
     )
     f1 = s.part(
@@ -578,6 +578,7 @@ def build():
         "DIAG",
         (80, 18),
         fields={"Footprint": "TestPoint:TestPoint_Pad_D1.5mm"},
+        in_bom=False,
     )
     s.conn(tp1["1"], "DIAG", 1)
     s.text("DIAG: H = 正常\nL = 起動中・一次側の電源異常\n(出力は fail-safe)", (79, 25))
@@ -632,10 +633,10 @@ def build():
         "ECU_J21",
         (104, 36),
         fields={
-            "Footprint": "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical",
-            "MPN": "B3B-EH-A(LF)(SN)",
+            "Footprint": "Connector_JST:JST_EH_S3B-EH_1x03_P2.50mm_Horizontal",
+            "MPN": "S3B-EH(LF)(SN)",
             "Manufacturer_Name": "JST",
-            "LCSC": "C160259",
+            "LCSC": "C263754",
         },
     )
     (x1, y1), _ = j2["1"]
@@ -669,7 +670,7 @@ def build():
             s.power(net, q, (0, 1))
 
     s.text(
-        "J1 ← 本体基板の J4(1: +BATT ← J4-1/2、2: GNDPWR ← J4-3/4)。J4 からの線は短く。\n"
+        "J1 ← バッテリーのハーネス(1: +BATT、2: GNDPWR)。分岐点の近くにヒューズを入れる。\n"
         "AMC3311 の IN に保護ダイオードを付けない(漏れ電流が誤差になる。データシート 8.3)",
         (4, 70),
     )
