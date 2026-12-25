@@ -432,11 +432,13 @@ def fig_stage4():
            "電源・DC-DC・負荷は段階 3 のまま。5V の手動トリガは外す", "".join(b))
 
 
-def fig_stage5():
-    frame(-34, 140)
-    ly = 108
+LOAD_Y = 108  # 段階 5・6 の負荷の箱の上端
+
+
+def battery():
+    """バッテリー → 40A ヒューズ → 非常停止 → J4 の配線(段階 5・6 共通)。"""
     bx, by = -60, 34
-    b = [
+    return [
         box(bx, by, 20, 26, "バッテリー", ["12V"]),
         wire([J4[1], (bx + 20, J4[1][1])], C["+"]),
         wire([J4[3], (bx + 20, J4[3][1])], C["-"]),
@@ -444,29 +446,112 @@ def fig_stage5():
         inline_box(-31, J4[1][1], 10, 6, "40A"),
         inline_box(-16, J4[1][1], 14, 6, "非常停止"),
         text(-31, J4[1][1] - 4.5, "遅延型ヒューズ", 2.3, "middle"),
-        # 負荷
-        box(36, ly, 34, 14, "スターターモーター", ["固定しておく"]),
-        wire([J2[3], (J2[3][0], ly)], C["+"]),
-        wire([J2[1], (J2[1][0], ly)], C["-"]),
-        box(72, ly, 27, 22, "イグナイター", ["+ コイル", "プラグは", "GNDPWR へ接地"]),
+    ]
+
+
+def str_load(title, lines):
+    """J2 につなぐ負荷(モーターまたはバルブ)。"""
+    return [
+        box(36, LOAD_Y, 34, 14, title, lines),
+        wire([J2[3], (J2[3][0], LOAD_Y)], C["+"]),
+        wire([J2[1], (J2[1][0], LOAD_Y)], C["-"]),
+    ]
+
+
+def clamp(badges):
+    """スターターの + の線を挟むクランプメーター。"""
+    x, y = J2[3][0], 97
+    return [
+        f'<ellipse cx="{x:.2f}" cy="{y}" rx="3.6" ry="1.7" fill="none" stroke="{GRAY}" '
+        f'stroke-width="1.1"/>',
+        callout((x - 3.6, y), (44, y), "l", "クランプメーター(+ の線だけを挟む)", badges, r=0.6),
+    ]
+
+
+def d4(badges):
+    """D4 の両端(FET の電圧降下)。badges は番号のリスト。"""
+    return [
+        callout(pad("D4", 2), (58, -5), "l", "D4 の左の足(STR_OUT)", [(n, "k") for n in badges]),
+        callout(pad("D4", 1), (69, -5), "r", "D4 の右の足(+BATT)", [(n, "r") for n in badges]),
+    ]
+
+
+def fet_temp(badges):
+    q2, q3 = pad("Q2", 2), pad("Q3", 2)
+    return callout([(q2[0], q2[1] - 4), (q3[0], q3[1] - 4)], (83, 8), "r", "Q2・Q3 の温度", badges)
+
+
+def fig_stage5():
+    frame(-34, 140)
+    ly = LOAD_Y
+    b = battery() + str_load("スターターモーター", ["無負荷(圧縮なし)"]) + [
+        box(72, ly, 27, 22, "イグナイター", ["+ コイル", "プラグは", "GNDPWR へ接地"],
+            badges=[(2, "g")]),
         wire([J6[2], (J6[2][0], ly)], C["IGN"]),
         wire([J6[1], (J6[1][0], ly)], C["-"]),
-        box(100, ly, 28, 14, "インジェクタ", ["10.7Ω など"]),
+        box(101, ly, 28, 14, "インジェクタ", ["10.7Ω など"]),
         wire([J1[3], (J1[3][0], ly)], C["+"]),
         wire([J1[4], (J1[4][0], ly)], C["-"]),
         # 測定点
-        callout(TP[5], (113, -11), "r", "TP5 GND", [(1, "k")]),
-        callout(TP[4], (118, -3), "r", "TP4 シャント", [(1, "r")]),
-        callout(J4[1], (42, 34), "r", "J4-1/2 +BATT", [(3, "r"), (4, "r")]),
-        callout(J4[3], (30, 66), "r", "J4-3/4 GNDPWR", [(4, "k")]),
+        callout(TP[4], (145, 4), "r", "TP4 シャント", [(1, "r")]),
+        callout(TP[2], (145, 14), "r", "TP2 INJ−(オシロ)", [(7, "r")]),
+        callout(TP[5], (145, 24), "r", "TP5 GND", [(1, "k"), (7, "k")]),
+        callout(J3[4], (145, 66), "r", "V_MON(PC の表示)", [(6, "g")], r=1.15),
+        callout(J4[1], (-5, 24), "l", "J4-1/2 +BATT", [(3, "r"), (4, "r")]),
+        callout(J4[3], (-5, 70), "l", "J4-3/4 GNDPWR", [(4, "k")]),
         callout(J2[3], (70, 62), "r", "J2-3/4 STR_OUT", [(3, "k")]),
         callout(HS, (-5, 8), "l", "ヒートシンクの温度", [(5, "g")]),
+        fet_temp([(9, "g")]),
+    ] + d4([10]) + clamp([(8, "g"), (10, "g")]) + [
         legend(gray=True, extra=[(C["+"], "+", None), (C["-"], "− / GNDPWR", None),
                                  (C["IGN"], "IGT", None)]),
     ]
-    figure("stage5_real_load", "段階 5: 実負荷(ベンチ)",
+    figure("stage5_real_load", "段階 5: 実負荷(無負荷のクランキング。No.1〜10)",
            "電源はバッテリー。+ 側のバッテリー直近に 40A 遅延型ヒューズと非常停止スイッチ。"
            "DC-DC と ECU は段階 4 のまま", "".join(b))
+
+
+def fig_stage5b():
+    frame(-34, 140)
+
+    def mid(ref):
+        p, q = pad(ref, 1), pad(ref, 2)
+        return ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
+
+    ins, T = inset((74, 29, 13, 11), (148, -14), 4.2, "拡大: R3・R5 付近",
+                   [((1, 0), (0, 0)), ((1, 1), (0, 1))])
+    b = battery() + str_load("ソレノイドバルブ", ["モーターは外す"]) + [
+        ins,
+        callout(T(mid("R5")), (146, -10), "l", "R5: 外すと Q2 だけになる", r=5.2),
+        callout(T(mid("R3")), (150, 42), "r", "R3: 外すと Q3 だけになる", r=5.2),
+        box(84, LOAD_Y - 8, 76, 26, "測る順番", [
+            "1. 両方: R3・R5 とも付いたまま",
+            "2. Q3 だけ: R3 を外す(R5 は付いたまま)",
+            "3. Q2 だけ: R3 を戻してから、R5 を外す",
+            "4. R5 を戻す。片方を外したままモーターを回さない"]),
+    ] + d4([11]) + [
+        legend(extra=[(C["+"], "+", None), (C["-"], "− / GNDPWR", None)]),
+    ]
+    figure("stage5b_fet_check", "段階 5: Q2・Q3 を片方ずつ動かす(No.11)",
+           "D4 の両端の電圧(mV レンジ)と、バルブが動くかを見る。"
+           "はんだ付けは、毎回バッテリーと USB を外してから行う", "".join(b))
+
+
+def fig_stage6():
+    frame(-34, 134)
+    b = battery() + str_load("スターターモーター", ["負荷あり(圧縮あり)"]) + [
+        callout(J3[4], (145, 66), "r", "V_MON(PC の表示)", [(4, "g")], r=1.15),
+        callout(J4[1], (-5, 24), "l", "J4-1/2 +BATT", [(2, "r"), (3, "r")]),
+        callout(J4[3], (-5, 70), "l", "J4-3/4 GNDPWR", [(3, "k")]),
+        callout(J2[3], (70, 62), "r", "J2-3/4 STR_OUT", [(2, "k")]),
+        callout(HS, (-5, 8), "l", "ヒートシンクの温度", [(5, "g"), (9, "g")]),
+        fet_temp([(6, "g")]),
+    ] + d4([1]) + clamp([(1, "g")]) + [
+        legend(gray=True, extra=[(C["+"], "+", None), (C["-"], "− / GNDPWR", None)]),
+    ]
+    figure("stage6_loaded_cranking", "段階 6: 圧縮がかかった負荷ありのクランキング",
+           "No.1 の電圧(D4 の両端)と電流は同じ瞬間の値を読む。"
+           "インジェクタと点火系の配線は省略(段階 5 の図と同じ)", "".join(b))
 
 
 if __name__ == "__main__":
@@ -478,3 +563,5 @@ if __name__ == "__main__":
     fig_stage3()
     fig_stage4()
     fig_stage5()
+    fig_stage5b()
+    fig_stage6()
